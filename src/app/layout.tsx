@@ -1,28 +1,9 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Geist_Mono, Ma_Shan_Zheng, Noto_Sans_SC } from "next/font/google";
 import CrtBootIntro from "@/components/hero/CrtBootIntro";
+import BackToTop from "@/components/layout/BackToTop";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/constants";
 import "./globals.css";
-
-const notoSansSC = Noto_Sans_SC({
-  variable: "--font-noto-sans-sc",
-  subsets: ["latin"],
-  weight: ["400", "700", "900"],
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const maShanZheng = Ma_Shan_Zheng({
-  variable: "--font-hand",
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
 
 /**
  * 搜索引擎站长平台的所有权验证：在部署环境里设置对应变量即可，没设就不输出标签。
@@ -73,15 +54,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN" data-scroll-behavior="smooth" className={`${notoSansSC.variable} ${geistMono.variable} ${maShanZheng.variable}`}>
+    <html lang="zh-CN" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        {/* 首屏大图是 CSS 背景，拿不到 fetchpriority，只能显式 preload */}
-        <link rel="preload" href="/images/memories/tv-room-hero.webp" as="image" type="image/webp" />
         <script dangerouslySetInnerHTML={{ __html: CRT_BOOT_GATE }} />
       </head>
       <body className="min-h-screen bg-background text-foreground">
         <CrtBootIntro />
         {children}
+        <BackToTop />
         <Analytics />
       </body>
     </html>

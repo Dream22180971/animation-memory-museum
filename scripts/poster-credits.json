@@ -1,11 +1,11 @@
 {
   "chaoshou-wuzhuang": {
     "name": "超兽武装",
-    "bangumiId": 33695,
-    "subject": "https://bgm.tv/subject/33695",
-    "matchedName": "超兽武装之勇者无惧",
-    "date": "",
-    "fetchedAt": "2026-09-25"
+    "bangumiId": 33693,
+    "subject": "https://bgm.tv/subject/33693",
+    "matchedName": "超兽武装之仁者无敌",
+    "date": "2011-04-14",
+    "fetchedAt": "2026-12-18"
   },
   "zhuzhuxia": {
     "name": "猪猪侠",
@@ -81,19 +81,19 @@
   },
   "daerduo-tutu": {
     "name": "大耳朵图图",
-    "bangumiId": 44676,
-    "subject": "https://bgm.tv/subject/44676",
-    "matchedName": "大耳朵图图",
-    "date": "",
-    "fetchedAt": "2026-09-25"
+    "subject": "https://www.bilibili.com/bangumi/media/md28230325",
+    "image": "https://i0.hdslb.com/bfs/bangumi/image/3070246cbc427614ef25a50e6d0d93a163817cb2.png",
+    "matchedName": "大耳朵图图 第一季",
+    "date": "2004-09-01",
+    "fetchedAt": "2026-12-18"
   },
   "huoli-shaonianwang": {
     "name": "火力少年王",
-    "bangumiId": 148702,
-    "subject": "https://bgm.tv/subject/148702",
-    "matchedName": "火力少年王3 动画版",
+    "bangumiId": 187075,
+    "subject": "https://bgm.tv/subject/187075",
+    "matchedName": "火力少年王 第一部",
     "date": "",
-    "fetchedAt": "2026-09-25"
+    "fetchedAt": "2026-12-18"
   },
   "jingling-shiji": {
     "name": "精灵世纪",
@@ -137,19 +137,19 @@
   },
   "balala-xiao-moxian": {
     "name": "巴啦啦小魔仙",
-    "bangumiId": 121596,
-    "subject": "https://bgm.tv/subject/121596",
-    "matchedName": "巴啦啦小魔仙之梦幻旋律",
-    "date": "",
-    "fetchedAt": "2026-09-25"
+    "bangumiId": 47536,
+    "subject": "https://bgm.tv/subject/47536",
+    "matchedName": "巴啦啦小魔仙",
+    "date": "2008-04-12",
+    "fetchedAt": "2026-12-18"
   },
   "doulong-zhanshi": {
     "name": "斗龙战士",
-    "bangumiId": 537580,
-    "subject": "https://bgm.tv/subject/537580",
-    "matchedName": "斗龙战士6",
-    "date": "",
-    "fetchedAt": "2026-09-25"
+    "subject": "https://www.iqiyi.com/a_x5sepdbvh5.html",
+    "image": "https://pic1.iqiyipic.com/image/20260713/f1/05/a_101206876_m_601_480_640.jpg",
+    "matchedName": "斗龙战士 第一季",
+    "date": "2011-08-15",
+    "fetchedAt": "2026-12-18"
   },
   "xiyou-1999": {
     "name": "西游记",
@@ -177,11 +177,11 @@
   },
   "shenchu-xiaofugui": {
     "name": "神厨小福贵",
-    "bangumiId": 96759,
-    "subject": "https://bgm.tv/subject/96759",
+    "subject": "https://www.iqiyi.com/a_pkzgx6wdql.html",
+    "image": "https://pic4.iqiyipic.com/image/20260713/28/05/a_101206897_m_601_480_640.jpg",
     "matchedName": "神厨小福贵",
-    "date": "",
-    "fetchedAt": "2026-09-25"
+    "date": "2007-08-01",
+    "fetchedAt": "2026-12-18"
   },
   "jinglingmeng-yeluoli": {
     "name": "精灵梦叶罗丽",
@@ -273,10 +273,10 @@
   },
   "mole-manor": {
     "name": "摩尔庄园",
-    "bangumiId": 337456,
-    "subject": "https://bgm.tv/subject/337456",
-    "matchedName": "摩尔庄园",
+    "subject": "https://www.iqiyi.com/a_19rrgjak48.html",
+    "image": "https://pic6.iqiyipic.com/image/20141220/ef/85/12/a_200270068_l_601_m1_480_640.jpg",
+    "matchedName": "摩尔庄园第一季",
     "date": "2011-06-20",
-    "fetchedAt": "2026-09-25"
+    "fetchedAt": "2026-12-18"
   }
 }

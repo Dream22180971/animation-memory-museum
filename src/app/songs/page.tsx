@@ -12,11 +12,12 @@ export const metadata: Metadata = pageMetadata({
 
 export default function SongsPage() {
   return (
-    <div className="relative min-h-screen bg-[#070806] text-[#fff3df] vignette">
-      <div className="dust-layer" aria-hidden="true" />
+    <div className="museum-page relative min-h-screen">
       <Navbar />
-      <main className="pb-16 pt-[104px]">
-        <SongCards />
+      <main className="page-main">
+        <div className="site-shell">
+          <SongCards />
+        </div>
       </main>
       <Footer />
     </div>

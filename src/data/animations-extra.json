@@ -1,0 +1,4169 @@
+{
+  "animations": [
+    {
+      "id": 57,
+      "slug": "shuke-beita",
+      "name": "舒克和贝塔",
+      "year": 1989,
+      "genre": [
+        "冒险",
+        "童话",
+        "经典"
+      ],
+      "color": "#d9ad4d",
+      "description": "开飞机的老鼠舒克和开坦克的老鼠贝塔离开各自家庭，结伴闯荡世界，用善良和勇气赢得朋友与尊重。",
+      "poster": "/images/posters/real/shuke-beita.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E8%88%92%E5%85%8B%E5%92%8C%E8%B4%9D%E5%A1%94",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "舒克",
+          "role": "飞行员老鼠",
+          "bio": "驾驶直升机的小老鼠，勇敢又爱帮助别人。"
+        },
+        {
+          "name": "贝塔",
+          "role": "坦克手老鼠",
+          "bio": "驾驶坦克的小老鼠，脾气直爽，重情重义。"
+        },
+        {
+          "name": "皮皮鲁",
+          "role": "人类好友",
+          "bio": "古灵精怪的男孩，是舒克和贝塔的人类朋友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E8%88%92%E5%85%8B%E5%92%8C%E8%B4%9D%E5%A1%94"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E8%88%92%E5%85%8B%E5%92%8C%E8%B4%9D%E5%A1%94"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "舒克舒克舒克，开飞机的舒克！",
+          "speaker": "舒克",
+          "context": "童年经典主题曲歌词"
+        },
+        {
+          "line": "贝塔贝塔贝塔，开坦克的贝塔！",
+          "speaker": "贝塔",
+          "context": "经典开场自我介绍"
+        }
+      ],
+      "songs": [
+        {
+          "name": "舒克与贝塔",
+          "type": "主题曲",
+          "singer": "小荧星合唱团"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E8%88%92%E5%85%8B%E5%92%8C%E8%B4%9D%E5%A1%94",
+      "relations": [
+        {
+          "from": "舒克",
+          "to": "贝塔",
+          "label": "搭档"
+        },
+        {
+          "from": "舒克",
+          "to": "皮皮鲁",
+          "label": "好友"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "slug": "afanti",
+      "name": "阿凡提的故事",
+      "year": 1979,
+      "genre": [
+        "喜剧",
+        "民间故事",
+        "经典"
+      ],
+      "color": "#d6a04b",
+      "description": "聪明的阿凡提骑着小毛驴走遍西域，用机智和幽默捉弄贪婪的巴依老爷，替穷苦百姓解围。",
+      "poster": "/images/posters/real/afanti.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%98%BF%E5%87%A1%E6%8F%90%E7%9A%84%E6%95%85%E4%BA%8B",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "阿凡提",
+          "role": "民间智者",
+          "bio": "留着山羊胡、倒骑毛驴的聪明人，最爱打抱不平。"
+        },
+        {
+          "name": "巴依老爷",
+          "role": "贪婪财主",
+          "bio": "爱财又爱面子的财主，总被阿凡提捉弄得团团转。"
+        },
+        {
+          "name": "小毛驴",
+          "role": "阿凡提的伙伴",
+          "bio": "陪伴阿凡提走南闯北的毛驴，机灵又通人性。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%98%BF%E5%87%A1%E6%8F%90%E7%9A%84%E6%95%85%E4%BA%8B"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%98%BF%E5%87%A1%E6%8F%90%E7%9A%84%E6%95%85%E4%BA%8B"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "沙子一袋子，金子一屋子。",
+          "speaker": "巴依老爷",
+          "context": "《种金子》里的贪心美梦"
+        },
+        {
+          "line": "巴依老爷，您又有什么烦恼？",
+          "speaker": "阿凡提",
+          "context": "替穷人出气前的经典开场"
+        }
+      ],
+      "songs": [
+        {
+          "name": "人人都叫我阿凡提",
+          "type": "主题曲",
+          "singer": "尼格买提"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%98%BF%E5%87%A1%E6%8F%90%E7%9A%84%E6%95%85%E4%BA%8B",
+      "relations": [
+        {
+          "from": "阿凡提",
+          "to": "巴依老爷",
+          "label": "斗智对手"
+        },
+        {
+          "from": "阿凡提",
+          "to": "小毛驴",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "slug": "fengshenbang",
+      "name": "封神榜传奇",
+      "year": 1999,
+      "genre": [
+        "神话",
+        "冒险",
+        "经典"
+      ],
+      "color": "#c76b45",
+      "description": "商末纣王无道，姜子牙辅佐武王伐纣，哪吒等神将各显神通，在封神大战中与妲己一方的妖仙斗法。",
+      "poster": "/images/posters/real/fengshenbang.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%B0%81%E7%A5%9E%E6%A6%9C%E4%BC%A0%E5%A5%87",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "姜子牙",
+          "role": "西周军师",
+          "bio": "白发苍苍却运筹帷幄的军师，奉命辅佐武王伐纣。"
+        },
+        {
+          "name": "哪吒",
+          "role": "少年神将",
+          "bio": "脚踏风火轮、手握乾坤圈的小英雄。"
+        },
+        {
+          "name": "妲己",
+          "role": "商朝妖妃",
+          "bio": "迷惑纣王的千年狐妖，是封神大战的幕后黑手之一。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%81%E7%A5%9E%E6%A6%9C%E4%BC%A0%E5%A5%87"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%B0%81%E7%A5%9E%E6%A6%9C%E4%BC%A0%E5%A5%87"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "一个神话就是浪花一朵，一个神话就是泪珠一颗。",
+          "speaker": "主题曲《神的传说》",
+          "context": "回望封神故事的片头曲"
+        },
+        {
+          "line": "道友请留步。",
+          "speaker": "申公豹",
+          "context": "封神系列最有名的“危险邀请”"
+        }
+      ],
+      "songs": [
+        {
+          "name": "神的传说",
+          "type": "片头曲",
+          "singer": "罗雨、霍永刚"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%B0%81%E7%A5%9E%E6%A6%9C%E4%BC%A0%E5%A5%87",
+      "relations": [
+        {
+          "from": "姜子牙",
+          "to": "哪吒",
+          "label": "师徒"
+        },
+        {
+          "from": "姜子牙",
+          "to": "妲己",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "xiaobei-liulangji",
+      "name": "小贝流浪记",
+      "year": 1999,
+      "genre": [
+        "成长",
+        "冒险",
+        "动物"
+      ],
+      "color": "#7dafc7",
+      "description": "小猫小贝意外离开妈妈，独自在城市与山林间流浪，一路结识伙伴、学会独立，最终踏上回家之路。",
+      "poster": "/images/posters/real/xiaobei-liulangji.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%B0%8F%E8%B4%9D%E6%B5%81%E6%B5%AA%E8%AE%B0",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "小贝",
+          "role": "流浪小猫",
+          "bio": "原本胆小的家猫，在流浪中学会靠自己生存。"
+        },
+        {
+          "name": "妈妈",
+          "role": "猫妈妈",
+          "bio": "温柔又严格，教会小贝独立面对世界。"
+        },
+        {
+          "name": "小宝",
+          "role": "小贝的同伴",
+          "bio": "被娇惯的小猫，与小贝形成鲜明对比。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E8%B4%9D%E6%B5%81%E6%B5%AA%E8%AE%B0"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%B0%8F%E8%B4%9D%E6%B5%81%E6%B5%AA%E8%AE%B0"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "小贝，你要学会自己长大。",
+          "speaker": "妈妈",
+          "context": "临别前的叮嘱"
+        }
+      ],
+      "songs": [
+        {
+          "name": "我长大了",
+          "type": "片头曲",
+          "singer": "西城区少年宫合唱团"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%B0%8F%E8%B4%9D%E6%B5%81%E6%B5%AA%E8%AE%B0",
+      "relations": [
+        {
+          "from": "小贝",
+          "to": "妈妈",
+          "label": "母子"
+        },
+        {
+          "from": "小贝",
+          "to": "小宝",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "renshen-wangguo",
+      "name": "人参王国",
+      "year": 1997,
+      "genre": [
+        "神话",
+        "冒险",
+        "经典"
+      ],
+      "color": "#c99a4b",
+      "description": "长白山里的人参王国遭到妖魔侵扰，人参娃和伙伴们踏上冒险，守护家园与长白山传说。",
+      "poster": "/images/posters/real/renshen-wangguo.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%BA%BA%E5%8F%82%E7%8E%8B%E5%9B%BD",
+      "addedAt": "2026-12-18",
+      "studio": "吉林电视台动画部",
+      "broadcastPlatform": "吉林电视台",
+      "characters": [
+        {
+          "name": "人参娃",
+          "role": "人参王国小王子",
+          "bio": "长白山上的人参精灵，机灵勇敢，守护家园。"
+        },
+        {
+          "name": "人参爷爷",
+          "role": "王国长者",
+          "bio": "见多识广的人参长老，为人参娃指引方向。"
+        },
+        {
+          "name": "狼王",
+          "role": "反派首领",
+          "bio": "觊觎人参王国的妖魔头领，屡次进犯长白山。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%BA%E5%8F%82%E7%8E%8B%E5%9B%BD"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%BA%BA%E5%8F%82%E7%8E%8B%E5%9B%BD"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "古老神秘的长白山，有一个人参王国。",
+          "speaker": "开场旁白",
+          "context": "国产木偶动画的经典开场"
+        },
+        {
+          "line": "长白山的参娃娃，谁也不许欺负！",
+          "speaker": "人参娃",
+          "context": "守护家园时的宣言"
+        }
+      ],
+      "songs": [
+        {
+          "name": "人参娃",
+          "type": "片头曲",
+          "singer": "长春市少年宫合唱班"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%BA%BA%E5%8F%82%E7%8E%8B%E5%9B%BD",
+      "relations": [
+        {
+          "from": "人参娃",
+          "to": "人参爷爷",
+          "label": "祖孙"
+        },
+        {
+          "from": "人参娃",
+          "to": "狼王",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "xiaohu-huanxiang",
+      "name": "小虎还乡",
+      "year": 2003,
+      "genre": [
+        "环保",
+        "冒险",
+        "动物"
+      ],
+      "color": "#d08d49",
+      "description": "小白虎小虎误入人类世界，在男孩大龙的帮助下躲避偷猎者，穿越山林寻找自己的家园。",
+      "poster": "/images/posters/real/xiaohu-huanxiang.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%B0%8F%E8%99%8E%E8%BF%98%E4%B9%A1",
+      "addedAt": "2026-12-18",
+      "studio": "央视动画",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "小虎",
+          "role": "小白虎",
+          "bio": "稀有白虎幼崽，一心想要回到大森林。"
+        },
+        {
+          "name": "大龙",
+          "role": "乡村男孩",
+          "bio": "善良勇敢的男孩，决心护送小虎回家。"
+        },
+        {
+          "name": "猎人",
+          "role": "偷猎者",
+          "bio": "为了利益追捕小虎的反派角色。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E8%99%8E%E8%BF%98%E4%B9%A1"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%B0%8F%E8%99%8E%E8%BF%98%E4%B9%A1"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我要回到大森林去！",
+          "speaker": "小虎",
+          "context": "望着远方山林时"
+        },
+        {
+          "line": "别怕，小虎，我送你回家。",
+          "speaker": "大龙",
+          "context": "结伴归途"
+        }
+      ],
+      "songs": [
+        {
+          "name": "回家的路",
+          "type": "片头曲",
+          "singer": "汪正正"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%B0%8F%E8%99%8E%E8%BF%98%E4%B9%A1",
+      "relations": [
+        {
+          "from": "小虎",
+          "to": "大龙",
+          "label": "伙伴"
+        },
+        {
+          "from": "小虎",
+          "to": "猎人",
+          "label": "追逃对手"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "slug": "mading-de-zaochen",
+      "name": "马丁的早晨",
+      "year": 2003,
+      "genre": [
+        "奇幻",
+        "日常",
+        "喜剧"
+      ],
+      "color": "#7e9fd0",
+      "description": "男孩马丁每天早晨醒来都会变成不同身份或模样，他和好友郭莫、罗娜一起应对随之而来的奇妙麻烦。",
+      "poster": "/images/posters/real/mading-de-zaochen.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%A9%AC%E4%B8%81%E7%9A%84%E6%97%A9%E6%99%A8",
+      "addedAt": "2026-12-18",
+      "studio": "上海今日动画",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "马丁",
+          "role": "百变男孩",
+          "bio": "每天醒来都会拥有新身份的普通男孩。"
+        },
+        {
+          "name": "郭莫",
+          "role": "马丁的好友",
+          "bio": "总陪着马丁一起冒险的忠实朋友。"
+        },
+        {
+          "name": "罗娜",
+          "role": "马丁的同学",
+          "bio": "聪明细心的女孩，常帮马丁解决问题。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%A9%AC%E4%B8%81%E7%9A%84%E6%97%A9%E6%99%A8"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%A9%AC%E4%B8%81%E7%9A%84%E6%97%A9%E6%99%A8"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "马丁马丁，每天早晨你醒来，有个角色在等待。",
+          "speaker": "主题曲《马丁的早晨》",
+          "context": "童年最熟悉的设定"
+        },
+        {
+          "line": "今天的我，又会是谁呢？",
+          "speaker": "马丁",
+          "context": "每天醒来面对全新身份"
+        }
+      ],
+      "songs": [
+        {
+          "name": "马丁的早晨主题曲",
+          "type": "片头曲",
+          "singer": "待确认"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%A9%AC%E4%B8%81%E7%9A%84%E6%97%A9%E6%99%A8",
+      "relations": [
+        {
+          "from": "马丁",
+          "to": "郭莫",
+          "label": "好友"
+        },
+        {
+          "from": "马丁",
+          "to": "罗娜",
+          "label": "同学"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "slug": "dianji-xiaozi",
+      "name": "电击小子",
+      "year": 2009,
+      "genre": [
+        "科幻",
+        "冒险",
+        "热血"
+      ],
+      "color": "#efb74a",
+      "description": "少年熊小光意外获得能变身的电击小子机器人，他与伙伴们对抗邪恶势力，守护城市和身边的人。",
+      "poster": "/images/posters/real/dianji-xiaozi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%94%B5%E5%87%BB%E5%B0%8F%E5%AD%90",
+      "addedAt": "2026-12-18",
+      "studio": "奥飞动漫",
+      "broadcastPlatform": "嘉佳卡通",
+      "characters": [
+        {
+          "name": "熊小光",
+          "role": "电击小子变身者",
+          "bio": "活泼勇敢的少年，能与电击小子合体战斗。"
+        },
+        {
+          "name": "电击小子",
+          "role": "战斗机器人",
+          "bio": "拥有电击能力的机器人伙伴。"
+        },
+        {
+          "name": "唐吉",
+          "role": "小光好友",
+          "bio": "小光的同学兼冒险伙伴，鬼点子很多。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%B5%E5%87%BB%E5%B0%8F%E5%AD%90"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%94%B5%E5%87%BB%E5%B0%8F%E5%AD%90"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我叫电击小子……完了，电量不足了！",
+          "speaker": "电击小子",
+          "context": "搞笑名场面"
+        },
+        {
+          "line": "电击小子，变身！",
+          "speaker": "熊小光",
+          "context": "变身口号"
+        }
+      ],
+      "songs": [
+        {
+          "name": "电击小子",
+          "type": "片头曲",
+          "singer": "何晶晶"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%94%B5%E5%87%BB%E5%B0%8F%E5%AD%90",
+      "relations": [
+        {
+          "from": "熊小光",
+          "to": "电击小子",
+          "label": "搭档"
+        },
+        {
+          "from": "熊小光",
+          "to": "唐吉",
+          "label": "好友"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "lanmao-longqituan",
+      "name": "蓝猫龙骑团",
+      "year": 2009,
+      "genre": [
+        "科幻",
+        "机甲",
+        "冒险"
+      ],
+      "color": "#5f9bd6",
+      "description": "蓝猫加入龙骑团，与伙伴们驾驶机械龙对抗邪恶势力，在冒险中学习团队合作与勇气。",
+      "poster": "/images/posters/real/lanmao-longqituan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E8%93%9D%E7%8C%AB%E9%BE%99%E9%AA%91%E5%9B%A2",
+      "addedAt": "2026-12-18",
+      "studio": "三辰卡通",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "蓝猫",
+          "role": "龙骑团队长",
+          "bio": "机智果敢的蓝猫，是龙骑团的核心。"
+        },
+        {
+          "name": "巴豆",
+          "role": "龙骑团伙伴",
+          "bio": "爱耍宝的伙伴，关键时刻很可靠。"
+        },
+        {
+          "name": "龙骑",
+          "role": "机械龙",
+          "bio": "蓝猫的机械龙搭档，能变形战斗。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E8%93%9D%E7%8C%AB%E9%BE%99%E9%AA%91%E5%9B%A2"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E8%93%9D%E7%8C%AB%E9%BE%99%E9%AA%91%E5%9B%A2"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "龙骑团，出发！",
+          "speaker": "蓝猫",
+          "context": "执行任务前"
+        }
+      ],
+      "songs": [
+        {
+          "name": "龙骑伙伴",
+          "type": "片头曲",
+          "singer": "刘维"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E8%93%9D%E7%8C%AB%E9%BE%99%E9%AA%91%E5%9B%A2",
+      "relations": [
+        {
+          "from": "蓝猫",
+          "to": "巴豆",
+          "label": "伙伴"
+        },
+        {
+          "from": "蓝猫",
+          "to": "龙骑",
+          "label": "搭档"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "leisudeng-shandian",
+      "name": "雷速登闪电冲线",
+      "year": 2006,
+      "genre": [
+        "竞技",
+        "热血",
+        "赛车"
+      ],
+      "color": "#e87d4d",
+      "description": "少年凌风与伙伴们投身迷你四驱车比赛，在一次次竞速中以速度、友情和不服输的精神挑战强敌。",
+      "poster": "/images/posters/real/leisudeng-shandian.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%9B%B7%E9%80%9F%E7%99%BB%E9%97%AA%E7%94%B5%E5%86%B2%E7%BA%BF",
+      "addedAt": "2026-12-18",
+      "studio": "奥飞动漫",
+      "broadcastPlatform": "南方少儿频道",
+      "characters": [
+        {
+          "name": "凌风",
+          "role": "少年赛车手",
+          "bio": "热爱四驱车的少年，梦想站上冠军领奖台。"
+        },
+        {
+          "name": "凌云",
+          "role": "凌风的哥哥",
+          "bio": "实力强劲的赛车手，也是凌风追赶的目标。"
+        },
+        {
+          "name": "小雪",
+          "role": "车队伙伴",
+          "bio": "细心的车队成员，负责赛车调试。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%B7%E9%80%9F%E7%99%BB%E9%97%AA%E7%94%B5%E5%86%B2%E7%BA%BF"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%9B%B7%E9%80%9F%E7%99%BB%E9%97%AA%E7%94%B5%E5%86%B2%E7%BA%BF"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "闪电漂移！",
+          "speaker": "凌风",
+          "context": "经典赛车招式"
+        },
+        {
+          "line": "刀片超车！",
+          "speaker": "凌云",
+          "context": "兄弟对决的招牌招式"
+        }
+      ],
+      "songs": [
+        {
+          "name": "Flash! Dash!",
+          "type": "片头曲",
+          "singer": "潘松和"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%9B%B7%E9%80%9F%E7%99%BB%E9%97%AA%E7%94%B5%E5%86%B2%E7%BA%BF",
+      "relations": [
+        {
+          "from": "凌风",
+          "to": "凌云",
+          "label": "兄弟与对手"
+        },
+        {
+          "from": "凌风",
+          "to": "小雪",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "zhanlong-siqi",
+      "name": "战龙四驱",
+      "year": 2009,
+      "genre": [
+        "竞技",
+        "热血",
+        "冒险"
+      ],
+      "color": "#e26a49",
+      "description": "少年韦天龙为追寻哥哥的步伐进入四驱车赛场，与队友一起改装赛车、参加大赛，经历挫折与成长。",
+      "poster": "/images/posters/real/zhanlong-siqi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%88%98%E9%BE%99%E5%9B%9B%E9%A9%B1",
+      "addedAt": "2026-12-18",
+      "studio": "奥飞动漫",
+      "broadcastPlatform": "广东卫视",
+      "characters": [
+        {
+          "name": "韦天龙",
+          "role": "少年车手",
+          "bio": "对四驱车充满热情的少年，渴望证明自己。"
+        },
+        {
+          "name": "韦天飞",
+          "role": "哥哥",
+          "bio": "技术高超的车手，在赛场上不断激励弟弟。"
+        },
+        {
+          "name": "蓝玲",
+          "role": "车队伙伴",
+          "bio": "活泼的女孩，是韦天龙最信任的队友之一。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E9%BE%99%E5%9B%9B%E9%A9%B1"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%88%98%E9%BE%99%E5%9B%9B%E9%A9%B1"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "四驱车也是伙伴，我会带着它一起赢！",
+          "speaker": "韦天龙",
+          "context": "调试赛车时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "飞龙",
+          "type": "片头曲",
+          "singer": "潘松和"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%88%98%E9%BE%99%E5%9B%9B%E9%A9%B1",
+      "relations": [
+        {
+          "from": "韦天龙",
+          "to": "韦天飞",
+          "label": "兄弟"
+        },
+        {
+          "from": "韦天龙",
+          "to": "蓝玲",
+          "label": "好友"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "slug": "chao-zineng-zuqiu",
+      "name": "超智能足球",
+      "year": 2010,
+      "genre": [
+        "运动",
+        "热血",
+        "科幻"
+      ],
+      "color": "#5eae6a",
+      "description": "少年高迅带领赤足队操作超智能足球机器人参加大赛，在绿茵场上与各国强队较量，追逐冠军梦想。",
+      "poster": "/images/posters/real/chao-zineng-zuqiu.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E8%B6%85%E6%99%BA%E8%83%BD%E8%B6%B3%E7%90%83",
+      "addedAt": "2026-12-18",
+      "studio": "方块动漫",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "高迅",
+          "role": "赤足队队长",
+          "bio": "热爱足球的少年，擅长临场指挥。"
+        },
+        {
+          "name": "奥尼",
+          "role": "足球机器人",
+          "bio": "高迅的智能机器人前锋，速度极快。"
+        },
+        {
+          "name": "花王",
+          "role": "赤足队队员",
+          "bio": "性格开朗的队友，负责中场组织。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B6%85%E6%99%BA%E8%83%BD%E8%B6%B3%E7%90%83"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E8%B6%85%E6%99%BA%E8%83%BD%E8%B6%B3%E7%90%83"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "足球是十一个人的运动，少了谁都不行。",
+          "speaker": "高迅",
+          "context": "团队信念"
+        },
+        {
+          "line": "比赛不到最后一秒，就还没有结束。",
+          "speaker": "潜龙",
+          "context": "逆境中的坚持"
+        }
+      ],
+      "songs": [
+        {
+          "name": "超智能足球",
+          "type": "主题曲",
+          "singer": "果味VC"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E8%B6%85%E6%99%BA%E8%83%BD%E8%B6%B3%E7%90%83",
+      "relations": [
+        {
+          "from": "高迅",
+          "to": "奥尼",
+          "label": "搭档"
+        },
+        {
+          "from": "高迅",
+          "to": "花王",
+          "label": "队友"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "luoke-wangguo",
+      "name": "洛克王国大冒险",
+      "year": 2013,
+      "genre": [
+        "魔法",
+        "冒险",
+        "奇幻"
+      ],
+      "color": "#8a6fd1",
+      "description": "小魔法师洛克和公主可丽希亚等伙伴踏上洛克王国的冒险旅程，学习魔法、化解危机，对抗恩佐的阴谋。",
+      "poster": "/images/posters/real/luoke-wangguo.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD%E5%A4%A7%E5%86%92%E9%99%A9",
+      "addedAt": "2026-12-18",
+      "studio": "腾讯互动娱乐",
+      "broadcastPlatform": "金鹰卡通",
+      "characters": [
+        {
+          "name": "洛克",
+          "role": "小魔法师",
+          "bio": "天真勇敢的少年魔法师，梦想成为王国守护者。"
+        },
+        {
+          "name": "可丽希亚",
+          "role": "公主",
+          "bio": "洛克王国的公主，聪明又爱冒险。"
+        },
+        {
+          "name": "恩佐",
+          "role": "反派魔法师",
+          "bio": "渴望力量的魔法师，屡次给王国制造危机。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD%E5%A4%A7%E5%86%92%E9%99%A9"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD%E5%A4%A7%E5%86%92%E9%99%A9"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "魔法不是用来欺负人的！",
+          "speaker": "洛克",
+          "context": "面对黑魔法时"
+        },
+        {
+          "line": "真正的魔法，是守护朋友的勇气。",
+          "speaker": "洛克",
+          "context": "冒险信条"
+        }
+      ],
+      "songs": [
+        {
+          "name": "魔法时刻",
+          "type": "片头曲",
+          "singer": "RTA少年组"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD%E5%A4%A7%E5%86%92%E9%99%A9",
+      "relations": [
+        {
+          "from": "洛克",
+          "to": "可丽希亚",
+          "label": "伙伴"
+        },
+        {
+          "from": "洛克",
+          "to": "恩佐",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "meishi-damaoxian",
+      "name": "美食大冒险",
+      "year": 2014,
+      "genre": [
+        "美食",
+        "冒险",
+        "喜剧"
+      ],
+      "color": "#e49a4a",
+      "description": "包子包强和一群美食伙伴乘着蒸盒号环游世界，寻找传说中的美食秘籍，与反派斗智斗勇。",
+      "poster": "/images/posters/real/meishi-damaoxian.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%BE%8E%E9%A3%9F%E5%A4%A7%E5%86%92%E9%99%A9",
+      "addedAt": "2026-12-18",
+      "studio": "广州易动文化",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "包强",
+          "role": "包子",
+          "bio": "热血又爱吃的包子少年，是团队的开心果。"
+        },
+        {
+          "name": "四海",
+          "role": "面条",
+          "bio": "擅长功夫的面条伙伴，讲义气。"
+        },
+        {
+          "name": "伊巧巧",
+          "role": "美食伙伴",
+          "bio": "聪明机灵的伙伴，总能想出好点子。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E9%A3%9F%E5%A4%A7%E5%86%92%E9%99%A9"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%BE%8E%E9%A3%9F%E5%A4%A7%E5%86%92%E9%99%A9"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "只要心中有美食，哪里都是冒险！",
+          "speaker": "包强",
+          "context": "出发前豪言"
+        },
+        {
+          "line": "蒸盒号，启航！",
+          "speaker": "包强",
+          "context": "启航口令"
+        }
+      ],
+      "songs": [
+        {
+          "name": "蒸盒号之歌",
+          "type": "主题曲",
+          "singer": "GYN小云、刘婷婷"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%BE%8E%E9%A3%9F%E5%A4%A7%E5%86%92%E9%99%A9",
+      "relations": [
+        {
+          "from": "包强",
+          "to": "伊巧巧",
+          "label": "伙伴"
+        },
+        {
+          "from": "包强",
+          "to": "四海",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "jingju-mao",
+      "name": "京剧猫",
+      "year": 2015,
+      "genre": [
+        "冒险",
+        "热血",
+        "国风"
+      ],
+      "color": "#c84c4c",
+      "description": "小猫白糖踏上成为京剧猫的旅程，与伙伴们用京剧武艺对抗混沌势力，守护猫土世界的和平。",
+      "poster": "/images/posters/real/jingju-mao.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%BA%AC%E5%89%A7%E7%8C%AB",
+      "addedAt": "2026-12-18",
+      "studio": "璀璨星空文化",
+      "broadcastPlatform": "卡酷少儿",
+      "characters": [
+        {
+          "name": "白糖",
+          "role": "小猫",
+          "bio": "乐观贪吃的小猫，梦想成为京剧猫。"
+        },
+        {
+          "name": "武崧",
+          "role": "京剧猫伙伴",
+          "bio": "外冷内热的少年，擅长武戏。"
+        },
+        {
+          "name": "小青",
+          "role": "京剧猫伙伴",
+          "bio": "聪明伶俐，是团队里的点子王。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%AC%E5%89%A7%E7%8C%AB"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%BA%AC%E5%89%A7%E7%8C%AB"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我要成为最强的京剧猫！",
+          "speaker": "白糖",
+          "context": "立下梦想时"
+        },
+        {
+          "line": "没有血统又怎样，我偏要证明给他们看！",
+          "speaker": "白糖",
+          "context": "不甘被轻视时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "京剧猫",
+          "type": "片头曲",
+          "singer": "胡莎莎、曹洋、周品"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%BA%AC%E5%89%A7%E7%8C%AB",
+      "relations": [
+        {
+          "from": "白糖",
+          "to": "武崧",
+          "label": "伙伴"
+        },
+        {
+          "from": "白糖",
+          "to": "小青",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "aotu-shijie",
+      "name": "凹凸世界",
+      "year": 2015,
+      "genre": [
+        "科幻",
+        "竞技",
+        "冒险"
+      ],
+      "color": "#e7c34c",
+      "description": "少年金参加凹凸大赛，与格瑞、凯莉等伙伴在残酷比赛和神秘规则中闯关，寻找改变命运的机会。",
+      "poster": "/images/posters/real/aotu-shijie.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C",
+      "addedAt": "2026-12-18",
+      "studio": "七创社",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "金",
+          "role": "参赛少年",
+          "bio": "热血直率的少年，为了改变命运参加大赛。"
+        },
+        {
+          "name": "格瑞",
+          "role": "金的伙伴",
+          "bio": "冷静沉稳的参赛者，实力强劲。"
+        },
+        {
+          "name": "凯莉",
+          "role": "参赛者",
+          "bio": "神秘又活泼的少女，总有自己的算盘。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我要用自己的方式赢下去！",
+          "speaker": "金",
+          "context": "比赛陷入绝境时"
+        },
+        {
+          "line": "骑士的剑，绝不会向弱者挥下。",
+          "speaker": "安迷修",
+          "context": "骑士的信条"
+        }
+      ],
+      "songs": [
+        {
+          "name": "无礼之徒",
+          "type": "片头曲",
+          "singer": "林方舟"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C",
+      "relations": [
+        {
+          "from": "金",
+          "to": "格瑞",
+          "label": "伙伴"
+        },
+        {
+          "from": "金",
+          "to": "凯莉",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "huli-xiaohongniang",
+      "name": "狐妖小红娘",
+      "year": 2015,
+      "genre": [
+        "奇幻",
+        "恋爱",
+        "国风"
+      ],
+      "color": "#e2718f",
+      "description": "小红娘涂山苏苏与少年道士白月初组成搭档，为前世今生的恋人牵线续缘，在一次次任务中揭开前尘往事。",
+      "poster": "/images/posters/real/huli-xiaohongniang.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%8B%90%E5%A6%96%E5%B0%8F%E7%BA%A2%E5%A8%98",
+      "addedAt": "2026-12-18",
+      "studio": "绘梦动画",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "涂山苏苏",
+          "role": "红线仙",
+          "bio": "天真努力的狐妖少女，梦想成为合格红线仙。"
+        },
+        {
+          "name": "白月初",
+          "role": "少年道士",
+          "bio": "贪吃又聪明的道士，是苏苏的搭档。"
+        },
+        {
+          "name": "涂山红红",
+          "role": "狐妖之王",
+          "bio": "强大温柔的姐姐，是苏苏最敬重的人。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8B%90%E5%A6%96%E5%B0%8F%E7%BA%A2%E5%A8%98"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%8B%90%E5%A6%96%E5%B0%8F%E7%BA%A2%E5%A8%98"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "道士哥哥，我们一起去帮他们续缘吧！",
+          "speaker": "涂山苏苏",
+          "context": "接到委托时"
+        },
+        {
+          "line": "如果我们能活着出去的话，万水千山，你愿意陪我一起看吗？",
+          "speaker": "王权富贵",
+          "context": "王权篇最难忘的约定"
+        }
+      ],
+      "songs": [
+        {
+          "name": "梦回还",
+          "type": "片头曲",
+          "singer": "呦猫UNEKO"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%8B%90%E5%A6%96%E5%B0%8F%E7%BA%A2%E5%A8%98",
+      "relations": [
+        {
+          "from": "涂山苏苏",
+          "to": "白月初",
+          "label": "搭档"
+        },
+        {
+          "from": "涂山苏苏",
+          "to": "涂山红红",
+          "label": "姐妹"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "yiren-zhixia",
+      "name": "一人之下",
+      "year": 2016,
+      "genre": [
+        "奇幻",
+        "热血",
+        "悬疑"
+      ],
+      "color": "#c8b34b",
+      "description": "大学生张楚岚因爷爷遗体和神秘功法被卷入异人世界，与失忆少女冯宝宝一起追查真相，面对各方势力。",
+      "poster": "/images/posters/real/yiren-zhixia.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B",
+      "addedAt": "2026-12-18",
+      "studio": "绘梦动画",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "张楚岚",
+          "role": "异人",
+          "bio": "看似普通的大学生，实则身怀神秘功法。"
+        },
+        {
+          "name": "冯宝宝",
+          "role": "神秘少女",
+          "bio": "失去记忆的少女，身手深不可测。"
+        },
+        {
+          "name": "张灵玉",
+          "role": "龙虎山道长",
+          "bio": "高冷正直的年轻道士，与张楚岚亦敌亦友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "宝儿姐，别一言不合就埋人啊！",
+          "speaker": "张楚岚",
+          "context": "被冯宝宝吓到时"
+        },
+        {
+          "line": "他们说我瓜，其实我一点都不瓜，大多数时候我都机智得很。",
+          "speaker": "冯宝宝",
+          "context": "宝儿姐的自我评价"
+        }
+      ],
+      "songs": [
+        {
+          "name": "异人",
+          "type": "片头曲",
+          "singer": "丁思文、王朝"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B",
+      "relations": [
+        {
+          "from": "张楚岚",
+          "to": "冯宝宝",
+          "label": "搭档"
+        },
+        {
+          "from": "张楚岚",
+          "to": "张灵玉",
+          "label": "对手与朋友"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "zhenhunjie",
+      "name": "镇魂街",
+      "year": 2016,
+      "genre": [
+        "奇幻",
+        "热血",
+        "战斗"
+      ],
+      "color": "#b55a45",
+      "description": "大学生夏铃误入镇魂街，与罗刹街镇魂将曹焱兵相遇，在守护灵与恶灵交织的世界里并肩作战。",
+      "poster": "/images/posters/real/zhenhunjie.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%95%87%E9%AD%82%E8%A1%97",
+      "addedAt": "2026-12-18",
+      "studio": "艾尔平方",
+      "broadcastPlatform": "优酷",
+      "characters": [
+        {
+          "name": "曹焱兵",
+          "role": "罗刹街镇魂将",
+          "bio": "守护罗刹街的年轻镇魂将，拥有强大守护灵。"
+        },
+        {
+          "name": "夏铃",
+          "role": "大学生",
+          "bio": "误入镇魂街的普通女孩，逐渐发现自己的特别之处。"
+        },
+        {
+          "name": "曹玄亮",
+          "role": "曹焱兵的哥哥",
+          "bio": "温柔可靠的兄长，是曹焱兵成长路上的重要人物。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%95%87%E9%AD%82%E8%A1%97"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%95%87%E9%AD%82%E8%A1%97"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "这条镇魂街，我说了算！",
+          "speaker": "曹焱兵",
+          "context": "面对入侵者时"
+        },
+        {
+          "line": "末将于禁，愿为曹家世代赴汤蹈火！",
+          "speaker": "于禁",
+          "context": "殿后死战的托付"
+        }
+      ],
+      "songs": [
+        {
+          "name": "不愿回头",
+          "type": "主题曲",
+          "singer": "南征北战NZBZ"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%95%87%E9%AD%82%E8%A1%97",
+      "relations": [
+        {
+          "from": "曹焱兵",
+          "to": "夏铃",
+          "label": "伙伴"
+        },
+        {
+          "from": "曹焱兵",
+          "to": "曹玄亮",
+          "label": "兄弟"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "slug": "tianxing-jiuge",
+      "name": "天行九歌",
+      "year": 2016,
+      "genre": [
+        "历史",
+        "武侠",
+        "权谋"
+      ],
+      "color": "#7a6dc4",
+      "description": "战国末期，韩国公子韩非与卫庄、紫女等人组建流沙，在权谋与江湖中追查案件、对抗秦国势力。",
+      "poster": "/images/posters/real/tianxing-jiuge.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C",
+      "addedAt": "2026-12-18",
+      "studio": "玄机科技",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "韩非",
+          "role": "韩国公子",
+          "bio": "风流倜傥却心思缜密的公子，擅长运筹帷幄。"
+        },
+        {
+          "name": "紫女",
+          "role": "紫兰轩主人",
+          "bio": "神秘美丽的女子，掌握着大量情报。"
+        },
+        {
+          "name": "卫庄",
+          "role": "鬼谷传人",
+          "bio": "冷峻锋利的剑客，与韩非结为盟友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "七国的天下，我要九十九！",
+          "speaker": "韩非",
+          "context": "布局天下的野心"
+        },
+        {
+          "line": "法不阿贵，绳不挠曲。",
+          "speaker": "韩非",
+          "context": "法家信条"
+        }
+      ],
+      "songs": [
+        {
+          "name": "天行九歌",
+          "type": "片头曲",
+          "singer": "霍尊"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C",
+      "relations": [
+        {
+          "from": "韩非",
+          "to": "紫女",
+          "label": "合作"
+        },
+        {
+          "from": "韩非",
+          "to": "卫庄",
+          "label": "盟友"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "wugeng-ji",
+      "name": "武庚纪",
+      "year": 2016,
+      "genre": [
+        "神话",
+        "热血",
+        "战斗"
+      ],
+      "color": "#c96f4b",
+      "description": "商朝覆灭后，王子武庚沦为矿奴，他在逆境中觉醒力量，与伙伴白菜一起反抗神族统治。",
+      "poster": "/images/posters/real/wugeng-ji.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%AD%A6%E5%BA%9A%E7%BA%AA",
+      "addedAt": "2026-12-18",
+      "studio": "玄机科技",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "武庚",
+          "role": "商朝王子",
+          "bio": "国破家亡后沦为奴隶，却从未放弃反抗。"
+        },
+        {
+          "name": "白菜",
+          "role": "少女",
+          "bio": "善良坚韧的少女，是武庚最重要的伙伴。"
+        },
+        {
+          "name": "纣王",
+          "role": "武庚的父亲",
+          "bio": "敢于向神族挥剑的商王，用生命给儿子上了最后一课。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AD%A6%E5%BA%9A%E7%BA%AA"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%AD%A6%E5%BA%9A%E7%BA%AA"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我不信神，我只信手中的力量！",
+          "speaker": "武庚",
+          "context": "反抗神族时"
+        },
+        {
+          "line": "人的命运，应该由人自己决定！",
+          "speaker": "纣王",
+          "context": "反抗神族时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "热血无赖",
+          "type": "片头曲",
+          "singer": "林宥嘉"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%AD%A6%E5%BA%9A%E7%BA%AA",
+      "relations": [
+        {
+          "from": "武庚",
+          "to": "白菜",
+          "label": "伙伴"
+        },
+        {
+          "from": "武庚",
+          "to": "纣王",
+          "label": "父子"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "taiyi-xianmolu",
+      "name": "太乙仙魔录",
+      "year": 2016,
+      "genre": [
+        "仙侠",
+        "冒险",
+        "国风"
+      ],
+      "color": "#6fa8c9",
+      "description": "仙门弟子冷霜凝与龙易卷入仙魔两派的纷争，在历练中面对抉择、情义与天下苍生。",
+      "poster": "/images/posters/real/taiyi-xianmolu.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%A4%AA%E4%B9%99%E4%BB%99%E9%AD%94%E5%BD%95",
+      "addedAt": "2026-12-18",
+      "studio": "舞之动画",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "冷霜凝",
+          "role": "仙门弟子",
+          "bio": "冷静聪慧的仙门少女，修为出众。"
+        },
+        {
+          "name": "龙易",
+          "role": "少年",
+          "bio": "活泼冲动的少年，与冷霜凝结伴历练。"
+        },
+        {
+          "name": "天一子",
+          "role": "仙门师父",
+          "bio": "冷霜凝的师父，教导她坚守本心。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%AA%E4%B9%99%E4%BB%99%E9%AD%94%E5%BD%95"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%A4%AA%E4%B9%99%E4%BB%99%E9%AD%94%E5%BD%95"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "仙魔一念之间，我只求问心无愧。",
+          "speaker": "冷霜凝",
+          "context": "面对宗门纷争时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "御心",
+          "type": "主题曲",
+          "singer": "杀漠"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%A4%AA%E4%B9%99%E4%BB%99%E9%AD%94%E5%BD%95",
+      "relations": [
+        {
+          "from": "冷霜凝",
+          "to": "龙易",
+          "label": "同伴"
+        },
+        {
+          "from": "冷霜凝",
+          "to": "天一子",
+          "label": "师徒"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "quanzhi-gaoshou",
+      "name": "全职高手",
+      "year": 2017,
+      "genre": [
+        "电竞",
+        "热血",
+        "成长"
+      ],
+      "color": "#d1a84a",
+      "description": "前荣耀职业选手叶修退役后在网吧当网管，从零开始组建战队，与苏沐橙等伙伴重返职业赛场。",
+      "poster": "/images/posters/real/quanzhi-gaoshou.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%85%A8%E8%81%8C%E9%AB%98%E6%89%8B",
+      "addedAt": "2026-12-18",
+      "studio": "视美精典",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "叶修",
+          "role": "荣耀职业选手",
+          "bio": "被称为斗神的顶尖选手，退役后从头再来。"
+        },
+        {
+          "name": "苏沐橙",
+          "role": "神枪手",
+          "bio": "叶修最信任的搭档，枪法精准。"
+        },
+        {
+          "name": "陈果",
+          "role": "网吧老板",
+          "bio": "热情直爽的网吧老板娘，收留了叶修。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E8%81%8C%E9%AB%98%E6%89%8B"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%85%A8%E8%81%8C%E9%AB%98%E6%89%8B"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "荣耀，不是一个人的游戏。",
+          "speaker": "叶修",
+          "context": "谈团队与冠军时"
+        },
+        {
+          "line": "如果喜欢，就把这一切当作是荣耀，而不是炫耀。",
+          "speaker": "叶修",
+          "context": "谈热爱与初心时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "信仰",
+          "type": "片头曲",
+          "singer": "阿杰"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%85%A8%E8%81%8C%E9%AB%98%E6%89%8B",
+      "relations": [
+        {
+          "from": "叶修",
+          "to": "苏沐橙",
+          "label": "搭档"
+        },
+        {
+          "from": "叶修",
+          "to": "陈果",
+          "label": "老板与员工"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "shaonian-jinyiwei",
+      "name": "少年锦衣卫",
+      "year": 2017,
+      "genre": [
+        "武侠",
+        "悬疑",
+        "古风"
+      ],
+      "color": "#c48b4a",
+      "description": "少年袁小棠进入锦衣卫，与方雨亭、段云等人在京城迷案中追查真相，卷入朝堂与江湖的暗流。",
+      "poster": "/images/posters/real/shaonian-jinyiwei.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%B0%91%E5%B9%B4%E9%94%A6%E8%A1%A3%E5%8D%AB",
+      "addedAt": "2026-12-18",
+      "studio": "柏言映画",
+      "broadcastPlatform": "优酷",
+      "characters": [
+        {
+          "name": "袁小棠",
+          "role": "锦衣卫",
+          "bio": "聪明机灵的少年锦衣卫，擅长推理追踪。"
+        },
+        {
+          "name": "方雨亭",
+          "role": "女捕快",
+          "bio": "身手利落的女捕快，与袁小棠并肩查案。"
+        },
+        {
+          "name": "段云",
+          "role": "神秘剑客",
+          "bio": "行踪成谜的剑客，与锦衣卫有着复杂纠葛。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%91%E5%B9%B4%E9%94%A6%E8%A1%A3%E5%8D%AB"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%B0%91%E5%B9%B4%E9%94%A6%E8%A1%A3%E5%8D%AB"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "锦衣卫的刀，是用来查真相的。",
+          "speaker": "袁小棠",
+          "context": "追查案件时"
+        },
+        {
+          "line": "真相不会永远被藏住。",
+          "speaker": "段云",
+          "context": "揭开谜底前"
+        }
+      ],
+      "songs": [
+        {
+          "name": "似水流年",
+          "type": "主题曲",
+          "singer": "周曦"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%B0%91%E5%B9%B4%E9%94%A6%E8%A1%A3%E5%8D%AB",
+      "relations": [
+        {
+          "from": "袁小棠",
+          "to": "方雨亭",
+          "label": "搭档"
+        },
+        {
+          "from": "袁小棠",
+          "to": "段云",
+          "label": "对手与朋友"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "doupo-cangqiong",
+      "name": "斗破苍穹",
+      "year": 2017,
+      "genre": [
+        "玄幻",
+        "热血",
+        "成长"
+      ],
+      "color": "#dc8c3f",
+      "description": "天才少年萧炎斗气尽失后，在药老指导下重新修炼，历经试炼与强敌，一步步成长为斗气大陆强者。",
+      "poster": "/images/posters/real/doupo-cangqiong.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9",
+      "addedAt": "2026-12-18",
+      "studio": "幻维数码",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "萧炎",
+          "role": "少年斗者",
+          "bio": "从天才跌落的少年，靠着毅力与机缘重新崛起。"
+        },
+        {
+          "name": "薰儿",
+          "role": "青梅竹马",
+          "bio": "古族少女，一直默默支持萧炎。"
+        },
+        {
+          "name": "药老",
+          "role": "灵魂导师",
+          "bio": "寄居在戒指中的炼药师，是萧炎的老师。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "三十年河东，三十年河西，莫欺少年穷！",
+          "speaker": "萧炎",
+          "context": "被退婚时的誓言"
+        },
+        {
+          "line": "小家伙，想变强就跟我学。",
+          "speaker": "药老",
+          "context": "收徒时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "翱翔苍穹",
+          "type": "片头曲",
+          "singer": "柯暮卿"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9",
+      "relations": [
+        {
+          "from": "萧炎",
+          "to": "薰儿",
+          "label": "伙伴"
+        },
+        {
+          "from": "萧炎",
+          "to": "药老",
+          "label": "师徒"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "slug": "moda-zushi",
+      "name": "魔道祖师",
+      "year": 2018,
+      "genre": [
+        "仙侠",
+        "国风",
+        "悬疑"
+      ],
+      "color": "#7a6cc9",
+      "description": "夷陵老祖魏无羡与蓝忘机等仙门少年在百家纷争中追查阴铁秘密，经历前世今生的离合与救赎。",
+      "poster": "/images/posters/real/moda-zushi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%AD%94%E9%81%93%E7%A5%96%E5%B8%88",
+      "addedAt": "2026-12-18",
+      "studio": "视美精典",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "魏无羡",
+          "role": "夷陵老祖",
+          "bio": "天赋异禀、不守成规的仙门少年。"
+        },
+        {
+          "name": "蓝忘机",
+          "role": "姑苏蓝氏",
+          "bio": "端方雅正的含光君，与魏无羡相知相惜。"
+        },
+        {
+          "name": "江澄",
+          "role": "云梦江氏",
+          "bio": "魏无羡的师弟，性格倔强，背负家族重担。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%AD%94%E9%81%93%E7%A5%96%E5%B8%88"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%AD%94%E9%81%93%E7%A5%96%E5%B8%88"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "是非在己，毁誉由人，得失不论。",
+          "speaker": "魏无羡",
+          "context": "面对世人误解时"
+        },
+        {
+          "line": "魏婴，凝神。",
+          "speaker": "蓝忘机",
+          "context": "提醒魏无羡时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "何以歌",
+          "type": "主题曲",
+          "singer": "Aki阿杰"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%AD%94%E9%81%93%E7%A5%96%E5%B8%88",
+      "relations": [
+        {
+          "from": "魏无羡",
+          "to": "蓝忘机",
+          "label": "知己"
+        },
+        {
+          "from": "魏无羡",
+          "to": "江澄",
+          "label": "师兄弟"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "xixing-ji",
+      "name": "西行纪",
+      "year": 2018,
+      "genre": [
+        "神话",
+        "西游",
+        "热血"
+      ],
+      "color": "#b5874a",
+      "description": "取经归来后的世界暗流涌动，狼妖白狼为守护奇经小羽，与唐三藏等旧友重踏西行之路，对抗天界。",
+      "poster": "/images/posters/real/xixing-ji.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E8%A5%BF%E8%A1%8C%E7%BA%AA",
+      "addedAt": "2026-12-18",
+      "studio": "百漫文化",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "白狼",
+          "role": "狼妖",
+          "bio": "重情重义的狼妖，肩负守护奇经的使命。"
+        },
+        {
+          "name": "小羽",
+          "role": "奇经化身",
+          "bio": "奇经化成的少女，单纯善良。"
+        },
+        {
+          "name": "唐三藏",
+          "role": "取经人",
+          "bio": "曾经西天取经的僧人，如今再次踏上旅途。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A5%BF%E8%A1%8C%E7%BA%AA"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E8%A5%BF%E8%A1%8C%E7%BA%AA"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "这一次，换我来守护奇经。",
+          "speaker": "白狼",
+          "context": "决心保护小羽时"
+        },
+        {
+          "line": "取经之路，尚未结束。",
+          "speaker": "唐三藏",
+          "context": "重踏西行路时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "度心",
+          "type": "片头曲",
+          "singer": "周笔畅"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E8%A5%BF%E8%A1%8C%E7%BA%AA",
+      "relations": [
+        {
+          "from": "白狼",
+          "to": "小羽",
+          "label": "守护"
+        },
+        {
+          "from": "白狼",
+          "to": "唐三藏",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "shaonian-gexing",
+      "name": "少年歌行",
+      "year": 2018,
+      "genre": [
+        "武侠",
+        "古风",
+        "冒险"
+      ],
+      "color": "#6f9ac9",
+      "description": "客栈老板萧瑟与和尚无心、少年雷无桀结伴江湖行，卷入皇权斗争和武林秘宝，逐渐揭开各自身世。",
+      "poster": "/images/posters/real/shaonian-gexing.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C",
+      "addedAt": "2026-12-18",
+      "studio": "中影年年",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "萧瑟",
+          "role": "客栈老板",
+          "bio": "看似懒散的客栈老板，真实身份成谜。"
+        },
+        {
+          "name": "无心",
+          "role": "和尚",
+          "bio": "亦正亦邪的年轻和尚，武功高强。"
+        },
+        {
+          "name": "雷无桀",
+          "role": "少年剑客",
+          "bio": "热血直率的少年，梦想成为大侠。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我有一壶酒，足以慰风尘。",
+          "speaker": "萧瑟",
+          "context": "江湖行旅中的感慨"
+        },
+        {
+          "line": "小僧无心，却不无情。",
+          "speaker": "无心",
+          "context": "自我介绍时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "少年歌行",
+          "type": "片头曲",
+          "singer": "张赫宣"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%B0%91%E5%B9%B4%E6%AD%8C%E8%A1%8C",
+      "relations": [
+        {
+          "from": "萧瑟",
+          "to": "雷无桀",
+          "label": "伙伴"
+        },
+        {
+          "from": "萧瑟",
+          "to": "无心",
+          "label": "好友"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "xingchen-bian",
+      "name": "星辰变",
+      "year": 2018,
+      "genre": [
+        "玄幻",
+        "修真",
+        "冒险"
+      ],
+      "color": "#5b8fd1",
+      "description": "无法修炼内功的少年秦羽感悟星辰之力，踏上修真之路，在宇宙与家族纷争中守护所爱与兄弟。",
+      "poster": "/images/posters/real/xingchen-bian.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%98%9F%E8%BE%B0%E5%8F%98",
+      "addedAt": "2026-12-18",
+      "studio": "福煦影视",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "秦羽",
+          "role": "少年修者",
+          "bio": "无法修炼内功却悟出星辰之力的少年。"
+        },
+        {
+          "name": "姜立",
+          "role": "女主",
+          "bio": "来自神界的少女，与秦羽相知相伴。"
+        },
+        {
+          "name": "小黑",
+          "role": "伙伴",
+          "bio": "陪伴秦羽成长的灵兽伙伴。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%BE%B0%E5%8F%98"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%98%9F%E8%BE%B0%E5%8F%98"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我命由我不由天，星辰之力为我所用！",
+          "speaker": "秦羽",
+          "context": "感悟星辰之力时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "星辰觉醒",
+          "type": "片头曲",
+          "singer": "屠化冰"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%98%9F%E8%BE%B0%E5%8F%98",
+      "relations": [
+        {
+          "from": "秦羽",
+          "to": "姜立",
+          "label": "恋人"
+        },
+        {
+          "from": "秦羽",
+          "to": "小黑",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "slug": "feiren-zai",
+      "name": "非人哉",
+      "year": 2018,
+      "genre": [
+        "搞笑",
+        "日常",
+        "神话"
+      ],
+      "color": "#7fba9e",
+      "description": "九尾狐九月、哪吒、敖烈等神仙妖怪来到现代都市打工生活，在日常琐事里闹出一连串轻松笑话。",
+      "poster": "/images/posters/real/feiren-zai.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%9D%9E%E4%BA%BA%E5%93%89",
+      "addedAt": "2026-12-18",
+      "studio": "分子互动",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "九月",
+          "role": "九尾狐",
+          "bio": "在都市打工的九尾狐，日常吐槽担当。"
+        },
+        {
+          "name": "哪吒",
+          "role": "小神仙",
+          "bio": "外表是小学生，实际是莲藕化身的神仙。"
+        },
+        {
+          "name": "敖烈",
+          "role": "龙二代",
+          "bio": "温文尔雅的龙族青年，九月的同事。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9D%9E%E4%BA%BA%E5%93%89"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%9D%9E%E4%BA%BA%E5%93%89"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "上班摸鱼，才是神仙的日常。",
+          "speaker": "九月",
+          "context": "打工日常"
+        },
+        {
+          "line": "我这叫莲藕身，不是冷血。",
+          "speaker": "哪吒",
+          "context": "被吐槽时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "非人哉",
+          "type": "主题曲",
+          "singer": "洛天依"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%9D%9E%E4%BA%BA%E5%93%89",
+      "relations": [
+        {
+          "from": "九月",
+          "to": "哪吒",
+          "label": "室友"
+        },
+        {
+          "from": "九月",
+          "to": "敖烈",
+          "label": "同事"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "linglong",
+      "name": "灵笼",
+      "year": 2019,
+      "genre": [
+        "科幻",
+        "末世",
+        "热血"
+      ],
+      "color": "#9c7a5a",
+      "description": "末世废土上，猎荒者马克带领队员在地面采集物资，与灯塔内的权力斗争和怪兽威胁周旋，寻找人类未来。",
+      "poster": "/images/posters/real/linglong.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%81%B5%E7%AC%BC",
+      "addedAt": "2026-12-18",
+      "studio": "艺画开天",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "马克",
+          "role": "猎荒者队长",
+          "bio": "战斗经验丰富的猎荒者，肩负团队生死。"
+        },
+        {
+          "name": "冉冰",
+          "role": "猎荒者",
+          "bio": "冷静干练的队员，是马克可靠的伙伴。"
+        },
+        {
+          "name": "查尔斯",
+          "role": "光影会",
+          "bio": "掌管灯塔信仰与秩序的人物，与马克立场相悖。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%B5%E7%AC%BC"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%81%B5%E7%AC%BC"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "无论面对何种困难和挑战，人类作为命运共同体，都应抛弃偏见团结起来，在时间的长河中砥砺前行。",
+          "speaker": "序章旁白",
+          "context": "废土末日的命题"
+        },
+        {
+          "line": "在末世中，生存是第一要务，情感只会成为累赘。",
+          "speaker": "查尔斯",
+          "context": "灯塔生存法则"
+        }
+      ],
+      "songs": [
+        {
+          "name": "重生",
+          "type": "片头曲",
+          "singer": "刘牧"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%81%B5%E7%AC%BC",
+      "relations": [
+        {
+          "from": "马克",
+          "to": "冉冰",
+          "label": "搭档"
+        },
+        {
+          "from": "马克",
+          "to": "查尔斯",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "slug": "yuanlong",
+      "name": "元龙",
+      "year": 2020,
+      "genre": [
+        "穿越",
+        "玄幻",
+        "冒险"
+      ],
+      "color": "#c99a4f",
+      "description": "现代兵王王胜穿越到元魂世界，凭借现代知识与枪械立足，与宋嫣、高瑶等人在家族争斗中闯出名堂。",
+      "poster": "/images/posters/real/yuanlong.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%85%83%E9%BE%99",
+      "addedAt": "2026-12-18",
+      "studio": "中影年年",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "王胜",
+          "role": "现代兵王",
+          "bio": "穿越到异界的特种兵，冷静务实。"
+        },
+        {
+          "name": "宋嫣",
+          "role": "宋家小姐",
+          "bio": "聪明温柔的世家小姐，与王胜结缘。"
+        },
+        {
+          "name": "高瑶",
+          "role": "伙伴",
+          "bio": "古灵精怪的少女，是王胜的得力帮手。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%83%E9%BE%99"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%85%83%E9%BE%99"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "别惹我，我只是想安静地种田。",
+          "speaker": "王胜",
+          "context": "面对挑衅时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "元龙",
+          "type": "片头曲",
+          "singer": "大C"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%85%83%E9%BE%99",
+      "relations": [
+        {
+          "from": "王胜",
+          "to": "宋嫣",
+          "label": "伙伴"
+        },
+        {
+          "from": "王胜",
+          "to": "高瑶",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "dalisi-rizhi",
+      "name": "大理寺日志",
+      "year": 2020,
+      "genre": [
+        "悬疑",
+        "古风",
+        "搞笑"
+      ],
+      "color": "#c9a85a",
+      "description": "白猫李饼出任大唐大理寺少卿，带着乡下少年陈拾查案断狱，在洛阳城揭开一桩桩奇案与朝堂秘密。",
+      "poster": "/images/posters/real/dalisi-rizhi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%A4%A7%E7%90%86%E5%AF%BA%E6%97%A5%E5%BF%97",
+      "addedAt": "2026-12-18",
+      "studio": "好传动画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "李饼",
+          "role": "白猫少卿",
+          "bio": "变成白猫的大理寺少卿，办案严谨又傲娇。"
+        },
+        {
+          "name": "陈拾",
+          "role": "乡下少年",
+          "bio": "憨厚老实的助手，跟着李饼学习查案。"
+        },
+        {
+          "name": "丘神纪",
+          "role": "将军",
+          "bio": "手握兵权的大将军，与大理寺关系微妙。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E7%90%86%E5%AF%BA%E6%97%A5%E5%BF%97"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%A4%A7%E7%90%86%E5%AF%BA%E6%97%A5%E5%BF%97"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "但将行好事，莫要问前程。",
+          "speaker": "李饼",
+          "context": "大理寺少卿的信念"
+        },
+        {
+          "line": "俺、俺跟着少卿大人！",
+          "speaker": "陈拾",
+          "context": "第一次进大理寺时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "不世功",
+          "type": "片头曲",
+          "singer": "漆柚"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%A4%A7%E7%90%86%E5%AF%BA%E6%97%A5%E5%BF%97",
+      "relations": [
+        {
+          "from": "李饼",
+          "to": "陈拾",
+          "label": "上司与助手"
+        },
+        {
+          "from": "李饼",
+          "to": "丘神纪",
+          "label": "同僚与对手"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "wushan-wuxing",
+      "name": "雾山五行",
+      "year": 2020,
+      "genre": [
+        "国风",
+        "热血",
+        "打斗"
+      ],
+      "color": "#d35b45",
+      "description": "雾山五行掌控火行之力的闻人翊悬为守护妖兽与人类平衡，与五行使者一同对抗入侵的妖兽，画面融合水墨与打斗。",
+      "poster": "/images/posters/real/wushan-wuxing.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%9B%BE%E5%B1%B1%E4%BA%94%E8%A1%8C",
+      "addedAt": "2026-12-18",
+      "studio": "六道无鱼动画工作室",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "闻人翊悬",
+          "role": "火行使者",
+          "bio": "性格不羁的火行高手，负责守护雾山。"
+        },
+        {
+          "name": "申屠子夜",
+          "role": "水行使者",
+          "bio": "沉稳冷峻的水行使者，与闻人翊悬并肩作战。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%BE%E5%B1%B1%E4%BA%94%E8%A1%8C"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%9B%BE%E5%B1%B1%E4%BA%94%E8%A1%8C"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "火行，闻人翊悬。",
+          "speaker": "闻人翊悬",
+          "context": "自报家门"
+        },
+        {
+          "line": "没想到五行中出了你这样的怪物。",
+          "speaker": "嗔兽孔雀",
+          "context": "与闻人翊悬交手时的评价"
+        }
+      ],
+      "songs": [
+        {
+          "name": "渊海无畏",
+          "type": "主题曲",
+          "singer": "林魂"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%9B%BE%E5%B1%B1%E4%BA%94%E8%A1%8C",
+      "relations": [
+        {
+          "from": "闻人翊悬",
+          "to": "申屠子夜",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "tianguan-cifu",
+      "name": "天官赐福",
+      "year": 2020,
+      "genre": [
+        "仙侠",
+        "国风",
+        "奇幻"
+      ],
+      "color": "#d15b6f",
+      "description": "三次飞升又被贬下凡的谢怜在人间游历，与神秘的红衣少年花城重逢，一起经历仙魔人间的悲欢。",
+      "poster": "/images/posters/real/tianguan-cifu.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%A4%A9%E5%AE%98%E8%B5%90%E7%A6%8F",
+      "addedAt": "2026-12-18",
+      "studio": "绘梦动画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "谢怜",
+          "role": "太子殿下",
+          "bio": "三次飞升的仙乐太子，温柔坚韧。"
+        },
+        {
+          "name": "花城",
+          "role": "绝境鬼王",
+          "bio": "红衣少年，默默守护谢怜多年。"
+        },
+        {
+          "name": "风信",
+          "role": "随从",
+          "bio": "谢怜从前的随从，忠心耿耿。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%98%E8%B5%90%E7%A6%8F"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%A4%A9%E5%AE%98%E8%B5%90%E7%A6%8F"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "身在无间，心在桃源。",
+          "speaker": "谢怜",
+          "context": "历经磨难后"
+        },
+        {
+          "line": "殿下，我永远是你最忠诚的信徒。",
+          "speaker": "花城",
+          "context": "追随谢怜时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "无别",
+          "type": "片头曲",
+          "singer": "张信哲"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%A4%A9%E5%AE%98%E8%B5%90%E7%A6%8F",
+      "relations": [
+        {
+          "from": "谢怜",
+          "to": "花城",
+          "label": "知己"
+        },
+        {
+          "from": "谢怜",
+          "to": "风信",
+          "label": "主仆"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "fanren-xiuxianzhuan",
+      "name": "凡人修仙传",
+      "year": 2020,
+      "genre": [
+        "修真",
+        "玄幻",
+        "冒险"
+      ],
+      "color": "#89a85a",
+      "description": "普通山村少年韩立进入修仙门派，凭借谨慎与机缘在弱肉强食的修真界一步步成长，追寻长生大道。",
+      "poster": "/images/posters/real/fanren-xiuxianzhuan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0",
+      "addedAt": "2026-12-18",
+      "studio": "原力动画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "韩立",
+          "role": "普通少年",
+          "bio": "资质平平却谨慎聪明的少年，靠努力与机缘走向长生。"
+        },
+        {
+          "name": "南宫婉",
+          "role": "修仙者",
+          "bio": "掩月宗女修，与韩立有一段深厚缘分。"
+        },
+        {
+          "name": "墨大夫",
+          "role": "引路人",
+          "bio": "带韩立踏入修仙界的医师，心思深沉。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "人的存在，怎能简单以立场、血缘、功法这些身外之物来定义呢？",
+          "speaker": "韩立",
+          "context": "论人的本质"
+        },
+        {
+          "line": "修仙之路，步步杀机，切记谨慎。",
+          "speaker": "墨大夫",
+          "context": "告诫韩立时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "不凡",
+          "type": "片头曲",
+          "singer": "王铮亮"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0",
+      "relations": [
+        {
+          "from": "韩立",
+          "to": "南宫婉",
+          "label": "道侣"
+        },
+        {
+          "from": "韩立",
+          "to": "墨大夫",
+          "label": "师徒与对手"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "shiguang-dailiren",
+      "name": "时光代理人",
+      "year": 2021,
+      "genre": [
+        "悬疑",
+        "奇幻",
+        "都市"
+      ],
+      "color": "#6f9ac9",
+      "description": "程小时与陆光拥有进入照片的能力，他们替委托人回到过去寻找真相，却发现改动过去会引发连锁反应。",
+      "poster": "/images/posters/real/shiguang-dailiren.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA",
+      "addedAt": "2026-12-18",
+      "studio": "澜映画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "程小时",
+          "role": "时光代理人",
+          "bio": "热情冲动的年轻人，能进入照片世界。"
+        },
+        {
+          "name": "陆光",
+          "role": "搭档",
+          "bio": "冷静理性的搭档，负责指引程小时。"
+        },
+        {
+          "name": "乔苓",
+          "role": "房东与伙伴",
+          "bio": "爽朗的房东，也是事务所的重要帮手。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "进入照片，我们只能旁观，不能改变过去。",
+          "speaker": "陆光",
+          "context": "执行委托前"
+        },
+        {
+          "line": "无论过去，不问将来。",
+          "speaker": "陆光 / 程小时",
+          "context": "穿越照片的守则"
+        }
+      ],
+      "songs": [
+        {
+          "name": "Dive Back In Time",
+          "type": "片头曲",
+          "singer": "白鲨JAWS"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA",
+      "relations": [
+        {
+          "from": "程小时",
+          "to": "陆光",
+          "label": "搭档"
+        },
+        {
+          "from": "程小时",
+          "to": "乔苓",
+          "label": "朋友"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "juansiliang",
+      "name": "眷思量",
+      "year": 2021,
+      "genre": [
+        "国风",
+        "奇幻",
+        "爱情"
+      ],
+      "color": "#b58aa8",
+      "description": "少女屠丽为寻找家人来到思量岛，与神秘的神族镜玄等人相遇，在神族规矩与人类情感之间追寻真相。",
+      "poster": "/images/posters/real/juansiliang.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%9C%B7%E6%80%9D%E9%87%8F",
+      "addedAt": "2026-12-18",
+      "studio": "炎央文化",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "屠丽",
+          "role": "少女",
+          "bio": "勇敢倔强的少女，为寻找家人勇闯思量岛。"
+        },
+        {
+          "name": "镜玄",
+          "role": "神族",
+          "bio": "身份神秘的神族青年，与屠丽命运相连。"
+        },
+        {
+          "name": "奉眠",
+          "role": "神族",
+          "bio": "清冷孤高的神族，守护着岛上的秩序。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9C%B7%E6%80%9D%E9%87%8F"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%9C%B7%E6%80%9D%E9%87%8F"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我从不信命，只信自己。",
+          "speaker": "屠丽",
+          "context": "面对神族规矩时"
+        },
+        {
+          "line": "思量岛上，没有谁能真正自由。",
+          "speaker": "镜玄",
+          "context": "感慨身世时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "思无量",
+          "type": "片头曲",
+          "singer": "刘美麟"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%9C%B7%E6%80%9D%E9%87%8F",
+      "relations": [
+        {
+          "from": "屠丽",
+          "to": "镜玄",
+          "label": "伙伴"
+        },
+        {
+          "from": "镜玄",
+          "to": "奉眠",
+          "label": "同族"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "zhongguo-qitan",
+      "name": "中国奇谭",
+      "year": 2023,
+      "genre": [
+        "短篇",
+        "奇幻",
+        "国风"
+      ],
+      "color": "#c97b4e",
+      "description": "八个取材中国志怪与民间传说的短片合集，从浪浪山小猪妖到乡村巴士，描绘小人物与奇幻世界的相遇。",
+      "poster": "/images/posters/real/zhongguo-qitan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%A5%87%E8%B0%AD",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "小猪妖",
+          "role": "浪浪山小妖",
+          "bio": "在浪浪山打工的小妖怪，想离开大山看看世界。"
+        },
+        {
+          "name": "乌鸦精",
+          "role": "伙伴",
+          "bio": "和小猪妖一起干活的小伙伴。"
+        },
+        {
+          "name": "浪浪山大王",
+          "role": "妖王",
+          "bio": "浪浪山的大王，给小妖们布置任务。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A5%87%E8%B0%AD"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%B8%AD%E5%9B%BD%E5%A5%87%E8%B0%AD"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我想离开浪浪山，出去闯一闯。",
+          "speaker": "小猪妖",
+          "context": "望着山外时"
+        },
+        {
+          "line": "在外面要照顾好自己，多喝水，多吃饭。",
+          "speaker": "猪妈妈",
+          "context": "离家前妈妈的叮嘱"
+        }
+      ],
+      "songs": [
+        {
+          "name": "胡不归去",
+          "type": "主题曲",
+          "singer": "刘桐"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%B8%AD%E5%9B%BD%E5%A5%87%E8%B0%AD",
+      "relations": [
+        {
+          "from": "小猪妖",
+          "to": "乌鸦精",
+          "label": "伙伴"
+        },
+        {
+          "from": "小猪妖",
+          "to": "浪浪山大王",
+          "label": "上下级"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "youshouyan",
+      "name": "有兽焉",
+      "year": 2023,
+      "genre": [
+        "搞笑",
+        "日常",
+        "神话"
+      ],
+      "color": "#d09a6a",
+      "description": "神兽貔貅和天禄来到人间，与兔爷等伙伴一起生活，在毛茸茸的日常里经历各种轻松奇遇。",
+      "poster": "/images/posters/real/youshouyan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%9C%89%E5%85%BD%E7%84%89",
+      "addedAt": "2026-12-18",
+      "studio": "分子互动",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "貔貅",
+          "role": "神兽",
+          "bio": "贪吃又可爱的神兽，来到人间后笑料不断。"
+        },
+        {
+          "name": "天禄",
+          "role": "神兽",
+          "bio": "貔貅的伙伴，性格呆萌。"
+        },
+        {
+          "name": "兔爷",
+          "role": "伙伴",
+          "bio": "北京范儿十足的兔儿爷，是大家的老朋友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9C%89%E5%85%BD%E7%84%89"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%9C%89%E5%85%BD%E7%84%89"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "神兽也是要吃饭的！",
+          "speaker": "貔貅",
+          "context": "肚子饿时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "有兽焉",
+          "type": "主题曲",
+          "singer": "洛天依"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%9C%89%E5%85%BD%E7%84%89",
+      "relations": [
+        {
+          "from": "貔貅",
+          "to": "天禄",
+          "label": "同伴"
+        },
+        {
+          "from": "貔貅",
+          "to": "兔爷",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "zhanshen-fanchen",
+      "name": "斩神之凡尘神域",
+      "year": 2024,
+      "genre": [
+        "都市",
+        "神话",
+        "热血"
+      ],
+      "color": "#d0b056",
+      "description": "林七夜加入守夜人组织，与伙伴们对抗来自神域的怪物与神明，守护普通人的城市与黑夜。",
+      "poster": "/images/posters/real/zhanshen-fanchen.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E6%96%A9%E7%A5%9E%E4%B9%8B%E5%87%A1%E5%B0%98%E7%A5%9E%E5%9F%9F",
+      "addedAt": "2026-12-18",
+      "studio": "神漫文化",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "林七夜",
+          "role": "守夜人",
+          "bio": "加入守夜人的少年，拥有特殊能力。"
+        },
+        {
+          "name": "安卿鱼",
+          "role": "伙伴",
+          "bio": "冷静可靠的队友，与林七夜并肩作战。"
+        },
+        {
+          "name": "赵空城",
+          "role": "队长",
+          "bio": "守夜人小队队长，带领队员执行任务。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E6%96%A9%E7%A5%9E%E4%B9%8B%E5%87%A1%E5%B0%98%E7%A5%9E%E5%9F%9F"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E6%96%A9%E7%A5%9E%E4%B9%8B%E5%87%A1%E5%B0%98%E7%A5%9E%E5%9F%9F"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "大夏境内，神明禁行！",
+          "speaker": "守夜人",
+          "context": "守夜人的铁律"
+        },
+        {
+          "line": "我守的不是夜，是身后的人间。",
+          "speaker": "林七夜",
+          "context": "执行守夜任务时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "夜的第一章",
+          "type": "片头曲",
+          "singer": "杨芮"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E6%96%A9%E7%A5%9E%E4%B9%8B%E5%87%A1%E5%B0%98%E7%A5%9E%E5%9F%9F",
+      "relations": [
+        {
+          "from": "林七夜",
+          "to": "安卿鱼",
+          "label": "伙伴"
+        },
+        {
+          "from": "林七夜",
+          "to": "赵空城",
+          "label": "上司与队友"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "jianlai",
+      "name": "剑来",
+      "year": 2024,
+      "genre": [
+        "仙侠",
+        "武侠",
+        "成长"
+      ],
+      "color": "#6f8fc9",
+      "description": "少年陈平安在骊珠洞天长大，跟随齐静春读书练剑，踏上江湖与修行之路，寻找自己的剑道。",
+      "poster": "/images/posters/real/jianlai.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%89%91%E6%9D%A5",
+      "addedAt": "2026-12-18",
+      "studio": "云图动漫",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "陈平安",
+          "role": "少年",
+          "bio": "出身贫寒却心性坚韧的少年，立志练剑。"
+        },
+        {
+          "name": "宁姚",
+          "role": "剑修",
+          "bio": "天赋卓绝的少女剑修，与陈平安结伴江湖。"
+        },
+        {
+          "name": "齐静春",
+          "role": "先生",
+          "bio": "温润如玉的教书先生，是陈平安的引路人。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%89%91%E6%9D%A5"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%89%91%E6%9D%A5"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我陈平安，唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，摧城，开天！",
+          "speaker": "陈平安",
+          "context": "立下剑道志向时"
+        },
+        {
+          "line": "遇事不决，可问春风。",
+          "speaker": "齐静春",
+          "context": "教导陈平安时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "知我",
+          "type": "片尾曲",
+          "singer": "国风堂、哦漏"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%89%91%E6%9D%A5",
+      "relations": [
+        {
+          "from": "陈平安",
+          "to": "宁姚",
+          "label": "伙伴"
+        },
+        {
+          "from": "陈平安",
+          "to": "齐静春",
+          "label": "师生"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "mushenji",
+      "name": "牧神记",
+      "year": 2024,
+      "genre": [
+        "玄幻",
+        "热血",
+        "国风"
+      ],
+      "color": "#b5844a",
+      "description": "放牛少年秦牧在大墟残老村长大，身怀神秘体质，走出大墟后卷入神魔与人族的争斗，逆天改命。",
+      "poster": "/images/posters/real/mushenji.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%89%A7%E7%A5%9E%E8%AE%B0",
+      "addedAt": "2026-12-18",
+      "studio": "玄机科技",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "秦牧",
+          "role": "放牛少年",
+          "bio": "在大墟长大的少年，天资特殊，性格倔强。"
+        },
+        {
+          "name": "灵毓秀",
+          "role": "少女",
+          "bio": "聪慧灵动的少女，是秦牧的重要伙伴。"
+        },
+        {
+          "name": "司芸香",
+          "role": "伙伴",
+          "bio": "神秘的少女，与秦牧一路同行。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%A7%E7%A5%9E%E8%AE%B0"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%89%A7%E7%A5%9E%E8%AE%B0"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "天黑，别出门。",
+          "speaker": "大墟祖训",
+          "context": "大墟代代相传的祖训"
+        },
+        {
+          "line": "我只是个放牛的，但我偏要翻天。",
+          "speaker": "秦牧",
+          "context": "面对神魔时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "天外的天",
+          "type": "片头曲",
+          "singer": "陈楚生"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%89%A7%E7%A5%9E%E8%AE%B0",
+      "relations": [
+        {
+          "from": "秦牧",
+          "to": "灵毓秀",
+          "label": "伙伴"
+        },
+        {
+          "from": "秦牧",
+          "to": "司芸香",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "hua-jianghu-buliangren",
+      "name": "画江湖之不良人",
+      "year": 2014,
+      "genre": [
+        "武侠",
+        "历史",
+        "热血"
+      ],
+      "color": "#b85b45",
+      "description": "李唐后裔李星云流落江湖，与姬如雪等伙伴在五代十国的乱世中周旋于诸侯与不良人之间，寻找自己的道路。",
+      "poster": "/images/posters/real/hua-jianghu-buliangren.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%94%BB%E6%B1%9F%E6%B9%96%E4%B9%8B%E4%B8%8D%E8%89%AF%E4%BA%BA",
+      "addedAt": "2026-12-18",
+      "studio": "若森数字",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "李星云",
+          "role": "李唐后裔",
+          "bio": "身负皇族血脉的少年，却一心想过闲云野鹤的生活。"
+        },
+        {
+          "name": "姬如雪",
+          "role": "幻音坊",
+          "bio": "外冷内热的女刺客，与李星云患难与共。"
+        },
+        {
+          "name": "袁天罡",
+          "role": "不良帅",
+          "bio": "不良人首领，深不可测，是李星云的引路人。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%BB%E6%B1%9F%E6%B9%96%E4%B9%8B%E4%B8%8D%E8%89%AF%E4%BA%BA"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%94%BB%E6%B1%9F%E6%B9%96%E4%B9%8B%E4%B8%8D%E8%89%AF%E4%BA%BA"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "一天是不良人，一辈子都是不良人。",
+          "speaker": "不良帅",
+          "context": "不良人的宿命"
+        },
+        {
+          "line": "星云，活下去，才有资格谈天下。",
+          "speaker": "袁天罡",
+          "context": "教导李星云时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "不良人",
+          "type": "片头曲",
+          "singer": "河图"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%94%BB%E6%B1%9F%E6%B9%96%E4%B9%8B%E4%B8%8D%E8%89%AF%E4%BA%BA",
+      "relations": [
+        {
+          "from": "李星云",
+          "to": "姬如雪",
+          "label": "恋人"
+        },
+        {
+          "from": "李星云",
+          "to": "袁天罡",
+          "label": "师徒与对手"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "slug": "nami-hexin",
+      "name": "纳米核心",
+      "year": 2014,
+      "genre": [
+        "科幻",
+        "机甲",
+        "战斗"
+      ],
+      "color": "#5f8fc9",
+      "description": "拥有纳米核心的少年瑞·埃达斯在科幻战争中醒来，与伙伴们一起对抗势力争夺，追寻自己的身份与自由。",
+      "poster": "/images/posters/real/nami-hexin.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%BA%B3%E7%B1%B3%E6%A0%B8%E5%BF%83",
+      "addedAt": "2026-12-18",
+      "studio": "海岸线动画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "瑞·埃达斯",
+          "role": "纳米核心",
+          "bio": "拥有纳米核心的少年，在战争中寻找自我。"
+        },
+        {
+          "name": "海拉",
+          "role": "伙伴",
+          "bio": "陪伴瑞的少女，性格坚毅。"
+        },
+        {
+          "name": "诺瓦",
+          "role": "对手",
+          "bio": "各方势力中的强大对手，与瑞展开较量。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BA%B3%E7%B1%B3%E6%A0%B8%E5%BF%83"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%BA%B3%E7%B1%B3%E6%A0%B8%E5%BF%83"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我到底是谁？是武器，还是人？",
+          "speaker": "瑞·埃达斯",
+          "context": "迷茫时"
+        },
+        {
+          "line": "瑞，不要被他们定义。",
+          "speaker": "海拉",
+          "context": "鼓励瑞时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "Glimmer",
+          "type": "主题曲",
+          "singer": "祈Inory"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%BA%B3%E7%B1%B3%E6%A0%B8%E5%BF%83",
+      "relations": [
+        {
+          "from": "瑞·埃达斯",
+          "to": "海拉",
+          "label": "伙伴"
+        },
+        {
+          "from": "瑞·埃达斯",
+          "to": "诺瓦",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "slug": "duannao",
+      "name": "端脑",
+      "year": 2014,
+      "genre": [
+        "科幻",
+        "悬疑",
+        "竞技"
+      ],
+      "color": "#c96a5b",
+      "description": "少年夏驰为了寻找失踪的女友进入神秘的端脑游戏，在层层关卡与推理对决中揭开游戏背后的真相。",
+      "poster": "/images/posters/real/duannao.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%AB%AF%E8%84%91",
+      "addedAt": "2026-12-18",
+      "studio": "福煦影视",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "夏驰",
+          "role": "玩家",
+          "bio": "为了寻找女友闯入端脑游戏的少年，头脑敏锐。"
+        },
+        {
+          "name": "晴知",
+          "role": "伙伴",
+          "bio": "夏驰的女友，失踪后成为他闯关的动力。"
+        },
+        {
+          "name": "孟秦",
+          "role": "游戏参与者",
+          "bio": "在游戏中与夏驰相遇的玩家。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%AB%AF%E8%84%91"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%AB%AF%E8%84%91"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "这是一场不能输的游戏。",
+          "speaker": "夏驰",
+          "context": "进入游戏时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "From Hell",
+          "type": "主题曲",
+          "singer": "Manels Favre"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%AB%AF%E8%84%91",
+      "relations": [
+        {
+          "from": "夏驰",
+          "to": "晴知",
+          "label": "恋人"
+        },
+        {
+          "from": "夏驰",
+          "to": "孟秦",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "slug": "yashe",
+      "name": "哑舍",
+      "year": 2024,
+      "genre": [
+        "奇幻",
+        "古董",
+        "国风"
+      ],
+      "color": "#b89a5a",
+      "description": "千年古董店哑舍的老板守着会说话的器物，接待一个个带着执念的客人，讲述古董背后跨越千年的故事。",
+      "poster": "/images/posters/real/yashe.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%93%91%E8%88%8D",
+      "addedAt": "2026-12-18",
+      "studio": "玄机科技",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "老板",
+          "role": "哑舍店主",
+          "bio": "守着哑舍千年的神秘店主，知道每件古董的来历。"
+        },
+        {
+          "name": "扶苏",
+          "role": "少年",
+          "bio": "与古董有着深厚渊源的少年。"
+        },
+        {
+          "name": "陆子冈",
+          "role": "伙伴",
+          "bio": "手艺高超的匠人，与哑舍关系密切。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%93%91%E8%88%8D"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%93%91%E8%88%8D"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "每一件古董，都藏着一段旧事。",
+          "speaker": "老板",
+          "context": "接待客人时"
+        },
+        {
+          "line": "这世间，总有人记得我。",
+          "speaker": "扶苏",
+          "context": "面对旧物时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "风起微澜",
+          "type": "片头曲",
+          "singer": "陈鹏杰"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%93%91%E8%88%8D",
+      "relations": [
+        {
+          "from": "老板",
+          "to": "扶苏",
+          "label": "守护"
+        },
+        {
+          "from": "老板",
+          "to": "陆子冈",
+          "label": "朋友"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "slug": "wanshengjie",
+      "name": "万圣街",
+      "year": 2020,
+      "genre": [
+        "搞笑",
+        "日常",
+        "奇幻"
+      ],
+      "color": "#9a6fc9",
+      "description": "来自西方的恶魔、天使、吸血鬼等合租在万圣街1031号，他们与普通人类一起生活，闹出无数跨文化笑话。",
+      "poster": "/images/posters/real/wanshengjie.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%B8%87%E5%9C%A3%E8%A1%97",
+      "addedAt": "2026-12-18",
+      "studio": "分子互动",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "尼尔",
+          "role": "恶魔",
+          "bio": "来自地狱的恶魔，努力适应人间合租生活。"
+        },
+        {
+          "name": "林恩",
+          "role": "天使",
+          "bio": "温和善良的天使室友，经常收拾烂摊子。"
+        },
+        {
+          "name": "艾勒",
+          "role": "吸血鬼",
+          "bio": "怕麻烦的吸血鬼，和尼尔是室友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%87%E5%9C%A3%E8%A1%97"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%B8%87%E5%9C%A3%E8%A1%97"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "神仙妖怪也要交房租的。",
+          "speaker": "尼尔",
+          "context": "面对账单时"
+        },
+        {
+          "line": "别把我的血和番茄酱搞混。",
+          "speaker": "艾勒",
+          "context": "日常吐槽时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "万圣街",
+          "type": "片头曲",
+          "singer": "洛天依、言和、乐正绫、墨清弦"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%B8%87%E5%9C%A3%E8%A1%97",
+      "relations": [
+        {
+          "from": "尼尔",
+          "to": "林恩",
+          "label": "室友"
+        },
+        {
+          "from": "尼尔",
+          "to": "艾勒",
+          "label": "室友"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "slug": "tubian-yingxiong",
+      "name": "凸变英雄",
+      "year": 2016,
+      "genre": [
+        "搞笑",
+        "科幻",
+        "家庭"
+      ],
+      "color": "#e06a6a",
+      "description": "单亲爸爸伢叔意外获得变身超级英雄的能力，一边对付怪兽，一边应付女儿小敏的青春期烦恼，笑中带泪。",
+      "poster": "/images/posters/real/tubian-yingxiong.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84",
+      "addedAt": "2026-12-18",
+      "studio": "绘梦动画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "伢叔",
+          "role": "爸爸",
+          "bio": "邋遢却深爱女儿的单亲爸爸，意外成为超级英雄。"
+        },
+        {
+          "name": "小敏",
+          "role": "女儿",
+          "bio": "早熟懂事的女儿，经常吐槽老爸。"
+        },
+        {
+          "name": "王子",
+          "role": "神秘角色",
+          "bio": "与英雄能力有关的意外来客。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "爸爸就算变成英雄，也还是你爸爸。",
+          "speaker": "伢叔",
+          "context": "面对女儿时"
+        },
+        {
+          "line": "爸，你能不能正经一点！",
+          "speaker": "小敏",
+          "context": "吐槽老爸时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "超级英雄",
+          "type": "片头曲",
+          "singer": "朱婧汐JING"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84",
+      "relations": [
+        {
+          "from": "伢叔",
+          "to": "小敏",
+          "label": "父女"
+        },
+        {
+          "from": "伢叔",
+          "to": "王子",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "slug": "guimi-zhizhu",
+      "name": "诡秘之主",
+      "year": 2025,
+      "genre": [
+        "奇幻",
+        "克苏鲁",
+        "悬疑"
+      ],
+      "color": "#8a7a5a",
+      "description": "现代人周明瑞穿越到蒸汽与机械的异世界，以克莱恩身份加入塔罗会，在非凡者与隐秘组织的暗流中寻找回家之路。",
+      "poster": "/images/posters/real/guimi-zhizhu.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB",
+      "addedAt": "2026-12-18",
+      "studio": "视美精典",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "克莱恩",
+          "role": "穿越者",
+          "bio": "醒来后成为非凡者的现代人，谨慎而重情义。"
+        },
+        {
+          "name": "奥黛丽",
+          "role": "贵族少女",
+          "bio": "好奇勇敢的贵族少女，塔罗会成员。"
+        },
+        {
+          "name": "阿尔杰",
+          "role": "海盗船长",
+          "bio": "野心勃勃的船长，也是塔罗会成员。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我们是守护者，也是一群时刻对抗危险的可怜虫。",
+          "speaker": "克莱恩",
+          "context": "面对非凡世界时"
+        },
+        {
+          "line": "愚者先生，塔罗会愿意追随您。",
+          "speaker": "奥黛丽",
+          "context": "塔罗会聚会时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "Dark Dream",
+          "type": "片尾曲",
+          "singer": "西林娜依·高"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB",
+      "relations": [
+        {
+          "from": "克莱恩",
+          "to": "奥黛丽",
+          "label": "塔罗会成员"
+        },
+        {
+          "from": "克莱恩",
+          "to": "阿尔杰",
+          "label": "塔罗会成员"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "slug": "diyi-xulie-2",
+      "name": "第一序列 第二季",
+      "year": 2026,
+      "genre": [
+        "末世",
+        "科幻",
+        "热血"
+      ],
+      "color": "#b58a4a",
+      "description": "废土世界里的任小粟与伙伴们在第二季继续踏上求生与守护的旅程，在危机四伏的环境中寻找希望。",
+      "poster": "/images/posters/real/diyi-xulie-2.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97",
+      "addedAt": "2026-12-18",
+      "studio": "飞鱼映画",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "任小粟",
+          "role": "荒野少年",
+          "bio": "在废土中长大的少年，机智坚韧。"
+        },
+        {
+          "name": "杨小槿",
+          "role": "伙伴",
+          "bio": "任小粟的重要伙伴，冷静果敢。"
+        },
+        {
+          "name": "陈无敌",
+          "role": "战友",
+          "bio": "与任小粟并肩作战的战友。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%20%E7%AC%AC%E4%BA%8C%E5%AD%A3"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%20%E7%AC%AC%E4%BA%8C%E5%AD%A3"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "在这废土上，活着就是第一序列。",
+          "speaker": "任小粟",
+          "context": "荒野求生时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "黎明重生",
+          "type": "片头曲",
+          "singer": "白举纲"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97",
+      "relations": [
+        {
+          "from": "任小粟",
+          "to": "杨小槿",
+          "label": "伙伴"
+        },
+        {
+          "from": "任小粟",
+          "to": "陈无敌",
+          "label": "战友"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "slug": "mojiao-zhentan",
+      "name": "魔角侦探",
+      "year": 2010,
+      "genre": [
+        "悬疑",
+        "冒险",
+        "喜剧"
+      ],
+      "color": "#c9a94a",
+      "description": "少年齐乐天与伙伴组成魔角侦探小队，在奇幻的城市里破解奇案，与神秘组织斗智斗勇。",
+      "poster": "/images/posters/real/mojiao-zhentan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E9%AD%94%E8%A7%92%E4%BE%A6%E6%8E%A2",
+      "addedAt": "2026-12-18",
+      "studio": "央视动画",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "齐乐天",
+          "role": "少年侦探",
+          "bio": "聪明机灵的魔角侦探，擅长观察与推理。"
+        },
+        {
+          "name": "霍星",
+          "role": "搭档",
+          "bio": "齐乐天的可靠搭档，行动力强。"
+        },
+        {
+          "name": "桃乐丝",
+          "role": "朋友",
+          "bio": "活泼的女孩，经常给侦探小队提供线索。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E9%AD%94%E8%A7%92%E4%BE%A6%E6%8E%A2"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E9%AD%94%E8%A7%92%E4%BE%A6%E6%8E%A2"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我叫齐乐天，是魔角侦探！",
+          "speaker": "齐乐天",
+          "context": "自我介绍时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "Mojospy",
+          "type": "片头曲",
+          "singer": "泰然"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E9%AD%94%E8%A7%92%E4%BE%A6%E6%8E%A2",
+      "relations": [
+        {
+          "from": "齐乐天",
+          "to": "霍星",
+          "label": "搭档"
+        },
+        {
+          "from": "齐乐天",
+          "to": "桃乐丝",
+          "label": "朋友"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "slug": "xialan",
+      "name": "侠岚",
+      "year": 2012,
+      "genre": [
+        "热血",
+        "玄幻",
+        "国风"
+      ],
+      "color": "#b57445",
+      "description": "少年辗迟与千钧、辰月一起学习侠岚之术，挥动元炁对抗零族入侵，守护玖宫岭与人间。",
+      "poster": "/images/posters/real/xialan.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E4%BE%A0%E5%B2%9A",
+      "addedAt": "2026-12-18",
+      "studio": "若森数字",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "辗迟",
+          "role": "少年侠岚",
+          "bio": "热血冲动的少年，梦想成为保护大家的侠岚。"
+        },
+        {
+          "name": "千钧",
+          "role": "伙伴",
+          "bio": "冷静沉稳的同伴，擅长控制元炁。"
+        },
+        {
+          "name": "辰月",
+          "role": "伙伴",
+          "bio": "温柔细心的少女侠岚，擅长治愈。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BE%A0%E5%B2%9A"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E4%BE%A0%E5%B2%9A"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我要成为保护大家的侠岚！",
+          "speaker": "辗迟",
+          "context": "立志时"
+        },
+        {
+          "line": "心怀正义，便是侠岚。",
+          "speaker": "侠岚",
+          "context": "侠岚的信条"
+        }
+      ],
+      "songs": [
+        {
+          "name": "侠岚序",
+          "type": "片头曲",
+          "singer": "林子桔"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E4%BE%A0%E5%B2%9A",
+      "relations": [
+        {
+          "from": "辗迟",
+          "to": "千钧",
+          "label": "伙伴"
+        },
+        {
+          "from": "辗迟",
+          "to": "辰月",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "slug": "yongzhe-damaoxian",
+      "name": "勇者大冒险",
+      "year": 2015,
+      "genre": [
+        "冒险",
+        "悬疑",
+        "奇幻"
+      ],
+      "color": "#c9934d",
+      "description": "失忆青年安岩与神秘少年神荼结伴探秘，在古墓、埃及遗迹与超自然事件中寻找记忆与真相。",
+      "poster": "/images/posters/real/yongzhe-damaoxian.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%8B%87%E8%80%85%E5%A4%A7%E5%86%92%E9%99%A9",
+      "addedAt": "2026-12-18",
+      "studio": "腾讯动漫",
+      "broadcastPlatform": "腾讯视频",
+      "characters": [
+        {
+          "name": "安岩",
+          "role": "失忆青年",
+          "bio": "失去记忆的年轻人，总能卷入离奇事件。"
+        },
+        {
+          "name": "神荼",
+          "role": "神秘少年",
+          "bio": "身份成谜的少年，身手不凡。"
+        },
+        {
+          "name": "江小猪",
+          "role": "伙伴",
+          "bio": "风趣幽默的伙伴，负责活跃气氛。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8B%87%E8%80%85%E5%A4%A7%E5%86%92%E9%99%A9"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%8B%87%E8%80%85%E5%A4%A7%E5%86%92%E9%99%A9"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "跟紧我，别掉队。",
+          "speaker": "神荼",
+          "context": "探索遗迹时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "黄昏尼罗河",
+          "type": "片尾曲",
+          "singer": "孙晔"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%8B%87%E8%80%85%E5%A4%A7%E5%86%92%E9%99%A9",
+      "relations": [
+        {
+          "from": "安岩",
+          "to": "神荼",
+          "label": "搭档"
+        },
+        {
+          "from": "安岩",
+          "to": "江小猪",
+          "label": "伙伴"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "slug": "tianbao-fuyaolu",
+      "name": "天宝伏妖录",
+      "year": 2020,
+      "genre": [
+        "国风",
+        "奇幻",
+        "热血"
+      ],
+      "color": "#c9874b",
+      "description": "唐朝长安，驱魔司李景珑与鸿俊等少年集结，学习驱魔技艺、处理妖邪事件，守护盛世长安。",
+      "poster": "/images/posters/real/tianbao-fuyaolu.webp",
+      "baikeUrl": "https://baike.baidu.com/item/%E5%A4%A9%E5%AE%9D%E4%BC%8F%E5%A6%96%E5%BD%95",
+      "addedAt": "2026-12-18",
+      "studio": "玄机科技",
+      "broadcastPlatform": "哔哩哔哩",
+      "characters": [
+        {
+          "name": "李景珑",
+          "role": "驱魔司",
+          "bio": "驱魔司的年轻官员，看似不羁实则可靠。"
+        },
+        {
+          "name": "鸿俊",
+          "role": "少年",
+          "bio": "天真善良的少年，身世神秘。"
+        },
+        {
+          "name": "莫日根",
+          "role": "驱魔师",
+          "bio": "性格豪爽的驱魔师，是团队的重要战力。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%9D%E4%BC%8F%E5%A6%96%E5%BD%95"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=%E5%A4%A9%E5%AE%9D%E4%BC%8F%E5%A6%96%E5%BD%95"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "长安城的妖祟，就交给我们吧。",
+          "speaker": "李景珑",
+          "context": "执行驱魔任务时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "天地为念",
+          "type": "片头曲",
+          "singer": "周深"
+        }
+      ],
+      "themeSongSource": "https://mzh.moegirl.org.cn/%E5%A4%A9%E5%AE%9D%E4%BC%8F%E5%A6%96%E5%BD%95",
+      "relations": [
+        {
+          "from": "李景珑",
+          "to": "鸿俊",
+          "label": "伙伴"
+        },
+        {
+          "from": "李景珑",
+          "to": "莫日根",
+          "label": "同伴"
+        }
+      ]
+    }
+  ]
+}

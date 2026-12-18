@@ -1,0 +1,1507 @@
+{
+  "series": [
+    {
+      "id": "boonie-bears",
+      "name": "熊出没",
+      "englishName": "Boonie Bears",
+      "archiveSlug": "xiong-chu-mo",
+      "summary": "从狗熊岭的伐木攻防，到春节档的时空冒险。方特动漫用 TV 正剧、贺岁片和院线电影，把熊大、熊二和光头强从森林搭档变成了每年春节的老朋友。",
+      "coverage": "收录：TV 正剧 15 季 + 贺岁片 2 部 + 院线电影 12 部 + 番外 8 部",
+      "sources": [
+        {
+          "label": "方特动漫官网 · TV 系列",
+          "url": "https://www.hqftdm.com/tv.shtml"
+        },
+        {
+          "label": "方特动漫官网 · 电影",
+          "url": "https://www.hqftdm.com/film.shtml"
+        },
+        {
+          "label": "方特动漫官网 · 影视原声音乐",
+          "url": "https://www.hqftdm.com/music.shtml"
+        },
+        {
+          "label": "萌娘百科 · 熊出没系列",
+          "url": "https://zh.moegirl.org.cn/%E7%86%8A%E5%87%BA%E6%B2%A1%E7%B3%BB%E5%88%97"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "从 2012 年初代到神奇宝物，正剧季数一路把狗熊岭的日常、四季和冒险串了起来。",
+          "works": [
+            {
+              "id": "xcm-tv-01",
+              "title": "熊出没",
+              "subtitle": "初代 · 第 1 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我还有点小糊涂",
+                "artist": "刘晨"
+              },
+              "synopsis": "伐木工光头强受李老板雇佣来到狗熊岭砍树，熊大、熊二带着森林伙伴展开一场场搞笑的家园保卫战。"
+            },
+            {
+              "id": "xcm-tv-02",
+              "title": "熊出没之环球大冒险",
+              "subtitle": "第 2 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "环球大冒险",
+                "artist": "熊建萍"
+              },
+              "synopsis": "光头强和熊兄弟把追逐战场从森林延伸到小镇等不同场景，一路状况百出、笑料不断。"
+            },
+            {
+              "id": "xcm-tv-03",
+              "title": "熊出没之丛林总动员",
+              "subtitle": "第 3 季",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我还有点小糊涂",
+                "artist": "刘晨"
+              },
+              "synopsis": "熊大熊二回到森林与伙伴重聚，光头强也追回旧地，双方再次围绕保护森林与砍伐展开环保大战。"
+            },
+            {
+              "id": "xcm-tv-04",
+              "title": "熊出没之春日对对碰",
+              "subtitle": "第 4 季",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我的甜蜜",
+                "artist": "张秉君"
+              },
+              "synopsis": "春天的狗熊岭，围绕赏花、植树节、花粉症等春日日常，熊兄弟继续阻止光头强破坏森林。"
+            },
+            {
+              "id": "xcm-tv-05",
+              "title": "熊出没之冬日乐翻天",
+              "subtitle": "第 5 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我的甜蜜",
+                "artist": "张秉君"
+              },
+              "synopsis": "冬天的狗熊岭，冰上钓鱼、打雪仗、做冰雕，熊兄弟和光头强在冰雪中斗智斗勇。"
+            },
+            {
+              "id": "xcm-tv-06",
+              "title": "熊出没之夏日连连看",
+              "subtitle": "第 6 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我的甜蜜",
+                "artist": "张秉君"
+              },
+              "synopsis": "夏天的狗熊岭，时令水果、游泳、潜水、自制电风扇，熊兄弟继续守护清凉又热闹的森林。"
+            },
+            {
+              "id": "xcm-tv-07",
+              "title": "熊出没之秋日团团转",
+              "subtitle": "第 7 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我的甜蜜",
+                "artist": "张秉君"
+              },
+              "synopsis": "秋天的狗熊岭，围绕秋收与森林日常，熊大熊二和光头强展开新的搞笑攻防。"
+            },
+            {
+              "id": "xcm-tv-08",
+              "title": "熊出没之探险日记",
+              "subtitle": "第 8 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "勇往直前",
+                "artist": "洪辰、宁桓宇"
+              },
+              "synopsis": "光头强改行当导游，和熊大熊二帮女孩赵琳寻找儿时伙伴东北虎，深入森林、地下世界和雪山展开奇妙探险。"
+            },
+            {
+              "id": "xcm-tv-09",
+              "title": "熊出没之探险日记2",
+              "subtitle": "第 9 季",
+              "year": 2019,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "勇往直前",
+                "artist": "洪辰、宁桓宇"
+              },
+              "synopsis": "赵琳、光头强和熊兄弟继续在狗熊岭探险，面对天才威等反派对森林动物的觊觎，守护保护区。"
+            },
+            {
+              "id": "xcm-tv-10",
+              "title": "熊出没之怪兽计划",
+              "subtitle": "第 10 季",
+              "year": 2020,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "彩虹",
+                "artist": "刘思奇"
+              },
+              "synopsis": "天才威意外得到能提取动物能力的能量石，启动“怪兽计划”制造无敌怪兽；熊强组合与森林伙伴不断阻止他。"
+            },
+            {
+              "id": "xcm-tv-11",
+              "title": "熊出没之怪兽计划2",
+              "subtitle": "第 11 季",
+              "year": 2022,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "彩虹",
+                "artist": "刘思奇"
+              },
+              "synopsis": "天才威带着新的怪兽计划卷土重来，熊大熊二和光头强继续守护狗熊岭，展开新的能力争夺战。"
+            },
+            {
+              "id": "xcm-tv-12",
+              "title": "熊出没之小小世界",
+              "subtitle": "第 12 季",
+              "year": 2024,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小小世界",
+                "artist": "詹振威"
+              },
+              "synopsis": "光头强钓到缩小手电筒，想打造微观乐园赚钱，却阴差阳错和熊兄弟一起变小，在昆虫世界与特靠谱斗智斗勇。"
+            },
+            {
+              "id": "xcm-tv-13",
+              "title": "熊出没之小小世界2",
+              "subtitle": "第 13 季",
+              "year": 2025,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小小世界",
+                "artist": "詹振威"
+              },
+              "synopsis": "熊强三人继续在微观世界冒险，对抗反派拜拜乔和八爪怪等，寻找变回原样的方法。"
+            },
+            {
+              "id": "xcm-tv-14",
+              "title": "熊出没之神奇宝物",
+              "subtitle": "第 14 季",
+              "year": 2025,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我们的宝物",
+                "artist": "詹振威"
+              },
+              "synopsis": "拥有神奇能量的宝物散落狗熊岭，熊大熊二和光头强与王博士一起寻回宝物、修复许愿树，并阻止金豪抢夺。"
+            },
+            {
+              "id": "xcm-tv-15",
+              "title": "熊出没之神奇宝物2",
+              "subtitle": "第 15 季",
+              "year": 2026,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我们的宝物",
+                "artist": "詹振威"
+              },
+              "synopsis": "神奇宝物再起风波，金豪继续谋划夺宝，熊强组合与守护者联盟再次出手守护狗熊岭。"
+            }
+          ]
+        },
+        {
+          "id": "newyear",
+          "label": "贺岁片",
+          "description": "春节前后的两部电视贺岁片，把“回家过年”写进了熊出没的故事里。",
+          "works": [
+            {
+              "id": "xcm-newyear-01",
+              "title": "熊出没之过年",
+              "subtitle": "贺岁片",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我还有点小糊涂",
+                "artist": "刘晨"
+              },
+              "synopsis": "腊月二十九，光头强为了凑路费给李老板砍美人松；熊大熊二和动物们得知他只想回家过年，反而决定送他踏上归途。"
+            },
+            {
+              "id": "xcm-newyear-02",
+              "title": "熊出没之年货",
+              "subtitle": "贺岁片",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "T恤衫之歌",
+                "artist": "谭笑"
+              },
+              "synopsis": "光头强被李老板解雇后当上临时护林员，和熊兄弟从互相提防到并肩作战，一起打败超级伐木机器人。"
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "label": "院线电影",
+          "description": "从夺宝熊兵到年年有熊，每年一部的春节档冒险，故事彼此独立，阵容却一直没散。",
+          "works": [
+            {
+              "id": "xcm-movie-01",
+              "title": "熊出没之夺宝熊兵",
+              "subtitle": "院线电影",
+              "year": 2014,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "伴你成长",
+                "artist": "白挺"
+              },
+              "synopsis": "光头强的箱子被调包，他和熊大熊二意外卷入争夺“神秘宝贝”的风波，也承担起照顾小女孩嘟嘟的责任。"
+            },
+            {
+              "id": "xcm-movie-02",
+              "title": "熊出没之雪岭熊风",
+              "subtitle": "院线电影",
+              "year": 2015,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "彩虹ABC",
+                "artist": "曹格、Grace、Joe"
+              },
+              "synopsis": "百年大雪封住狗熊岭，熊二想起童年伙伴团子，熊强三人与陌生来客围绕山神传说展开争夺，共同面对雪岭危机。"
+            },
+            {
+              "id": "xcm-movie-03",
+              "title": "熊出没之熊心归来",
+              "subtitle": "院线电影",
+              "year": 2016,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "看看世界有多大",
+                "artist": "张汝柯、赵肖宇"
+              },
+              "synopsis": "熊大负气离开森林，被冲进落魄马戏团成为大明星；当森林伙伴接连失踪，它必须在安逸生活和责任之间做出选择。"
+            },
+            {
+              "id": "xcm-movie-04",
+              "title": "熊出没·奇幻空间",
+              "subtitle": "院线电影",
+              "year": 2017,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "鹿 be free",
+                "artist": "尚雯婕"
+              },
+              "synopsis": "邪恶夺宝军团穿梭平行时空盗取动画世界宝物，熊大、熊二、光头强和机器人 COCO、少女纳雅联手守护奇幻空间。"
+            },
+            {
+              "id": "xcm-movie-05",
+              "title": "熊出没·变形记",
+              "subtitle": "院线电影",
+              "year": 2018,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "像小时候一样",
+                "artist": "郁可唯"
+              },
+              "synopsis": "光头强与父亲争吵后，和熊大熊二意外被缩小机变小；为了恢复原样，三人踏上寻找父亲和缩小机的啼笑皆非之旅。"
+            },
+            {
+              "id": "xcm-movie-06",
+              "title": "熊出没·原始时代",
+              "subtitle": "院线电影",
+              "year": 2019,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "三万年之前",
+                "artist": "张韶涵"
+              },
+              "synopsis": "熊强三人意外穿越回石器时代，与狼女飞飞和原始部落一起，在猛犸象、剑齿虎环伺的危机中寻找回家的路。"
+            },
+            {
+              "id": "xcm-movie-07",
+              "title": "熊出没·狂野大陆",
+              "subtitle": "院线电影",
+              "year": 2021,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "我一直都在这里",
+                "artist": "徐佳莹"
+              },
+              "synopsis": "光头强与神秘人乐天、熊二组队参加狂野大陆基因变身大赛，却在夺冠之际发现乐园背后隐藏的阴谋。"
+            },
+            {
+              "id": "xcm-movie-08",
+              "title": "熊出没·重返地球",
+              "subtitle": "院线电影",
+              "year": 2022,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "重返地球",
+                "artist": "黄霄雲"
+              },
+              "synopsis": "外星原核坠落狗熊岭，熊二意外与其合体获得超能力；他和外星人阿布、熊大、光头强一起对抗神秘高科技军团。"
+            },
+            {
+              "id": "xcm-movie-09",
+              "title": "熊出没·伴我“熊芯”",
+              "subtitle": "院线电影",
+              "year": 2023,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "星闪闪月弯弯",
+                "artist": "郁可唯"
+              },
+              "synopsis": "熊大熊二一直想念失踪的熊妈妈，光头强带他们到振兴岛机器人研究所时得到线索，兄弟俩踏上寻找妈妈与真相的旅程。"
+            },
+            {
+              "id": "xcm-movie-10",
+              "title": "熊出没·逆转时空",
+              "subtitle": "院线电影",
+              "year": 2024,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "风吹过思念",
+                "artist": "陈楚生"
+              },
+              "synopsis": "光头强成为普通程序员，却总梦见森林和两头熊；得到重新选择人生的机会后，他为了挽救旧时间线里的熊大熊二展开时空冒险。"
+            },
+            {
+              "id": "xcm-movie-11",
+              "title": "熊出没·重启未来",
+              "subtitle": "院线电影",
+              "year": 2025,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "去未来一趟",
+                "artist": "张杰"
+              },
+              "synopsis": "熊强三人与未来少年小亮穿越到 100 年后，孢子植物侵占世界，他们必须查清“罪魁祸首竟是光头强”的真相，重启未来。"
+            },
+            {
+              "id": "xcm-movie-12",
+              "title": "熊出没·年年有熊",
+              "subtitle": "院线电影",
+              "year": 2026,
+              "themeSong": {
+                "kind": "主题推广曲",
+                "name": "绝对主角",
+                "artist": "白挺"
+              },
+              "synopsis": "神秘来客把神力传给熊强，熊大在三人组里成了最弱的一个；为了改变现状，他误入反派陷阱，引发一场毁灭危机。"
+            }
+          ]
+        },
+        {
+          "id": "spinoff",
+          "label": "番外篇",
+          "description": "童年线《熊熊乐园》《熊熊帮帮团》和赵琳支线，补全正剧之外的狗熊岭。",
+          "works": [
+            {
+              "id": "xcm-spinoff-01",
+              "title": "熊熊乐园",
+              "subtitle": "番外 · 第 1 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "看看世界有多大",
+                "artist": "张汝柯、赵肖宇"
+              },
+              "synopsis": "幼年光头强、熊大和熊二在大树幼儿园相遇，围绕友情、游戏和成长展开童趣故事。"
+            },
+            {
+              "id": "xcm-spinoff-02",
+              "title": "熊熊乐园2",
+              "subtitle": "番外 · 第 2 季",
+              "year": 2018,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "看看世界有多大",
+                "artist": "张汝柯、赵肖宇"
+              },
+              "synopsis": "大树幼儿园的日常继续，小朋友们一起学习、玩耍、解决成长中的小烦恼。"
+            },
+            {
+              "id": "xcm-spinoff-03",
+              "title": "熊熊乐园3",
+              "subtitle": "番外 · 第 3 季",
+              "year": 2019,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "看看世界有多大",
+                "artist": "张汝柯、赵肖宇"
+              },
+              "synopsis": "童年伙伴们迎来新的幼儿园活动，在游戏和冒险中学会分享与勇气。"
+            },
+            {
+              "id": "xcm-spinoff-04",
+              "title": "熊熊乐园4",
+              "subtitle": "番外 · 第 4 季",
+              "year": 2021,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "看看世界有多大",
+                "artist": "张汝柯、赵肖宇"
+              },
+              "synopsis": "小光头强和熊兄弟继续在森林幼儿园度过欢乐日常。"
+            },
+            {
+              "id": "xcm-spinoff-05",
+              "title": "熊熊帮帮团",
+              "subtitle": "番外 · 帮帮团",
+              "year": 2021,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "魔法帮帮团",
+                "artist": "刘思奇、李鑫"
+              },
+              "synopsis": "童年熊强组合组成帮帮团，帮助森林伙伴解决生活中的小难题。"
+            },
+            {
+              "id": "xcm-spinoff-06",
+              "title": "熊熊帮帮团2",
+              "subtitle": "番外 · 帮帮团",
+              "year": 2023,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "魔法帮帮团",
+                "artist": "刘思奇、李鑫"
+              },
+              "synopsis": "熊熊帮帮团继续出动，为森林里的朋友排忧解难。"
+            },
+            {
+              "id": "xcm-spinoff-07",
+              "title": "熊熊帮帮团3",
+              "subtitle": "番外 · 帮帮团",
+              "year": 2024,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "魔法帮帮团",
+                "artist": "刘思奇、李鑫"
+              },
+              "synopsis": "帮帮团迎来新任务，在合作中学会互相帮助。"
+            },
+            {
+              "id": "xcm-spinoff-08",
+              "title": "赵琳的探险日记",
+              "subtitle": "番外 · 赵琳支线",
+              "year": 2023,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "去探险吧",
+                "artist": "吴莫愁"
+              },
+              "synopsis": "赵琳与伙伴踏上新的探险旅程，在森林与未知遗迹中寻找答案。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleasant-goat",
+      "name": "喜羊羊与灰太狼",
+      "englishName": "Pleasant Goat and Big Big Wolf",
+      "archiveSlug": "xiyangyang-huitailang",
+      "summary": "灰太狼抓羊永远差一步，青青草原的故事却一路更新了二十年。这里收进代表性的 TV 季和早期春节档电影，主题曲也随画风一起换了好几轮。",
+      "coverage": "收录：TV 正剧 21 季 + 院线电影 2 部",
+      "sources": [
+        {
+          "label": "萌娘百科 · 喜羊羊与灰太狼系列",
+          "url": "https://zh.moegirl.org.cn/%E5%96%9C%E6%B4%8B%E6%B4%8B%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%B3%BB%E5%88%97"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "从初代到奇趣外星客，运动会、美食、探案和跨时空冒险轮番上场。",
+          "works": [
+            {
+              "id": "xyy-tv-01",
+              "title": "喜羊羊与灰太狼",
+              "subtitle": "初代 · 第 1 季",
+              "year": 2005,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "古倩敏"
+              },
+              "synopsis": "灰太狼每天想抓羊村的小羊，喜羊羊总能靠机智化解危机，狼堡的发明却总差一步。"
+            },
+            {
+              "id": "xyy-tv-02",
+              "title": "羊羊运动会",
+              "subtitle": "第 2 季",
+              "year": 2008,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "古倩敏"
+              },
+              "synopsis": "青青草原举办羊羊运动会，小羊们在各项比赛里与灰太狼斗智斗勇。"
+            },
+            {
+              "id": "xyy-tv-03",
+              "title": "羊羊快乐的一年",
+              "subtitle": "第 3 季",
+              "year": 2010,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "杨沛宜"
+              },
+              "synopsis": "以四季日常为线索，青青草原的小羊们和灰太狼一家上演轻松搞笑的单元故事。"
+            },
+            {
+              "id": "xyy-tv-04",
+              "title": "奇思妙想喜羊羊",
+              "subtitle": "第 4 季",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "奇思妙想喜羊羊",
+                "artist": "喜羊羊童星合唱团"
+              },
+              "synopsis": "小羊们用各种奇思妙想解决草原上的麻烦，灰太狼继续发明抓羊。"
+            },
+            {
+              "id": "xyy-tv-05",
+              "title": "给快乐加油",
+              "subtitle": "第 5 季",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "给快乐加油",
+                "artist": "喜羊羊童声合唱团"
+              },
+              "synopsis": "围绕懒羊羊等小羊的日常与成长，用单元故事讲友情、勇气和互相帮助。"
+            },
+            {
+              "id": "xyy-tv-06",
+              "title": "竞技大联盟",
+              "subtitle": "第 6 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "快乐竞技场",
+                "artist": "崔子格"
+              },
+              "synopsis": "青青草原举办大型竞技比赛，小羊们组队参赛，和对手及灰太狼展开较量。"
+            },
+            {
+              "id": "xyy-tv-07",
+              "title": "懒羊羊当大厨",
+              "subtitle": "第 9 季",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "懒羊羊当大厨",
+                "artist": "李紫昕"
+              },
+              "synopsis": "懒羊羊阴差阳错当上羊村大厨，和伙伴们用美食解决草原上的各种麻烦。"
+            },
+            {
+              "id": "xyy-tv-08",
+              "title": "羊羊小心愿",
+              "subtitle": "第 10 季",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "羊羊小心愿",
+                "artist": "李紫昕"
+              },
+              "synopsis": "小羊们收集心愿、帮助伙伴实现愿望，在日常相处中收获友情与成长。"
+            },
+            {
+              "id": "xyy-tv-09",
+              "title": "妈妈乐疯狂",
+              "subtitle": "第 12 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "妈妈乐疯狂",
+                "artist": "李紫昕"
+              },
+              "synopsis": "羊村妈妈们集体登场，围绕亲子日常和草原趣事展开轻松故事。"
+            },
+            {
+              "id": "xyy-tv-10",
+              "title": "嘻哈闯世界",
+              "subtitle": "第 14 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "嘻哈闯世界",
+                "artist": "李紫昕"
+              },
+              "synopsis": "小羊们离开青青草原，乘坐嘻哈号环游世界，在各地展开新奇冒险。"
+            },
+            {
+              "id": "xyy-tv-11",
+              "title": "羊羊小侦探",
+              "subtitle": "第 15 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "羊羊小侦探",
+                "artist": "李吉吉、凑诗"
+              },
+              "synopsis": "小羊们化身小侦探，调查草原上接连出现的谜题和神秘事件。"
+            },
+            {
+              "id": "xyy-tv-12",
+              "title": "开心日记",
+              "subtitle": "第 7 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "古倩敏"
+              },
+              "synopsis": "小羊们用日记记录青青草原的日常，灰太狼继续抓羊，轻松单元故事接连上演。"
+            },
+            {
+              "id": "xyy-tv-13",
+              "title": "开心方程式",
+              "subtitle": "第 8 季",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "古倩敏"
+              },
+              "synopsis": "羊村流行起方程式赛车，小羊们驾驶赛车与灰太狼展开竞速。"
+            },
+            {
+              "id": "xyy-tv-14",
+              "title": "百变小裁缝",
+              "subtitle": "第 11 季",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "百变小裁缝",
+                "artist": "李紫昕"
+              },
+              "synopsis": "小羊们迷上服装设计，围绕百变服装和裁缝比赛展开趣事。"
+            },
+            {
+              "id": "xyy-tv-15",
+              "title": "原始世界历险记",
+              "subtitle": "第 13 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "知己",
+                "artist": "李紫昕"
+              },
+              "synopsis": "小羊们意外来到原始世界，与原始动物和灰太狼一起展开冒险。"
+            },
+            {
+              "id": "xyy-tv-16",
+              "title": "深海历险记",
+              "subtitle": "第 16 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "蓝色漫游",
+                "artist": "化学"
+              },
+              "synopsis": "小羊们潜入深海探险，在海底世界遇见新伙伴，也面对新的危机。"
+            },
+            {
+              "id": "xyy-tv-17",
+              "title": "发明大作战",
+              "subtitle": "第 17 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "发明大作战",
+                "artist": "黄菁"
+              },
+              "synopsis": "小羊们变身小发明家，用各种脑洞发明对付灰太狼和草原上的麻烦。"
+            },
+            {
+              "id": "xyy-tv-18",
+              "title": "嘻哈闯云端",
+              "subtitle": "第 18 季",
+              "year": 2018,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "嘻哈闯云端",
+                "artist": "凑诗"
+              },
+              "synopsis": "小羊们乘坐嘻哈号飞上云端，在天空世界展开新的冒险。"
+            },
+            {
+              "id": "xyy-tv-19",
+              "title": "跨时空救兵",
+              "subtitle": "第 19 季",
+              "year": 2019,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "勇敢向前",
+                "artist": "谢琳"
+              },
+              "synopsis": "小羊们穿越不同时空，修复被改变的历史，也寻找回家的办法。"
+            },
+            {
+              "id": "xyy-tv-20",
+              "title": "羊村守护者",
+              "subtitle": "第 20 季",
+              "year": 2019,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "胜利的终点",
+                "artist": "刘付新鸿"
+              },
+              "synopsis": "小羊们组成守护者，与灰太狼一起面对威胁羊村的新敌人。"
+            },
+            {
+              "id": "xyy-tv-21",
+              "title": "奇趣外星客",
+              "subtitle": "第 21 季",
+              "year": 2020,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "守护之光",
+                "artist": "魏遵广、谢琳"
+              },
+              "synopsis": "外星来客降临青青草原，小羊们和灰太狼一起面对新的外星事件。"
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "label": "院线电影",
+          "description": "春节档最早的几部大电影，把草原故事搬上了大银幕。",
+          "works": [
+            {
+              "id": "xyy-movie-01",
+              "title": "喜羊羊与灰太狼之牛气冲天",
+              "subtitle": "院线电影",
+              "year": 2009,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "别看我只是一只羊",
+                "artist": "古倩敏"
+              },
+              "synopsis": "青青草原遭遇危机，小羊们与灰太狼暂时联手，踏上拯救家园的冒险。"
+            },
+            {
+              "id": "xyy-movie-02",
+              "title": "喜羊羊与灰太狼之虎虎生威",
+              "subtitle": "院线电影",
+              "year": 2010,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "大家一起喜羊羊",
+                "artist": "周笔畅"
+              },
+              "synopsis": "灰太狼一家与羊村被卷入虎威太岁的阴谋，喜羊羊和灰太狼为守护家园联手对抗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fruity-robo",
+      "name": "果宝特攻",
+      "englishName": "Fruity Robo",
+      "archiveSlug": "guobao-tegong",
+      "summary": "水果也能开机甲。四季节目的搞笑群像和热血合体，是蓝弧机甲动画里最轻松的一支。",
+      "coverage": "收录：TV 正剧 4 季",
+      "sources": [
+        {
+          "label": "萌娘百科 · 果宝特攻",
+          "url": "https://zh.moegirl.org.cn/%E6%9E%9C%E5%AE%9D%E7%89%B9%E6%94%BB"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "四季共 4×52 集，从果宝学院一路打到铠之魂。",
+          "works": [
+            {
+              "id": "gb-tv-01",
+              "title": "果宝特攻",
+              "subtitle": "第 1 季",
+              "year": 2010,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "果宝特攻",
+                "artist": "陈洁丽"
+              },
+              "synopsis": "橙留香、菠萝吹雪、陆小果驾驶果宝机甲，在果宝学院和江湖中对抗东方求败等反派。"
+            },
+            {
+              "id": "gb-tv-02",
+              "title": "果宝特攻2",
+              "subtitle": "第 2 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "疯狂果宝"
+              },
+              "synopsis": "果宝特攻们迎来新对手，围绕机甲升级和比武展开更热血的冒险。"
+            },
+            {
+              "id": "gb-tv-03",
+              "title": "果宝特攻3",
+              "subtitle": "第 3 季",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "疯狂果宝"
+              },
+              "synopsis": "果宝特攻误入三国题材的平行世界，在群雄争霸中继续搞笑与热血冒险。"
+            },
+            {
+              "id": "gb-tv-04",
+              "title": "果宝特攻4之铠之魂",
+              "subtitle": "第 4 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "果宝三剑客"
+              },
+              "synopsis": "果宝特攻获得新的铠甲之力，面对更强的对手和新的危机。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music-up",
+      "name": "我为歌狂",
+      "englishName": "Music Up",
+      "archiveSlug": "wo-wei-ge-kuang",
+      "summary": "从 2001 年的校园乐队到 2020 年的全高音乐大赛，两季跨越近二十年，把一群高中生的音乐梦接了下去。",
+      "coverage": "收录：两季正片",
+      "sources": [
+        {
+          "label": "萌娘百科 · 我为歌狂",
+          "url": "https://zh.moegirl.org.cn/%E6%88%91%E4%B8%BA%E6%AD%8C%E7%8B%82"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "南华高中的乐队故事，第一季与第二季相隔十九年。",
+          "works": [
+            {
+              "id": "wwgk-tv-01",
+              "title": "我为歌狂",
+              "subtitle": "第 1 季",
+              "year": 2001,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "我的舞台",
+                "artist": "胡彦斌、灵感乐队"
+              },
+              "synopsis": "南华高中叶峰、楚天歌等少年组建乐队，在校园音乐比赛中追逐舞台梦想。"
+            },
+            {
+              "id": "wwgk-tv-02",
+              "title": "我为歌狂之旋律重启",
+              "subtitle": "第 2 季",
+              "year": 2020,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "我为歌狂",
+                "artist": "黎真吾"
+              },
+              "synopsis": "多年后南华高中乐队为全高音乐大赛重新集结，面对新对手和各自的人生选择。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revolution",
+      "name": "超兽武装",
+      "englishName": "RevEvolution",
+      "archiveSlug": "chaoshou-wuzhuang",
+      "summary": "蓝弧的宇宙机甲系列，两部共 66 集。火麟飞和伙伴们穿越平行宇宙，在轮回与信念里反复选择。",
+      "coverage": "收录：两季正片",
+      "sources": [
+        {
+          "label": "萌娘百科 · 超兽武装",
+          "url": "https://zh.moegirl.org.cn/%E8%B6%85%E5%85%BD%E6%AD%A6%E8%A3%85"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "《仁者无敌》与《勇者无惧》两部前后相接。",
+          "works": [
+            {
+              "id": "cs-tv-01",
+              "title": "超兽武装之仁者无敌",
+              "subtitle": "第 1 部",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "超兽武装",
+                "artist": "刘罡、陈洁丽"
+              },
+              "synopsis": "火麟飞、天羽等超兽战士穿越平行宇宙，与冥王势力战斗，在轮回中寻找信念。"
+            },
+            {
+              "id": "cs-tv-02",
+              "title": "超兽武装之勇者无惧",
+              "subtitle": "第 2 部",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "超兽武装",
+                "artist": "刘罡、陈洁丽"
+              },
+              "synopsis": "超兽战士继续面对雪皇与冥王的对决，在友情、牺牲与信念中作出选择。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scissor-seven",
+      "name": "刺客伍六七",
+      "englishName": "Scissor Seven",
+      "archiveSlug": "cikeyang-wu-liuqi",
+      "summary": "小鸡岛的理发师兼刺客，从无厘头日常一路走到玄武国与暗影宿命。五季各有一首风格不同的片头曲。",
+      "coverage": "收录：第 1—5 季正片",
+      "sources": [
+        {
+          "label": "萌娘百科 · 刺客伍六七",
+          "url": "https://zh.moegirl.org.cn/%E5%88%BA%E5%AE%A2%E4%BC%8D%E5%85%AD%E4%B8%83"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "从 2018 年第一季到 2024 年第五季。",
+          "works": [
+            {
+              "id": "w67-tv-01",
+              "title": "刺客伍六七",
+              "subtitle": "第 1 季",
+              "year": 2018,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "剪刀刺客",
+                "artist": "大主宰乐团"
+              },
+              "synopsis": "失忆的最强刺客伍六七在小鸡岛当理发师，一边接刺客任务，一边找回记忆和身份。"
+            },
+            {
+              "id": "w67-tv-02",
+              "title": "伍六七之最强发型师",
+              "subtitle": "第 2 季",
+              "year": 2019,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "一决高下"
+              },
+              "synopsis": "伍六七继续经营大保J发廊，面对更强的刺客和新的委托，也接近自己过去的真相。"
+            },
+            {
+              "id": "w67-tv-03",
+              "title": "伍六七之玄武国篇",
+              "subtitle": "第 3 季",
+              "year": 2021,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "暗影刺客",
+                "artist": "王舜禾"
+              },
+              "synopsis": "伍六七前往玄武国寻找身世之谜，与梅花十三等伙伴卷入刺客组织的纷争。"
+            },
+            {
+              "id": "w67-tv-04",
+              "title": "伍六七之暗影宿命",
+              "subtitle": "第 4 季",
+              "year": 2023,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "空白",
+                "artist": "王舜禾"
+              },
+              "synopsis": "玄武国刺客大战升级，伍六七必须在暗影刺客的宿命中作出选择。"
+            },
+            {
+              "id": "w67-tv-05",
+              "title": "伍六七之记忆碎片",
+              "subtitle": "第 5 季",
+              "year": 2024,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "记忆碎片",
+                "artist": "发条月亮"
+              },
+              "synopsis": "散落的记忆逐渐拼合，伍六七面对过去与现在的身份，继续守护小鸡岛和伙伴。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mole-manor",
+      "name": "摩尔庄园",
+      "englishName": "Mole Manor",
+      "archiveSlug": "mole-manor",
+      "summary": "从网页游戏走出来的庄园世界，TV 动画和院线电影共享同一套角色与音乐。",
+      "coverage": "收录：TV 动画 + 院线电影 2 部",
+      "sources": [
+        {
+          "label": "萌娘百科 · 摩尔庄园",
+          "url": "https://zh.moegirl.org.cn/%E6%91%A9%E5%B0%94%E5%BA%84%E5%9B%AD"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 动画",
+          "description": "摩乐乐、库拉和庄园伙伴的日常冒险。",
+          "works": [
+            {
+              "id": "mole-tv-01",
+              "title": "摩尔庄园",
+              "subtitle": "TV 动画",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "向快乐飞翔"
+              },
+              "synopsis": "摩尔和小精灵拉姆的家园被邪恶魔法师库拉盯上，摩乐乐等伙伴为守护庄园而战。"
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "label": "院线电影",
+          "description": "前两部大电影把庄园冒险带上了银幕。",
+          "works": [
+            {
+              "id": "mole-movie-01",
+              "title": "摩尔庄园冰世纪",
+              "subtitle": "院线电影",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "我们的世界"
+              },
+              "synopsis": "摩尔庄园进入冰河时期，摩乐乐、其其等小伙伴踏上寻找希望、拯救庄园的冒险。"
+            },
+            {
+              "id": "mole-movie-02",
+              "title": "摩尔庄园2：海妖宝藏",
+              "subtitle": "院线电影",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "魔力BIBO"
+              },
+              "synopsis": "摩尔们前往神秘海域寻找传说中的海妖宝藏，与库拉等反派展开争夺。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balala",
+      "name": "巴啦啦小魔仙",
+      "englishName": "Balala the Fairies",
+      "archiveSlug": "balala-xiao-moxian",
+      "summary": "从真人特摄到动画剧场，魔法少女棒换了一代又一代。这里先收进初代真人剧和动画《彩虹心石》。",
+      "coverage": "收录：初代真人剧 + 动画《彩虹心石》",
+      "sources": [
+        {
+          "label": "萌娘百科 · 巴啦啦小魔仙",
+          "url": "https://zh.moegirl.org.cn/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99"
+        }
+      ],
+      "groups": [
+        {
+          "id": "live",
+          "label": "真人剧",
+          "description": "2008 年的初代真人特摄剧，凌美琪、凌美雪与小蓝的起点。",
+          "works": [
+            {
+              "id": "blala-live-01",
+              "title": "巴啦啦小魔仙",
+              "subtitle": "初代真人剧",
+              "year": 2008,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "巴啦啦小魔仙",
+                "artist": "大小Ann"
+              },
+              "synopsis": "魔仙小蓝来到人类世界，教凌美琪、凌美雪姐妹魔法，她们变身小魔仙对抗黑魔仙小月。"
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "label": "动画正剧",
+          "description": "转为动画后的魔仙堡续篇。",
+          "works": [
+            {
+              "id": "blala-tv-01",
+              "title": "巴啦啦小魔仙之彩虹心石",
+              "subtitle": "动画第 1 季",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "巴啦啦小魔仙",
+                "artist": "A2A"
+              },
+              "synopsis": "魔仙堡遭遇危机，小蓝与人类世界的小魔仙们寻找彩虹心石，重建魔仙堡。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armor-hero",
+      "name": "铠甲勇士",
+      "englishName": "Armor Hero",
+      "archiveSlug": "kaijia-yongshi",
+      "summary": "五行、光影、侦探与科技，铠甲勇士每一部都换一套变身系统。这里收录开山作、刑天与拿瓦。",
+      "coverage": "收录：TV 正剧 3 部",
+      "sources": [
+        {
+          "label": "萌娘百科 · 铠甲勇士",
+          "url": "https://zh.moegirl.org.cn/%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB"
+        },
+        {
+          "label": "百度百科 · 铠甲勇士光影传奇",
+          "url": "https://baike.baidu.com/item/%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E5%85%89%E5%BD%B1%E4%BC%A0%E5%A5%87"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "从光影传奇到拿瓦，铠甲召唤人和反派阵营不断更新。",
+          "works": [
+            {
+              "id": "armor-tv-01",
+              "title": "铠甲勇士之光影传奇",
+              "subtitle": "第 1 部",
+              "year": 2009,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "命运战士",
+                "artist": "陈致逸"
+              },
+              "synopsis": "继承光影基因的五位青年召唤炎龙、风鹰、黑犀、雪獒、地虎五行铠甲，封印异能兽、对抗暗影势力。"
+            },
+            {
+              "id": "armor-tv-02",
+              "title": "铠甲勇士刑天",
+              "subtitle": "第 2 部",
+              "year": 2011,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "不败的英雄"
+              },
+              "synopsis": "小天、小飞、小刚成为新一代铠甲勇士，阻止路法大帝和幽冥军团夺取能晶、称霸银河系。"
+            },
+            {
+              "id": "armor-tv-03",
+              "title": "铠甲勇士拿瓦",
+              "subtitle": "第 3 部",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "Just K.O",
+                "artist": "曾祥程"
+              },
+              "synopsis": "端木燕等人召唤元素铠甲，阻止天天好集团建立欧克瑟世界，并协助警方侦破案件。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gg-bond",
+      "name": "猪猪侠",
+      "englishName": "GG Bond",
+      "archiveSlug": "zhuzhuxia",
+      "summary": "戴红帽的小猪从童话王国一路打到机甲、五灵和竞技赛场。前四季用《猪猪侠》，第五季开始换成《小英雄大肚腩》。",
+      "coverage": "收录：TV 正剧 14 季",
+      "sources": [
+        {
+          "label": "萌娘百科 · 猪猪侠",
+          "url": "https://zh.moegirl.org.cn/%E7%8C%AA%E7%8C%AA%E4%BE%A0"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "从魔幻猪猡纪到竞球小英雄，14 季连续记录猪猪侠的冒险升级。",
+          "works": [
+            {
+              "id": "ggb-tv-01",
+              "title": "猪猪侠之魔幻猪猡纪",
+              "subtitle": "第 1 季",
+              "year": 2005,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "猪猪侠",
+                "artist": "陈洁丽"
+              },
+              "synopsis": "猪猪侠和伙伴在童话王国里冒险，对抗黑暗势力、保卫家园。"
+            },
+            {
+              "id": "ggb-tv-02",
+              "title": "猪猪侠之武侠2008",
+              "subtitle": "第 2 季",
+              "year": 2006,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "猪猪侠",
+                "artist": "陈洁丽"
+              },
+              "synopsis": "猪猪侠闯荡武林，学习功夫、结交伙伴，与江湖反派斗智斗勇。"
+            },
+            {
+              "id": "ggb-tv-03",
+              "title": "猪猪侠勇闯未来城",
+              "subtitle": "第 3 季",
+              "year": 2008,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "猪猪侠",
+                "artist": "陈洁丽"
+              },
+              "synopsis": "猪猪侠意外来到未来城，在科技都市里展开冒险并阻止野心家。"
+            },
+            {
+              "id": "ggb-tv-04",
+              "title": "百变猪猪侠",
+              "subtitle": "第 4 季",
+              "year": 2009,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "猪猪侠",
+                "artist": "陈洁丽"
+              },
+              "synopsis": "猪猪侠获得百变能力，和伙伴一起应对层出不穷的变身事件。"
+            },
+            {
+              "id": "ggb-tv-05",
+              "title": "猪猪侠之积木世界的童话",
+              "subtitle": "第 5 季",
+              "year": 2010,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "猪猪侠进入积木世界，与伙伴修复童话世界、对抗破坏者。"
+            },
+            {
+              "id": "ggb-tv-06",
+              "title": "猪猪侠之幸福救援队",
+              "subtitle": "第 6 季",
+              "year": 2012,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "猪猪侠和伙伴组建幸福救援队，帮助居民解决麻烦并对抗反派。"
+            },
+            {
+              "id": "ggb-tv-07",
+              "title": "猪猪侠之变身小英雄",
+              "subtitle": "第 7 季",
+              "year": 2013,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "猪猪侠和伙伴获得变身能力，组成小英雄团队守护城市。"
+            },
+            {
+              "id": "ggb-tv-08",
+              "title": "猪猪侠之变身战队",
+              "subtitle": "第 8 季",
+              "year": 2014,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "变身战队继续升级，面对更强的对手和新的城市危机。"
+            },
+            {
+              "id": "ggb-tv-09",
+              "title": "猪猪侠之百变联盟",
+              "subtitle": "第 9 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "百变联盟集结，猪猪侠与伙伴围绕联盟危机展开新的对决。"
+            },
+            {
+              "id": "ggb-tv-10",
+              "title": "猪猪侠之五灵守卫者",
+              "subtitle": "第 10 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "猪猪侠等五灵守卫者掌握五灵力量，并肩守护世界。"
+            },
+            {
+              "id": "ggb-tv-11",
+              "title": "猪猪侠之光明守卫者",
+              "subtitle": "第 11 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "光明守卫者对抗黑暗势力，守护和平与伙伴。"
+            },
+            {
+              "id": "ggb-tv-12",
+              "title": "猪猪侠之梦想守卫者",
+              "subtitle": "第 12 季",
+              "year": 2016,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "少年们为守护梦想而战，面对新的敌人和挑战。"
+            },
+            {
+              "id": "ggb-tv-13",
+              "title": "猪猪侠之超星萌宠",
+              "subtitle": "第 13 季",
+              "year": 2017,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "猪猪侠与超星萌宠成为伙伴，一起冒险、竞技、共同成长。"
+            },
+            {
+              "id": "ggb-tv-14",
+              "title": "猪猪侠之竞球小英雄",
+              "subtitle": "第 14 季",
+              "year": 2018,
+              "themeSong": {
+                "kind": "片头曲",
+                "name": "小英雄大肚腩",
+                "artist": "周游格"
+              },
+              "synopsis": "以球类竞技为舞台，猪猪侠和伙伴组队比赛、追逐冠军。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tutu",
+      "name": "大耳朵图图",
+      "englishName": "Big Ear Tutu",
+      "archiveSlug": "daerduo-tutu",
+      "summary": "三岁图图的奇思妙想，从 2004 年一路陪伴到第五季。主题曲《快乐小孩》是很多人的幼儿园记忆。",
+      "coverage": "收录：TV 正剧 5 季",
+      "sources": [
+        {
+          "label": "萌娘百科 · 大耳朵图图",
+          "url": "https://zh.moegirl.org.cn/%E5%A4%A7%E8%80%B3%E6%9C%B5%E5%9B%BE%E5%9B%BE"
+        }
+      ],
+      "groups": [
+        {
+          "id": "tv",
+          "label": "TV 正剧",
+          "description": "五季共 130 集，记录图图从三岁开始的日常与成长。",
+          "works": [
+            {
+              "id": "tutu-tv-01",
+              "title": "大耳朵图图",
+              "subtitle": "第 1 季",
+              "year": 2004,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "快乐小孩",
+                "artist": "潘延"
+              },
+              "synopsis": "三岁的胡图图在小区、幼儿园和家庭生活里奇思妙想不断，把平凡日常过成一场探险。"
+            },
+            {
+              "id": "tutu-tv-02",
+              "title": "大耳朵图图",
+              "subtitle": "第 2 季",
+              "year": 2004,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "快乐小孩",
+                "artist": "潘延"
+              },
+              "synopsis": "图图继续和家人、小伙伴探索生活，在幼儿园与家庭中学习分享和成长。"
+            },
+            {
+              "id": "tutu-tv-03",
+              "title": "大耳朵图图",
+              "subtitle": "第 3 季",
+              "year": 2010,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "快乐小孩",
+                "artist": "潘延"
+              },
+              "synopsis": "图图长大了一些，围绕幼儿园、朋友和家庭展开新的成长故事。"
+            },
+            {
+              "id": "tutu-tv-04",
+              "title": "大耳朵图图",
+              "subtitle": "第 4 季",
+              "year": 2011,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "快乐小孩",
+                "artist": "潘延"
+              },
+              "synopsis": "图图与小伙伴的日常冒险，讲亲子陪伴、想象力和好习惯。"
+            },
+            {
+              "id": "tutu-tv-05",
+              "title": "大耳朵图图",
+              "subtitle": "第 5 季",
+              "year": 2015,
+              "themeSong": {
+                "kind": "主题曲",
+                "name": "快乐小孩",
+                "artist": "潘延"
+              },
+              "synopsis": "图图进入新的生活阶段，和家人朋友一起面对成长中的小问题。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

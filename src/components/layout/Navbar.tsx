@@ -3,162 +3,114 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
 import { NAV_LINKS, SECTION_LINKS, SITE_NAME, SITE_NAME_EN } from "@/lib/constants";
 import GlobalSearch from "@/components/search/GlobalSearch";
 
+const links = [...NAV_LINKS, ...SECTION_LINKS];
+const mainLinks = links.filter(({ href }) => href !== "/#contribute" && href !== "/about");
+
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [moreOpen, setMoreOpen] = useState(false);
-  const moreRef = useRef<HTMLDivElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
-  const moreActive = SECTION_LINKS.some((link) => {
-    const linkPath = link.href.split("#")[0];
-    return linkPath !== "/" && pathname.startsWith(linkPath);
-  });
-
   const closeSearch = useCallback(() => setSearchOpen(false), []);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  // 「更多展厅」下拉：点外面或按 Esc 收起
-  useEffect(() => {
-    if (!moreOpen) return;
-    const onPointer = (e: PointerEvent) => {
-      if (!moreRef.current?.contains(e.target as Node)) setMoreOpen(false);
-    };
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setMoreOpen(false);
-    };
-    window.addEventListener("pointerdown", onPointer);
-    window.addEventListener("keydown", onKey);
-    return () => {
-      window.removeEventListener("pointerdown", onPointer);
-      window.removeEventListener("keydown", onKey);
-    };
-  }, [moreOpen]);
-
-  // "/" keyboard shortcut to open search
-  useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      if (e.key === "/" && !searchOpen && !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement)) {
-        e.preventDefault();
-        setSearchOpen(true);
+      if (e.key === "Escape" && menuOpen) {
+        setMenuOpen(false);
+        toggle.current?.focus();
       }
+      if (e.key !== "/" || searchOpen || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.matches("input, textarea, select"))) return;
+      e.preventDefault();
+      setMenuOpen(false);
+      setSearchOpen(true);
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [searchOpen]);
+  }, [menuOpen, searchOpen]);
 
   return (
     <>
-      <nav
-        className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
-          scrolled ? "border-b border-[#e0b85d]/15 bg-[#070705]/84 backdrop-blur-xl" : "bg-transparent"
-        }`}
-        aria-label="主导航"
-      >
-        <div className="hero-shell flex h-[70px] items-center justify-between gap-5">
-          <Link href="/" className="min-w-0 leading-none">
-            <div className="retro-title truncate text-[28px] text-[#fff1d6]">
-              {SITE_NAME}
-            </div>
-            <div className="archive-kicker mt-1.5 truncate text-[10px] text-[#d8b66b]/75">{SITE_NAME_EN}</div>
-          </Link>
-
-          <div className="hidden items-center gap-6 md:flex">
-            {NAV_LINKS.map((link) => {
-              const linkPath = link.href.split("#")[0] || "/";
-              const isActive = linkPath === "/" ? pathname === "/" && link.href === "/" : pathname.startsWith(linkPath);
-
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`nav-link whitespace-nowrap text-sm font-normal transition-colors hover:text-[#f6d67e] ${
-                    isActive ? "text-[#f6d67e]" : "text-[#f8efd8]/82"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              );
-            })}
-            {/* 时间线、歌曲、回忆册原本只在页脚能找到，桌面导航补一个下拉入口 */}
-            <div ref={moreRef} className="relative">
-              <button
-                type="button"
-                aria-expanded={moreOpen}
-                aria-haspopup="true"
-                onClick={() => setMoreOpen((prev) => !prev)}
-                className={`nav-link inline-flex items-center gap-1 whitespace-nowrap text-sm font-normal transition-colors hover:text-[#f6d67e] ${
-                  moreOpen || moreActive ? "text-[#f6d67e]" : "text-[#f8efd8]/82"
-                }`}
-              >
-                更多展厅
-                <ChevronDown size={14} className={`transition-transform ${moreOpen ? "rotate-180" : ""}`} />
-              </button>
-              {moreOpen ? (
-                <div className="absolute right-0 top-full mt-3 w-40 rounded-xl border border-[#e0b85d]/20 bg-[#070705]/96 p-1.5 shadow-[0_18px_50px_rgba(0,0,0,.5)] backdrop-blur-xl">
-                  {SECTION_LINKS.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      onClick={() => setMoreOpen(false)}
-                      className="block whitespace-nowrap rounded-lg px-3 py-2 text-sm text-[#f8efd8]/85 transition hover:bg-[#ffd24d]/10 hover:text-[#f6d67e]"
-                    >
-                      {link.label}
-                    </Link>
-                  ))}
-                </div>
-              ) : null}
-            </div>
-          </div>
-
-          <div className="flex shrink-0 items-center gap-2 text-[#f8efd8]/80">
-            <button
-              className="retro-icon-button h-10 w-10"
-              aria-label="搜索"
-              onClick={() => setSearchOpen(true)}
+      <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-background/95 backdrop-blur-lg" aria-label="主导航">
+        <div className="site-shell flex h-[72px] items-center justify-between gap-2">
+          <Link id="museum-home" href="/" className="group flex min-w-0 items-center gap-2.5" onClick={() => setMenuOpen(false)}>
+            <svg
+              className="brand-tv hidden shrink-0 min-[370px]:block"
+              width="40"
+              height="40"
+              viewBox="0 0 48 48"
+              fill="none"
+              aria-hidden="true"
             >
-              <Search size={18} />
-            </button>
-            <div className="md:hidden">
-              <button
-                className="retro-icon-button h-10 w-10"
-                aria-label={menuOpen ? "关闭菜单" : "打开菜单"}
-                aria-expanded={menuOpen}
-                onClick={() => setMenuOpen((prev) => !prev)}
-              >
-                {menuOpen ? <X size={18} /> : <Menu size={18} />}
-              </button>
+              <defs>
+                <linearGradient id="brand-tv-gold" x1="8" y1="12" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#f8dba0" />
+                  <stop offset=".55" stopColor="#e2a95c" />
+                  <stop offset="1" stopColor="#b9793c" />
+                </linearGradient>
+                <linearGradient id="brand-tv-screen" x1="10" y1="17" x2="31" y2="35" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#ffe9b0" />
+                  <stop offset=".55" stopColor="#f3b96b" />
+                  <stop offset="1" stopColor="#c47b43" />
+                </linearGradient>
+                <radialGradient id="brand-tv-glow" cx="0" cy="0" r="1" gradientTransform="translate(20 26) rotate(90) scale(15 17)" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#fff5d6" stopOpacity=".55" />
+                  <stop offset="1" stopColor="#fff5d6" stopOpacity="0" />
+                </radialGradient>
+              </defs>
+              <path d="M19.5 12.8L12.7 5.4M28.5 12.8L35.3 5.4" stroke="url(#brand-tv-gold)" strokeWidth="2.2" strokeLinecap="round" />
+              <circle cx="12.2" cy="4.9" r="1.5" fill="#f4cc82" />
+              <circle cx="35.8" cy="4.9" r="1.5" fill="#f4cc82" />
+              <rect x="4.5" y="12.5" width="39" height="27.5" rx="8" fill="#181510" stroke="url(#brand-tv-gold)" strokeWidth="2.3" />
+              <path d="M10 16.4h28" stroke="#fff4df" strokeOpacity=".14" strokeWidth="1.2" strokeLinecap="round" />
+              <rect x="9" y="17.2" width="22.5" height="17.4" rx="4.2" fill="url(#brand-tv-screen)" stroke="#6c5028" strokeWidth="1" />
+              <rect x="9" y="17.2" width="22.5" height="17.4" rx="4.2" fill="url(#brand-tv-glow)" />
+              <path d="M12.2 20.6c2.7-1.6 6.3-2 9.4-1.7" stroke="#fff9e8" strokeOpacity=".55" strokeWidth="1.1" strokeLinecap="round" />
+              <path d="M17.9 22.5c0-.75.8-1.2 1.42-.82l5.3 3.2c.6.36.6 1.25 0 1.6l-5.3 3.2c-.62.38-1.42-.07-1.42-.82v-6.36Z" fill="#34200d" />
+              <path d="M11.4 31.3h19" stroke="#6d431f" strokeOpacity=".24" strokeWidth=".9" />
+              <path d="M11.4 32.9h19" stroke="#6d431f" strokeOpacity=".16" strokeWidth=".9" />
+              <circle cx="37.1" cy="20.1" r="1.9" fill="#211b13" stroke="url(#brand-tv-gold)" strokeWidth="1.4" />
+              <circle cx="37.1" cy="20.1" r=".6" fill="#f4cc82" />
+              <circle cx="37.1" cy="26.1" r="1.9" fill="#211b13" stroke="url(#brand-tv-gold)" strokeWidth="1.4" />
+              <circle cx="37.1" cy="26.1" r=".6" fill="#f4cc82" />
+              <path d="M35.2 31.7h3.8M35.2 33.5h3.8M35.2 35.3h3.8" stroke="#e2a95c" strokeOpacity=".75" strokeWidth="1.3" strokeLinecap="round" />
+              <path d="M14.2 40.2l-1.1 3M33.8 40.2l1.1 3" stroke="url(#brand-tv-gold)" strokeWidth="2.2" strokeLinecap="round" />
+            </svg>
+            <div className="min-w-0">
+              <div className="retro-title truncate text-xl xl:text-2xl">{SITE_NAME}</div>
+              <div className="mt-1 hidden font-mono text-[10px] leading-none tracking-[.15em] text-primary uppercase sm:block">{SITE_NAME_EN}</div>
             </div>
+          </Link>
+          <div className="hidden h-full items-center gap-6 text-sm lg:flex xl:gap-8">
+            {mainLinks.map(({ href, label }) => (
+              <Link key={href} href={href} className="nav-link" aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
+                {label}
+              </Link>
+            ))}
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button className="retro-icon-button xl:gap-3 xl:rounded-xl xl:px-4" aria-label="搜索" onClick={() => { setMenuOpen(false); setSearchOpen(true); }}>
+              <Search size={18} /><span className="hidden xl:inline">搜索馆藏</span><kbd className="hidden rounded border border-white/20 px-1.5 font-mono text-xs text-muted xl:inline">/</kbd>
+            </button>
+            <button ref={toggle} className="retro-icon-button lg:hidden" aria-label={menuOpen ? "关闭菜单" : "打开菜单"} aria-expanded={menuOpen} aria-controls="museum-menu" onClick={() => setMenuOpen(!menuOpen)}>
+              {menuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
           </div>
         </div>
-
-        {menuOpen ? (
-          <div className="border-t border-[#e0b85d]/15 bg-[#070705]/96 px-5 pb-4 pt-2 backdrop-blur-xl md:hidden">
-            <div className="grid grid-cols-2 gap-x-4">
-              {[...NAV_LINKS, ...SECTION_LINKS].map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setMenuOpen(false)}
-                  className="whitespace-nowrap rounded-lg px-2 py-2.5 text-sm font-bold text-[#f8efd8]/85 transition hover:bg-[#ffd24d]/10 hover:text-[#f6d67e]"
-                >
-                  {link.label}
-                </Link>
+        {menuOpen && (
+          <div id="museum-menu" className="menu-panel max-h-[calc(100dvh-73px)] overflow-y-auto border-t border-card-border bg-background py-4 shadow-xl lg:hidden">
+            <div className="site-shell grid grid-cols-2 gap-x-4 gap-y-1">
+              {links.map(({ href, label }) => (
+                <Link key={href} href={href} onClick={() => setMenuOpen(false)} aria-current={pathname === href ? "page" : undefined} className="rounded-lg px-3 py-3 text-sm text-muted hover:bg-card aria-[current]:text-primary">{label}</Link>
               ))}
             </div>
           </div>
-        ) : null}
+        )}
       </nav>
-
       <GlobalSearch open={searchOpen} onClose={closeSearch} />
     </>
   );

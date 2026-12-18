@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("首页展示真实馆藏统计，并可使用全局搜索", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
 
-  await expect(page.getByText("已整理 35 部馆藏 · 112 条台词")).toBeVisible();
+  await expect(page.getByText("已整理 100 部馆藏 · 210 条台词")).toBeVisible();
   await expect(page.getByText("8,921")).toHaveCount(0);
 
   const searchButton = page.getByRole("button", { name: "搜索" });
@@ -24,10 +24,14 @@ test("档案筛选可以找到馆藏并恢复全部结果", async ({ page }) => 
 
   const archiveSearch = page.getByPlaceholder("搜索动画名、类型或回忆关键词");
   await archiveSearch.fill("机甲");
-  await expect(page.locator("span.cassette-label").filter({ hasText: /6 \/ 35/ })).toBeVisible();
+  const results = page.getByRole("status").filter({ hasText: /筛选结果|全部馆藏/ });
+  await expect(results).toHaveText(/筛选结果\s*8\s*部/);
+  await expect(page.getByRole("article")).toHaveCount(8);
+  await expect(page.getByRole("heading", { name: "果宝特攻" })).toBeVisible();
 
   await page.getByRole("button", { name: "重置筛选" }).click();
-  await expect(page.locator("span.cassette-label").filter({ hasText: /35 \/ 35/ })).toBeVisible();
+  await expect(results).toHaveText(/全部馆藏\s*100\s*部/);
+  await expect(page.getByRole("article")).toHaveCount(100);
 });
 
 test("本机回忆册可保存、导出入口与删除，且不混进公开档案", async ({ page }) => {
@@ -45,7 +49,7 @@ test("本机回忆册可保存、导出入口与删除，且不混进公开档�
 
   await page.goto("/archive", { waitUntil: "networkidle" });
   await expect(page.getByRole("heading", { name: "某部没入馆的动画" })).toHaveCount(0);
-  await expect(page.getByText("馆藏 35")).toBeVisible();
+  await expect(page.getByRole("article")).toHaveCount(100);
 
   await page.goto("/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "删除《某部没入馆的动画》的回忆" }).click();
@@ -54,10 +58,10 @@ test("本机回忆册可保存、导出入口与删除，且不混进公开档�
   await page.goto("/archive/chaoshou-wuzhuang", { waitUntil: "networkidle" });
   const watchedButton = page.getByRole("button", { name: "标记我也看过超兽武装" });
   await watchedButton.click();
-  await expect(page.getByRole("button", { name: "取消标记看过超兽武装" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "已看过超兽武装" })).toBeVisible();
 
   await page.reload();
-  await expect(page.getByRole("button", { name: "取消标记看过超兽武装" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "已看过超兽武装" })).toBeVisible();
 });
 
 test("童年浓度测试可以完成并查看结果", async ({ page }) => {
@@ -102,7 +106,26 @@ test("档案详情展示真实元数据和正版观看入口", async ({ page }) 
   await expect(page.getByText("中央电视台少儿频道")).toBeVisible();
   await expect(page.getByText("入馆日期")).toBeVisible();
   await expect(page.getByText("角色：火麟飞、天羽、苗条俊、龙戬、泰雷、夜凌云")).toBeVisible();
+  await expect(page.getByRole("link", { name: "百度百科介绍" })).toBeVisible();
   await expect(page.getByRole("link", { name: "腾讯视频 正版观看" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "分享这部动画" })).toBeVisible();
+});
+
+test("系列关系页可以切换多个系列并查看主题曲与剧情", async ({ page }) => {
+  await page.goto("/series", { waitUntil: "networkidle" });
+
+  await expect(page.getByRole("heading", { name: "系列关系", level: 1 })).toBeVisible();
+  await page.getByRole("button", { name: /^喜羊羊与灰太狼/ }).click();
+  await expect(page.getByRole("heading", { name: "喜羊羊与灰太狼", level: 2 })).toBeVisible();
+  await page.getByRole("button", { name: /^院线电影/ }).click();
+  await page.getByRole("button", { name: /虎虎生威/ }).click();
+  await expect(page.getByRole("heading", { name: "喜羊羊与灰太狼之虎虎生威" })).toBeVisible();
+  await expect(page.getByText("《大家一起喜羊羊》")).toBeVisible();
+  await expect(page.getByText("灰太狼一家与羊村被卷入虎威太岁的阴谋")).toBeVisible();
+
+  await page.goto("/archive/chaoshou-wuzhuang", { waitUntil: "networkidle" });
+  await expect(page.getByRole("heading", { name: /系列关系 · 超兽武装/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /查看系列关系图/ })).toBeVisible();
 });
 
 test("角色关系图谱可以切换动画并展示关系", async ({ page }) => {
@@ -220,15 +243,15 @@ test("名台词档案馆可以按动画筛选台词", async ({ page }) => {
   await page.goto("/quotes", { waitUntil: "networkidle" });
 
   await expect(page.getByRole("heading", { name: "名台词档案馆" })).toBeVisible();
-  await expect(page.locator("p[role=status]").filter({ hasText: /112 \/ 112/ })).toBeVisible();
+  await expect(page.locator("p[role=status]").filter({ hasText: /210 \/ 210/ })).toBeVisible();
 
   await page.getByRole("button", { name: /熊出没/ }).click();
-  await expect(page.locator("p[role=status]").filter({ hasText: /3 \/ 112/ })).toBeVisible();
+  await expect(page.locator("p[role=status]").filter({ hasText: /3 \/ 210/ })).toBeVisible();
   await expect(page.getByText("臭狗熊！别跑！")).toBeVisible();
   await expect(page.getByText("已有的事，后必再有；已行的事，后必再行。")).toBeHidden();
 
   await page.getByRole("button", { name: /秦时明月/ }).click();
-  await expect(page.locator("p[role=status]").filter({ hasText: /6 \/ 112/ })).toBeVisible();
+  await expect(page.locator("p[role=status]").filter({ hasText: /6 \/ 210/ })).toBeVisible();
   await expect(page.getByText("有些梦虽然遥不可及，但并不是不可能实现。")).toBeVisible();
 });
 
@@ -250,13 +273,15 @@ test("移动端菜单可以打开并到达各展区", async ({ page }) => {
 
 test("台词馆与角色图谱可以按作品互相深链跳转", async ({ page }) => {
   await page.goto("/quotes?animation=kuiba", { waitUntil: "networkidle" });
-  await expect(page.locator("p[role=status]").filter({ hasText: /2 \/ 112/ })).toBeVisible();
+  await expect(page.locator("p[role=status]").filter({ hasText: /2 \/ 210/ })).toBeVisible();
+  await expect(page.locator("article")).toHaveCount(2);
 
   await page.getByRole("link", { name: "看角色关系" }).first().click();
   await expect(page.getByRole("region", { name: "魁拔角色关系图" })).toBeVisible();
 
   await page.getByRole("link", { name: "看这部作品的台词 →" }).click();
-  await expect(page.locator("p[role=status]").filter({ hasText: /2 \/ 112/ })).toBeVisible();
+  await expect(page.locator("p[role=status]").filter({ hasText: /2 \/ 210/ })).toBeVisible();
+  await expect(page.locator("article")).toHaveCount(2);
 });
 
 test("损坏的本地存储不会阻止用户继续操作", async ({ page }) => {
@@ -274,7 +299,44 @@ test("损坏的本地存储不会阻止用户继续操作", async ({ page }) => 
 
   await page.goto("/archive/zhuzhuxia", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "标记我也看过猪猪侠" }).click();
-  await expect(page.getByRole("button", { name: "取消标记看过猪猪侠" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "已看过猪猪侠" })).toBeVisible();
+});
+
+test("详情页显示浏览量小眼睛，点赞可重复点击但人数只记一次", async ({ page }) => {
+  await page.goto("/archive/xiyou-1999", { waitUntil: "networkidle" });
+
+  const viewsLabel = page.locator(".cassette-label", { hasText: "次浏览" });
+  await expect(viewsLabel).toBeVisible();
+  await expect(viewsLabel).toContainText(/\d+ 次浏览/);
+
+  const watchedButton = page.getByRole("button", { name: "标记我也看过西游记" });
+  const countSpan = watchedButton.locator(".watched-count");
+  await expect(countSpan).toBeVisible();
+  const beforeCount = Number(((await countSpan.textContent()) ?? "").replace(/\D/g, ""));
+
+  await watchedButton.click();
+  const likedButton = page.getByRole("button", { name: "已看过西游记" });
+  await expect(likedButton).toBeVisible();
+  await expect(likedButton).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".stamp-seal")).toBeVisible();
+
+  await expect
+    .poll(async () => {
+      const text = (await likedButton.locator(".watched-count").textContent()) ?? "";
+      return Number(text.replace(/\D/g, ""));
+    })
+    .toBeGreaterThan(beforeCount);
+
+  // 点赞粒子只存在一瞬间，盖章也只出现一次
+  await expect(page.locator(".like-burst")).toHaveCount(0, { timeout: 1500 });
+  await expect(page.locator(".stamp-seal")).toHaveCount(0, { timeout: 2500 });
+
+  const likedCountText = (await likedButton.locator(".watched-count").textContent()) ?? "";
+  await likedButton.click();
+  await expect(page.locator(".like-burst")).toHaveCount(1);
+  await expect(page.locator(".like-heart")).toHaveCount(8);
+  await expect(likedButton.locator(".watched-count")).toHaveText(likedCountText);
+  await expect(page.locator(".stamp-seal")).toHaveCount(0);
 });
 
 test("CRT 开机仪式：首页首次访问播放一次，回访与内页不再播放", async ({ page }) => {
@@ -303,7 +365,7 @@ test("reduced-motion 用户直接跳过开机仪式", async ({ page }) => {
 
   await expect(page.locator(".crt-boot-overlay")).toHaveCount(0);
   await expect(page.locator("html[data-crt-boot]")).toHaveCount(0);
-  await expect(page.getByText("已整理 35 部馆藏 · 112 条台词")).toBeVisible();
+  await expect(page.getByText("已整理 100 部馆藏 · 210 条台词")).toBeVisible();
 });
 
 
@@ -346,9 +408,10 @@ test("站点地图与 robots 覆盖全部展厅和馆藏", async ({ request }) =
   expect(robots).toContain("Sitemap: https://museum.seanwalter.cn/sitemap.xml");
 
   const sitemap = await (await request.get("/sitemap.xml")).text();
-  // 首页 + 8 个展厅 + 35 部馆藏详情
-  expect(sitemap.match(/<url>/g)).toHaveLength(44);
+  // 首页 + 9 个展厅 + 100 部馆藏详情
+  expect(sitemap.match(/<url>/g)).toHaveLength(110);
   expect(sitemap).toContain("<loc>https://museum.seanwalter.cn/guess</loc>");
+  expect(sitemap).toContain("<loc>https://museum.seanwalter.cn/series</loc>");
   expect(sitemap).toContain("<loc>https://museum.seanwalter.cn/archive/chaoshou-wuzhuang</loc>");
 });
 
@@ -375,7 +438,7 @@ test("各展厅分享时带自己的标题和预览图", async ({ page }) => {
 
   await page.goto("/archive/chaoshou-wuzhuang", { waitUntil: "networkidle" });
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", "超兽武装 | 00后动画记忆馆");
-  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", /chaoshou-wuzhuang\.webp$/);
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", /chaoshou-wuzhuang\.webp(\?.*)?$/);
 });
 
 test("台词猜出处：十句台词答完给出成绩，每题揭晓出处", async ({ page }) => {
@@ -412,7 +475,7 @@ test("台词猜出处：十句台词答完给出成绩，每题揭晓出处", as
 test("时间线：选出入学年份就列出小学六年首播的动画，链接可分享", async ({ page }) => {
   await page.goto("/timeline", { waitUntil: "networkidle" });
   await page.getByLabel("入学年份").selectOption("2006");
-  await expect(page.getByRole("status").filter({ hasText: "2006–2011 年，馆里有 18 部动画首播" })).toBeVisible();
+  await expect(page.getByRole("status").filter({ hasText: "2006–2011 年，馆里有 27 部动画首播" })).toBeVisible();
   const lineup = page.locator("#lineup");
   await expect(lineup.getByRole("link", { name: "秦时明月" })).toHaveAttribute("href", "/archive/qin-shi-ming-yue");
   await expect(lineup.getByText("2007 · 2 年级").first()).toBeVisible();
@@ -421,7 +484,7 @@ test("时间线：选出入学年份就列出小学六年首播的动画，链�
   // 带 ?entry= 打开就是同届同学的片单
   await page.goto("/timeline?entry=1994", { waitUntil: "networkidle" });
   await expect(page.getByLabel("入学年份")).toHaveValue("1994");
-  await expect(page.getByRole("status").filter({ hasText: "1994–1999 年，馆里有 2 部动画首播" })).toBeVisible();
+  await expect(page.getByRole("status").filter({ hasText: "1994–1999 年，馆里有 8 部动画首播" })).toBeVisible();
   await page.getByRole("button", { name: "保存我的童年片单" }).click();
   await expect(page.getByRole("button", { name: "卡片已生成" })).toBeVisible();
 });

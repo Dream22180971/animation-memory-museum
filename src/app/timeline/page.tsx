@@ -7,18 +7,19 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "动画年代时间线",
-  description: "从 1999 到 2018，按年代重访国产动画的黄金时代；选出你哪年上小学，看看那六年首播了哪些动画。",
+  description: "从最早的国产动画到今年，按年代重访国产动画的黄金时代；选出你哪年上小学，看看那六年首播了哪些动画。",
   path: "timeline",
 });
 
 export default function TimelinePage() {
   return (
-    <div className="relative min-h-screen bg-[#070806] text-[#fff3df] vignette">
-      <div className="dust-layer" aria-hidden="true" />
+    <div className="museum-page relative min-h-screen">
       <Navbar />
-      <main className="pb-16 pt-[104px]">
+      <main className="page-main">
         <ChildhoodLineup />
-        <YearTimeline />
+        <div className="site-shell">
+          <YearTimeline />
+        </div>
       </main>
       <Footer />
     </div>
