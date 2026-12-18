@@ -27,7 +27,7 @@ const only = onlyIdx !== -1
     ? onlyEq.split("=")[1].split(",")
     : null;
 
-const UA = "museum-poster-sync/1.0 (https://museum.seanwalter.top; contact via github issues)";
+const UA = "museum-poster-sync/1.0 (https://museum.seanwalter.cn; contact via github issues)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** 人工核对后的条目指定：自动搜索选错季/选错作品时，用 subject id 钉死 */
