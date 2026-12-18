@@ -12,10 +12,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default function CharactersPage() {
   return (
-    <div className="relative min-h-screen bg-[#070806] text-[#fff3df] vignette">
+    <div className="museum-page">
       <Navbar />
-      <main className="pb-16 pt-[88px]">
-        <div className="site-shell immersive-shell border border-[#c99a45]/18 bg-[#080d0f]/88 px-4 py-8 shadow-[0_30px_100px_rgba(0,0,0,.35)] backdrop-blur-sm sm:px-8">
+      <main className="page-main">
+        <div className="site-shell">
           <CharacterGraph />
         </div>
       </main>

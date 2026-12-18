@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Download, RotateCcw, Share2, Sparkles, XCircle } from "lucide-react";
 import { MAX_POINTS, QUIZ_QUESTIONS, getResultTier, type QuizOption } from "@/lib/quiz";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
@@ -120,66 +119,67 @@ export default function ChildhoodQuiz() {
 
   if (finished) {
     return (
-      <motion.section
-        initial={{ opacity: 0, y: 18 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="museum-card rounded-2xl px-6 py-10 text-center sm:px-12"
+      <section
+        className="quiz-result museum-card rounded-2xl p-6 sm:p-9"
         aria-live="polite"
       >
-        <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">Your Result</p>
-        <p className="mt-5 text-sm font-bold text-[#d9c39a]/80">你的童年浓度</p>
-        <p className="retro-title mt-2 text-7xl text-[#ffd24d]">{result.percent}%</p>
-        <h2 className="retro-title mt-4 text-5xl text-[#fff6e8]">{result.tier.title}</h2>
-        <p className="memory-text mx-auto mt-4 max-w-xl text-base text-[#d9c39a]/85">{result.tier.description}</p>
-        <p className="mt-3 text-sm font-bold text-[#e6bd70]/80">
-          记忆题答对 {result.correctCount} / {result.gradedCount} 道
-        </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <button onClick={handleShare} className="retro-button retro-button-secondary text-sm">
-            {shareState === "idle" || shareState === "error" ? <Share2 size={17} /> : <CheckCircle2 size={17} />}
-            {shareState === "shared" ? "已打开分享" : shareState === "copied" ? "结果已复制" : shareState === "error" ? "分享失败，重试" : "晒出我的童年浓度"}
-          </button>
-          <button onClick={handleCard} disabled={cardState === "busy"} className="retro-button retro-button-secondary text-sm">
-            {cardState === "done" ? <CheckCircle2 size={17} /> : <Download size={17} />}
-            {cardState === "busy" ? "卡片生成中…" : cardState === "done" ? "卡片已生成" : cardState === "error" ? "生成失败，重试" : "保存结果卡片"}
-          </button>
-          <button onClick={handleRestart} className="retro-button retro-button-ghost text-sm">
-            <RotateCcw size={17} />
-            再测一次
-          </button>
-          <Link href="/archive" className="retro-button retro-button-ghost text-sm">
-            去翻完整档案
-          </Link>
+        <div className="mx-auto max-w-xl text-center">
+          <p className="archive-kicker">YOUR RESULT</p>
+          <p className="mt-5 text-sm text-[#c5bfb3]">你的童年浓度</p>
+          <p className="retro-title mt-1 text-6xl leading-none text-[#edbf76] sm:text-7xl">{result.percent}%</p>
+          <h2 className="retro-title mt-4 text-3xl text-[#fff4df] sm:text-4xl">{result.tier.title}</h2>
+          <p className="memory-text mx-auto mt-3 max-w-lg text-base text-[#c5bfb3]">{result.tier.description}</p>
+          <p className="mt-3 text-sm text-[#edbf76]">
+            记忆题答对 {result.correctCount} / {result.gradedCount} 道
+          </p>
+          <div className="mt-7 flex flex-wrap justify-center gap-2.5">
+            <button onClick={handleShare} className="retro-button retro-button-primary text-sm">
+              {shareState === "idle" || shareState === "error" ? <Share2 size={17} /> : <CheckCircle2 size={17} />}
+              {shareState === "shared" ? "已打开分享" : shareState === "copied" ? "结果已复制" : shareState === "error" ? "分享失败，重试" : "晒出我的童年浓度"}
+            </button>
+            <button onClick={handleCard} disabled={cardState === "busy"} className="retro-button retro-button-secondary text-sm">
+              {cardState === "done" ? <CheckCircle2 size={17} /> : <Download size={17} />}
+              {cardState === "busy" ? "卡片生成中…" : cardState === "done" ? "卡片已生成" : cardState === "error" ? "生成失败，重试" : "保存结果卡片"}
+            </button>
+            <button onClick={handleRestart} className="retro-button retro-button-secondary text-sm">
+              <RotateCcw size={17} />
+              再测一次
+            </button>
+            <Link href="/archive" className="retro-button retro-button-ghost text-sm">去翻完整档案</Link>
+          </div>
+          {shareState === "error" ? (
+            <p role="alert" className="mt-4 text-sm text-[#ff9a85]">分享失败，请稍后重试。</p>
+          ) : null}
         </div>
-        {shareState === "error" ? (
-          <p role="alert" className="mt-4 text-xs font-bold text-[#ff9a85]">分享失败，请稍后重试。</p>
-        ) : null}
-      </motion.section>
+      </section>
     );
   }
 
   const showAnswerNote = Boolean(selected && question.graded);
+  const progress = ((step + (selected ? 1 : 0)) / QUIZ_QUESTIONS.length) * 100;
 
   return (
-    <section className="museum-card rounded-2xl px-6 py-8 sm:px-12">
+    <section className="museum-card rounded-2xl p-5 sm:p-8">
       <div className="flex items-center justify-between gap-4">
-        <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">
-          第 {step + 1} / {QUIZ_QUESTIONS.length} 题
-        </p>
-        <Sparkles className="text-[#ffd24d]" size={22} />
+        <p className="archive-kicker text-xs">第 {step + 1} / {QUIZ_QUESTIONS.length} 题</p>
+        <Sparkles aria-hidden="true" className="text-[#edbf76]" size={19} />
       </div>
-      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#c99a45]/18">
-        <div
-          className="h-full rounded-full bg-[#ffd24d]/80 transition-all"
-          style={{ width: `${((step + (selected ? 1 : 0)) / QUIZ_QUESTIONS.length) * 100}%` }}
-        />
+      <div
+        className="mt-3 h-1 overflow-hidden rounded-full bg-[#edbf76]/15"
+        role="progressbar"
+        aria-label="答题进度"
+        aria-valuemin={0}
+        aria-valuemax={QUIZ_QUESTIONS.length}
+        aria-valuenow={step + (selected ? 1 : 0)}
+      >
+        <div className="h-full rounded-full bg-[#edbf76] transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${progress}%` }} />
       </div>
 
-      <h2 className="retro-title mt-6 text-3xl leading-snug text-[#fff6e8] sm:text-4xl">{question.prompt}</h2>
-      <p className="memory-text mt-3 text-sm text-[#d9c39a]/75">{question.hint}</p>
+      <h2 key={step} className="quiz-question retro-title mt-6 text-2xl leading-snug text-[#fff4df] sm:text-3xl">{question.prompt}</h2>
+      <p className="memory-text mt-2 text-sm text-[#c5bfb3]">{question.hint}</p>
 
-      <div className="mt-6 grid gap-3 sm:grid-cols-2">
-        {question.options.map((option) => {
+      <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
+        {question.options.map((option, index) => {
           const isSelected = selected?.label === option.label;
           const showCorrect = Boolean(selected && question.graded && option.correct);
           const showWrong = Boolean(isSelected && question.graded && !option.correct);
@@ -191,36 +191,45 @@ export default function ChildhoodQuiz() {
               aria-pressed={isSelected}
               disabled={Boolean(selected)}
               className={[
-                "retro-button retro-button-ghost justify-between text-base",
-                showCorrect ? "border-[#ffd24d]/80 text-[#ffe2a0]" : "",
+                "retro-button min-h-14 justify-between text-left text-sm disabled:cursor-default disabled:opacity-100",
+                isSelected ? "border-[#edbf76] bg-[#edbf76]/[0.08] text-[#fff4df]" : "",
+                showCorrect ? "border-[#edbf76] text-[#fff4df]" : "",
                 showWrong ? "border-[#ff9a85]/70 text-[#ff9a85]" : "",
               ].join(" ")}
             >
-              {option.label}
-              {showCorrect ? <CheckCircle2 size={18} /> : showWrong ? <XCircle size={18} /> : null}
+              <span className="flex items-center gap-3">
+                <span aria-hidden="true" className="font-mono text-xs text-[#edbf76]/75">0{index + 1}</span>
+                {option.label}
+              </span>
+              {showCorrect ? <CheckCircle2 aria-hidden="true" size={18} /> : showWrong ? <XCircle aria-hidden="true" size={18} /> : null}
             </button>
           );
         })}
       </div>
 
-      {showAnswerNote ? (
-        <p className="mt-5 text-sm font-bold text-[#e6bd70]/85">
-          {selected?.correct ? "答对啦！" : "记忆偏差："}
-          {question.answerNote}
-        </p>
-      ) : selected ? (
-        <p className="mt-5 text-sm font-bold text-[#e6bd70]/85">已记录这段记忆。</p>
-      ) : null}
+      <div aria-live="polite" className="min-h-6">
+        {showAnswerNote ? (
+          <p className="mt-4 text-sm text-[#edbf76]">
+            {selected?.correct ? "答对啦！" : "记忆偏差："}
+            {question.answerNote}
+          </p>
+        ) : selected ? (
+          <p className="mt-4 text-sm text-[#edbf76]">已记录这段记忆。</p>
+        ) : null}
+      </div>
 
-      <button
-        type="button"
-        onClick={handleNext}
-        disabled={!selected}
-        className="retro-button retro-button-secondary mt-7 text-sm disabled:cursor-not-allowed disabled:opacity-45"
-      >
-        {isLast ? "查看结果" : "下一题"}
-        <ArrowRight size={17} />
-      </button>
+      <div className="mt-6 flex items-center justify-between gap-3 border-t border-[#edbf76]/15 pt-5">
+        <p className="text-xs text-[#c5bfb3]/75">选好答案，再翻到下一页</p>
+        <button
+          type="button"
+          onClick={handleNext}
+          disabled={!selected}
+          className="retro-button retro-button-primary text-sm disabled:cursor-not-allowed disabled:opacity-45"
+        >
+          {isLast ? "查看结果" : "下一题"}
+          <ArrowRight aria-hidden="true" size={17} />
+        </button>
+      </div>
     </section>
   );
 }

@@ -1,29 +1,38 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import PosterImage from "@/components/ui/PosterImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ExternalLink, MessageSquareQuote, PenLine, Sparkles, Tv } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, BookOpen, ExternalLink, MessageSquareQuote, PenLine, Tv } from "lucide-react";
+import ArchiveCard from "@/components/archive/ArchiveCard";
+import { ArchiveStatsProvider } from "@/components/archive/ArchiveStatsProvider";
+import ArchiveViews from "@/components/archive/ArchiveViews";
 import ShareDetailButton from "@/components/archive/ShareDetailButton";
 import WatchedButton from "@/components/archive/WatchedButton";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/seo/JsonLd";
 import Navbar from "@/components/layout/Navbar";
-import animationsData from "@/data/animations.json";
-import { bilibiliDanmakuUrl, bilibiliNameSceneUrl, getAnimationBySlug } from "@/lib/animations";
+import { animations, bilibiliDanmakuUrl, bilibiliNameSceneUrl, getAnimationBySlug } from "@/lib/animations";
 import { FEEDBACK_URL, SITE_URL } from "@/lib/constants";
 import { pageMetadata } from "@/lib/metadata";
+import { getSeriesByArchiveSlug } from "@/lib/series";
 import { animationJsonLd } from "@/lib/structured-data";
 
 type ArchiveDetailProps = {
   params: Promise<{ slug: string }>;
 };
 
-const MAX_QUOTE_SLOTS = 12;
-/** 空展位是投稿邀请，但铺满 12 格会把「馆藏单薄」直接摆在展柜里 */
-const EMPTY_QUOTE_SLOTS = 2;
+/** 正版观看入口的品牌字标（图标位 + 悬浮提示显示完整平台名） */
+const PLATFORM_MARKS: Record<string, string> = {
+  腾讯视频: "腾",
+  哔哩哔哩: "B",
+  爱奇艺: "爱",
+  优酷: "优",
+  央视频: "央",
+  西瓜视频: "西",
+};
 
 export function generateStaticParams() {
-  return animationsData.animations.map((animation) => ({ slug: animation.slug }));
+  return animations.map((animation) => ({ slug: animation.slug }));
 }
 
 export async function generateMetadata({ params }: ArchiveDetailProps): Promise<Metadata> {
@@ -38,7 +47,7 @@ export async function generateMetadata({ params }: ArchiveDetailProps): Promise<
     path: `archive/${animation.slug}`,
     images: [animation.poster],
   });
-}
+};
 
 export default async function ArchiveDetailPage({ params }: ArchiveDetailProps) {
   const { slug } = await params;
@@ -46,243 +55,129 @@ export default async function ArchiveDetailPage({ params }: ArchiveDetailProps) 
 
   if (!animation) notFound();
 
-  const relatedAnimations = animationsData.animations
+  const relatedAnimations = animations
     .filter((item) => item.slug !== animation.slug && item.genre.some((genre) => animation.genre.includes(genre)))
     .slice(0, 3);
-  const realQuotes = animation.classicQuotes.slice(0, MAX_QUOTE_SLOTS);
-  const quoteSlots = [
-    ...realQuotes,
-    ...Array.from({ length: Math.min(EMPTY_QUOTE_SLOTS, MAX_QUOTE_SLOTS - realQuotes.length) }, () => null),
-  ];
+  const series = getSeriesByArchiveSlug(animation.slug);
   const detailUrl = `${SITE_URL}archive/${animation.slug}`;
 
   return (
-    <div className="relative min-h-screen bg-[#070806] text-[#fff3df] vignette">
+    <div className="museum-page">
       <JsonLd data={animationJsonLd(animation)} />
       <Navbar />
-      <main className="pb-16 pt-[88px]">
-        <section className="museum-card site-shell relative rounded-2xl backdrop-blur-sm">
-          <div className="absolute inset-0 bg-cover bg-center opacity-22 blur-[1px]" style={{ backgroundImage: `url(${animation.poster})` }} />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,8,6,.96)_0%,rgba(7,8,6,.82)_48%,rgba(7,8,6,.48)_100%),linear-gradient(180deg,rgba(255,210,77,.04),rgba(7,8,6,.96)_72%)]" />
-
-          <div className="relative grid gap-8 px-5 py-8 sm:px-10 lg:min-h-[calc(100svh-112px)] lg:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)] lg:items-center lg:gap-10 lg:px-14 lg:py-8">
-            <div className="max-w-[620px]">
-              <Link href="/archive" className="retro-button retro-button-ghost text-sm">
-                <ArrowLeft size={17} />
-                返回完整档案
-              </Link>
-              <p className="archive-kicker mt-6 text-xs font-black text-[#d8ac55]/78">Archive Detail</p>
-              <h1 className="hero-title retro-title mt-4 text-balance text-6xl leading-[1.02] text-[#fff6e6] sm:text-7xl lg:text-[5.4rem]">
-                {animation.name}
-              </h1>
-              <p className="memory-text mt-5 max-w-xl text-base text-[#f7ebd4]/88 lg:text-lg">{animation.description}</p>
-
-              <div className="mt-6 flex flex-wrap gap-2">
-                <span className="cassette-label cassette-label-muted">
-                  {animation.year}
-                </span>
-                {animation.genre.map((genre) => (
-                  <span key={genre} className="cassette-label cassette-label-muted">
-                    {genre}
-                  </span>
-                ))}
+      <main className="page-main site-shell">
+        <Link href="/archive" className="mb-5 inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-primary-light">
+          <ArrowLeft size={16} />返回完整档案
+        </Link>
+        <ArchiveStatsProvider key={animation.slug} slug={animation.slug}>
+          <section className="grid grid-cols-[30%_1fr] items-center gap-x-5 gap-y-6 pb-12 sm:grid-cols-[minmax(170px,30%)_1fr] sm:gap-x-8 lg:grid-cols-[minmax(280px,34%)_1fr] lg:gap-x-16 lg:pb-16">
+            <div className="detail-art relative aspect-[7/10] w-full max-w-[390px] justify-self-center overflow-hidden rounded-lg bg-card shadow-xl sm:row-span-2 sm:self-start lg:self-center">
+              <PosterImage src={animation.poster} alt={`${animation.name} 海报`} preload sizes="(min-width:1200px) 390px, 32vw" />
+            </div>
+            <header className="page-heading mb-0 min-w-0 sm:self-end">
+              <p className="archive-kicker">File {String(animation.id).padStart(3, "0")} / {animation.year}</p>
+              <h1 className="retro-title mt-3 text-[clamp(1.75rem,5vw,4.5rem)]">{animation.name}</h1>
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                {animation.genre.map((genre) => <span key={genre} className="cassette-label">{genre}</span>)}
+                <ArchiveViews />
               </div>
-
-              <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 text-sm font-bold sm:grid-cols-3">
-                <div>
-                  <dt className="archive-kicker text-[11px] text-[#d8ac55]/70">制作方</dt>
-                  <dd className="mt-1 text-[#f7ebd4]/90">{animation.studio}</dd>
-                </div>
-                <div>
-                  <dt className="archive-kicker text-[11px] text-[#d8ac55]/70">首播平台</dt>
-                  <dd className="mt-1 text-[#f7ebd4]/90">{animation.broadcastPlatform ?? "待考证"}</dd>
-                </div>
-                <div>
-                  <dt className="archive-kicker text-[11px] text-[#d8ac55]/70">入馆日期</dt>
-                  <dd className="mt-1 text-[#f7ebd4]/90">{animation.addedAt}</dd>
-                </div>
+            </header>
+            <div className="col-span-2 min-w-0 self-start sm:col-span-1">
+              <p className="memory-text max-w-2xl text-base lg:text-lg">{animation.description}</p>
+              <dl className="mt-6 grid grid-cols-2 gap-x-5 gap-y-3 border-y border-card-border py-5 text-sm leading-6 md:grid-cols-[1.3fr_1fr_auto] [&_dt]:mb-1 [&_dt]:text-xs [&_dt]:text-muted">
+                <div><dt>制作方</dt><dd>{animation.studio}</dd></div>
+                <div><dt>首播平台</dt><dd>{animation.broadcastPlatform ?? "待考证"}</dd></div>
+                <div><dt>入馆日期</dt><dd className="font-mono">{animation.addedAt}</dd></div>
               </dl>
-              <p className="mt-4 text-sm font-bold text-[#e6bd70]/85">
-                角色：{animation.characters.map((character) => character.name).join("、")}
-              </p>
-
-              <div className="mt-7 flex flex-wrap items-start gap-3">
-                <WatchedButton slug={animation.slug} name={animation.name} />
-                <ShareDetailButton name={animation.name} url={detailUrl} />
-                <Link
-                  href="/#contribute"
-                  className="retro-button retro-button-ghost text-sm"
-                >
-                  <PenLine size={17} />
-                  写进我的回忆册
-                </Link>
-              </div>
-
-              {/* 正版入口收成一组「去哪看」，不和主操作抢按钮层级 */}
-              <div className="mt-5">
-                <p className="archive-kicker text-[11px] text-[#d8ac55]/70">去哪看 · 正版平台</p>
-                <div className="mt-2 flex flex-wrap items-center gap-2">
-                  {animation.watchLinks.map((link) => (
-                    <a
-                      key={link.url}
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`${link.label} 正版观看`}
-                      className="tag-pill gap-1.5 border-[#c99a45]/30 bg-[#070806]/60 text-[#f7ebd4]/85 hover:border-[#ffd24d]/50 hover:text-[#ffd24d]"
-                    >
-                      {link.label}
-                      <ExternalLink size={12} />
+              <p className="mt-4 text-sm leading-6 text-muted">角色：{animation.characters.map((character) => character.name).join("、")}</p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <div className="flex items-center gap-2">
+                  <WatchedButton slug={animation.slug} name={animation.name} />
+                  <a href={animation.baikeUrl} target="_blank" rel="noopener noreferrer"
+                    aria-label="百度百科介绍" data-tooltip="百度百科介绍" className="retro-icon-button">
+                    <BookOpen size={17} />
+                  </a>
+                  <Link href="/#contribute" aria-label="写进我的回忆册" data-tooltip="写进我的回忆册" className="retro-icon-button">
+                    <PenLine size={17} />
+                  </Link>
+                  <ShareDetailButton name={animation.name} url={detailUrl} />
+                </div>
+                <div role="group" aria-label="正版观看" className="flex flex-wrap items-center gap-2 sm:border-l sm:border-card-border sm:pl-3">
+                  {animation.watchLinks.map((link, index) => (
+                    <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer"
+                      aria-label={`${link.label} 正版观看`} data-tooltip={`${link.label} 正版观看`}
+                      className={`retro-icon-button rounded-lg text-primary-light ${index === 0 ? "tooltip-start" : "tooltip-end"}`}>
+                      <span className="platform-mark" aria-hidden="true">{PLATFORM_MARKS[link.label] ?? link.label[0]}</span>
                     </a>
                   ))}
-                  <a
-                    href={animation.baikeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="ml-1 inline-flex items-center gap-1 text-xs font-bold text-[#d9c39a]/70 underline decoration-[#c99a45]/40 underline-offset-4 transition hover:text-[#ffd24d]"
-                  >
-                    百度百科介绍
-                    <ExternalLink size={12} />
-                  </a>
                 </div>
               </div>
-            </div>
-
-            <div className="archive-card relative w-full justify-self-stretch overflow-hidden rounded-[1.35rem] border border-[#c99a45]/28 bg-[#080806]/78 p-3 shadow-[0_24px_70px_rgba(0,0,0,.42)]">
-              <div className="relative aspect-[16/10] max-h-[min(62svh,620px)] overflow-hidden rounded-xl border border-[#c99a45]/24 bg-[#050403] shadow-[inset_0_0_90px_rgba(0,0,0,.46)]">
-                {/* 竖版海报 contain 后两侧留黑：同图模糊垫底当环境光 */}
-                <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-                  <Image
-                    src={animation.poster}
-                    alt=""
-                    fill
-                    unoptimized={animation.poster.endsWith(".svg")}
-                    sizes="800px"
-                    className="scale-110 object-cover opacity-30 blur-xl"
-                  />
-                </div>
-                <Image
-                  src={animation.poster}
-                  alt={`${animation.name} 海报`}
-                  fill
-                  unoptimized={animation.poster.endsWith(".svg")}
-                  preload
-                  sizes="(max-width:1024px) 92vw, 800px"
-                  className="object-contain object-center"
-                />
-                <div className="crt-scanlines absolute inset-0" />
-                <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_38%,rgba(0,0,0,.72))]" />
-                <div className="absolute bottom-5 left-5 right-5">
-                  <p className="archive-kicker text-xs text-[#ffd24d]/80">Now Viewing</p>
-                  <p className="retro-title mt-2 text-4xl text-[#fff6e8]">{animation.year}</p>
-                </div>
+              <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted [&>a]:inline-flex [&>a]:min-h-10 [&>a]:items-center [&>a]:gap-2 [&>a:hover]:text-primary-light">
+                <a href={bilibiliNameSceneUrl(animation.name)} target="_blank" rel="noopener noreferrer"><Tv size={16} />B站看名场面剪辑<ExternalLink size={13} /></a>
+                <a href={bilibiliDanmakuUrl(animation.name)} target="_blank" rel="noopener noreferrer"><MessageSquareQuote size={16} />弹幕打卡 · 在B站一起刷回忆<ExternalLink size={13} /></a>
               </div>
-              <div className="mt-3 flex flex-wrap gap-2">
-                <a
-                  href={bilibiliNameSceneUrl(animation.name)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="retro-button retro-button-secondary text-xs"
-                >
-                  <Tv size={14} />
-                  B站看名场面剪辑
-                  <ExternalLink size={13} />
-                </a>
-                <a
-                  href={bilibiliDanmakuUrl(animation.name)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="retro-button retro-button-ghost text-xs"
-                >
-                  弹幕打卡 · 在B站一起刷回忆
-                  <ExternalLink size={13} />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <section className="relative border-t border-[#c99a45]/12 px-5 py-10 sm:px-10 lg:px-14">
-            <div className="mb-6 flex items-center gap-3">
-              <MessageSquareQuote className="text-[#ffd24d]" size={24} />
-              <h2 className="retro-title text-5xl text-[#fff6e8]">经典台词</h2>
-            </div>
-            <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-              {quoteSlots.map((quote, index) => {
-                const danmakuUrl = bilibiliDanmakuUrl(
-                  quote ? `${animation.name} ${quote.line.slice(0, 10)}` : animation.name,
-                );
-                return quote ? (
-                  <figure key={quote.line} className="museum-card group relative rounded-xl p-5">
-                    <blockquote className="break-words text-xl font-black leading-snug text-[#fff7e8] [overflow-wrap:anywhere]">“{quote.line}”</blockquote>
-                    <figcaption className="mt-4 flex flex-wrap items-center gap-2 text-sm font-bold text-[#e6bd70]/85">
-                      <span>{quote.speaker}</span>
-                      <span className="h-1 w-1 rounded-full bg-[#ffd24d]/55" />
-                      <span>{quote.context}</span>
-                    </figcaption>
-                    <a
-                      href={danmakuUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`去B站搜索这句台词的弹幕`}
-                      className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-[#c99a45]/25 bg-[#070806]/60 px-2.5 py-1 text-[11px] font-black text-[#d9c39a]/70 transition hover:border-[#ffd24d]/45 hover:text-[#ffd24d]"
-                    >
-                      <Tv size={12} />
-                      去B站刷这句弹幕
-                    </a>
-                  </figure>
-                ) : (
-                  <a
-                    key={`quote-placeholder-${index}`}
-                    href={FEEDBACK_URL}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="museum-card group rounded-xl border-dashed p-5 transition hover:-translate-y-1 hover:border-[#ffd24d]/55"
-                  >
-                    <p className="archive-kicker text-[11px] font-black text-[#f2c96a]/68">
-                      Quote {String(index + 1).padStart(2, "0")}
-                    </p>
-                    <p className="mt-4 text-xl font-black leading-snug text-[#fff7e8]/78">这条台词待考证</p>
-                    <p className="mt-4 text-sm font-bold leading-6 text-[#e6bd70]/72 group-hover:text-[#ffe4a3]">
-                      记得这部动画的名场面？提 issue 补一条，核对后入馆。
-                    </p>
-                  </a>
-                );
-              })}
             </div>
           </section>
+        </ArchiveStatsProvider>
 
-          <section className="relative border-t border-[#c99a45]/12 px-5 py-10 sm:px-10 lg:px-14">
-            <div className="mb-6 flex items-center justify-between gap-4">
+        {series ? (
+          <section className="exhibit-section" aria-labelledby="series-heading">
+            <header className="page-heading flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">Related Archive</p>
-                <h2 className="retro-title mt-3 text-5xl text-[#fff6e8]">相似记忆</h2>
+                <p className="archive-kicker">Series File</p>
+                <h2 id="series-heading" className="section-title mt-2">系列关系 · {series.name}</h2>
               </div>
-              <Sparkles className="hidden text-[#ffd24d] sm:block" size={26} />
-            </div>
-            <div className="grid gap-4 md:grid-cols-3">
-              {relatedAnimations.map((item) => (
-                <Link
-                  key={item.slug}
-                  href={`/archive/${item.slug}`}
-                  className="archive-card museum-card group relative min-h-[190px] rounded-xl p-5 transition hover:-translate-y-1"
-                >
-                  {/* 横卡 cover 竖版海报只露中间窄条——改用模糊放大的海报铺满卡片做氛围底 */}
-                  <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-                    <div
-                      className="absolute inset-[-16px] bg-cover bg-center opacity-75 saturate-[1.15] blur-md transition group-hover:scale-[1.06] group-hover:opacity-90"
-                      style={{ backgroundImage: `url(${item.poster})` }}
-                    />
-                  </div>
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,8,6,.3),rgba(7,8,6,.93))]" />
-                  <div className="relative z-10 flex h-full flex-col justify-end">
-                    <p className="cassette-label cassette-label-muted">{item.year}</p>
-                    <h3 className="retro-title mt-2 text-4xl text-[#fff6e8]">{item.name}</h3>
-                  </div>
-                </Link>
-              ))}
+              <Link href={`/series#${series.id}`} className="retro-button retro-button-secondary text-sm">
+                查看系列关系图
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
+            </header>
+            <div className="museum-card grid gap-5 p-5 sm:p-6 md:grid-cols-[1.15fr_1fr] md:items-center">
+              <div>
+                <p className="memory-text text-base">{series.summary}</p>
+                <p className="mt-3 text-xs text-muted">{series.coverage}</p>
+              </div>
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                {series.groups.map((group) => (
+                  <Link key={group.id} href={`/series#${series.id}`} className="rounded-xl border border-card-border bg-background/50 p-3 transition-colors hover:border-primary/50 hover:bg-card-hover">
+                    <span className="block text-xs font-bold text-primary">{group.label}</span>
+                    <span className="mt-1 block font-mono text-lg font-bold text-foreground">{group.works.length}</span>
+                    <span className="text-[11px] text-muted">部作品</span>
+                  </Link>
+                ))}
+              </div>
             </div>
           </section>
+        ) : null}
+
+        <section className="exhibit-section">
+          <header className="page-heading flex flex-wrap items-center justify-between gap-4">
+            <h2 className="section-title">经典台词</h2>
+            <a href={FEEDBACK_URL} target="_blank" rel="noreferrer noopener" className="retro-button retro-button-ghost">补充台词 <ExternalLink size={14} /></a>
+          </header>
+          <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+            {animation.classicQuotes.map((quote) => (
+              <figure key={quote.line} className="border-l-2 border-primary/60 pl-5">
+                <blockquote className="font-serif-sc text-xl leading-relaxed font-bold">“{quote.line}”</blockquote>
+                <figcaption className="mt-3 flex items-center gap-3 text-sm leading-6 text-muted">
+                  <span><b className="text-primary-light">{quote.speaker}</b> · {quote.context}</span>
+                  <a href={bilibiliDanmakuUrl(`${animation.name} ${quote.line.slice(0, 10)}`)} target="_blank" rel="noopener noreferrer"
+                    className="retro-icon-button tooltip-end ml-auto" aria-label="去B站搜索这句台词的弹幕" data-tooltip="去B站刷这句弹幕">
+                    <MessageSquareQuote size={17} />
+                  </a>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </section>
+        {relatedAnimations.length > 0 && (
+          <section className="exhibit-section">
+            <h2 className="section-title mb-7">相似记忆</h2>
+            <div className="catalog-grid">
+              {relatedAnimations.map((item) => <ArchiveCard key={item.slug} item={item} />)}
+            </div>
+          </section>
+        )}
       </main>
       <Footer />
     </div>

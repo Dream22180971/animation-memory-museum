@@ -5,6 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const dataPath = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "animations.json");
+const extraPath = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "animations-extra.json");
 const errors = [];
 const fail = (path, message) => errors.push(`${path}: ${message}`);
 
@@ -15,8 +16,10 @@ const isDateString = (value) => typeof value === "string" && /^\d{4}-\d{2}-\d{2}
 let data;
 try {
   data = JSON.parse(readFileSync(dataPath, "utf8"));
+  const extra = JSON.parse(readFileSync(extraPath, "utf8"));
+  data = { animations: [...data.animations, ...extra.animations] };
 } catch (error) {
-  console.error(`❌ 无法解析 ${dataPath}: ${error.message}`);
+  console.error(`❌ 无法解析馆藏数据: ${error.message}`);
   process.exit(1);
 }
 

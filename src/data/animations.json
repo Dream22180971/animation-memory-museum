@@ -11,7 +11,7 @@
         "童话"
       ],
       "color": "#d95742",
-      "description": "戴着红帽的小英雄把晚饭前的客厅变成冒险现场，快乐来得直接又明亮。",
+      "description": "戴着红帽的小英雄猪猪侠和伙伴们在童话世界里冒险闯关，用乐观和机灵化解麻烦。",
       "poster": "/images/posters/real/zhuzhuxia.webp",
       "baikeUrl": "https://baike.baidu.com/item/猪猪侠",
       "addedAt": "2026-06-06",
@@ -74,11 +74,6 @@
           "context": "变身记忆点"
         },
         {
-          "line": "勇敢一点，办法总会有的。",
-          "speaker": "猪猪侠",
-          "context": "童话冒险"
-        },
-        {
           "line": "我是猪猪侠！",
           "speaker": "猪猪侠",
           "context": "主角登场"
@@ -92,16 +87,6 @@
           "line": "怪兽见了就悲哀。",
           "speaker": "猪猪侠",
           "context": "经典口头禅"
-        },
-        {
-          "line": "不怕，我可以练习手语。",
-          "speaker": "猪猪侠",
-          "context": "搞笑对白"
-        },
-        {
-          "line": "虽然我长得帅。",
-          "speaker": "猪猪侠",
-          "context": "喜剧自恋"
         },
         {
           "line": "菲菲，等着我。",
@@ -151,7 +136,7 @@
         "励志"
       ],
       "color": "#7067a7",
-      "description": "七剑合璧的江湖传说，是一代人对侠义最早的想象。",
+      "description": "虹猫寻找七剑传人，与蓝兔等伙伴历经磨难，最终七剑合璧，对抗黑心虎的魔教势力。",
       "poster": "/images/posters/real/hongmao-lantu-qixia.webp",
       "baikeUrl": "https://baike.baidu.com/item/虹猫蓝兔七侠传",
       "addedAt": "2026-06-06",
@@ -236,29 +221,9 @@
           "context": "七剑身份"
         },
         {
-          "line": "紫云剑主，莎丽。",
-          "speaker": "莎丽",
-          "context": "七剑身份"
-        },
-        {
-          "line": "奔雷剑主，大奔。",
-          "speaker": "大奔",
-          "context": "七剑身份"
-        },
-        {
-          "line": "雨花剑主，逗逗。",
-          "speaker": "逗逗",
-          "context": "七剑身份"
-        },
-        {
-          "line": "青光剑主，跳跳。",
-          "speaker": "跳跳",
-          "context": "七剑身份"
-        },
-        {
-          "line": "旋风剑主，达达。",
-          "speaker": "达达",
-          "context": "七剑身份"
+          "line": "怎么过，也就是一辈子；怎么活，也不过一百年。",
+          "speaker": "片头曲《人生不过一百年》",
+          "context": "片头曲里的人生感慨"
         }
       ],
       "songs": [
@@ -318,7 +283,7 @@
         "战斗"
       ],
       "color": "#e7a825",
-      "description": "水果机甲、爆笑对白和燃到起飞的战斗，是国产动画黄金期的高能回声。",
+      "description": "橙留香、菠萝吹雪、陆小果驾驶水果机甲，与伙伴们一起对抗反派，展开搞笑又热血的战斗。",
       "poster": "/images/posters/real/guobao-tegong.webp",
       "baikeUrl": "https://baike.baidu.com/item/果宝特攻",
       "addedAt": "2026-06-06",
@@ -392,31 +357,6 @@
           "context": "角色登场"
         },
         {
-          "line": "橙留香，来也！",
-          "speaker": "橙留香",
-          "context": "角色登场"
-        },
-        {
-          "line": "陆小果，来也！",
-          "speaker": "陆小果",
-          "context": "角色登场"
-        },
-        {
-          "line": "上官子怡，来也！",
-          "speaker": "上官子怡",
-          "context": "角色登场"
-        },
-        {
-          "line": "梨花诗，来也！",
-          "speaker": "梨花诗",
-          "context": "角色登场"
-        },
-        {
-          "line": "小果叮，来也！",
-          "speaker": "小果叮",
-          "context": "角色登场"
-        },
-        {
           "line": "认贼作父，罪不容诛。",
           "speaker": "果宝特攻",
           "context": "戏仿名句"
@@ -479,7 +419,7 @@
         "冒险"
       ],
       "color": "#4f6f93",
-      "description": "机车族与猛兽族的世界，藏着很多人的第一份机战记忆。",
+      "description": "少年洛洛和晶晶意外进入机兽世界，卷入机车族与猛兽族的战争，展开机甲冒险。",
       "poster": "/images/posters/real/luoluo-lixianji.webp",
       "baikeUrl": "https://baike.baidu.com/item/洛洛历险记",
       "addedAt": "2026-06-06",
@@ -543,14 +483,14 @@
       ],
       "classicQuotes": [
         {
-          "line": "霹雳火，准备战斗！",
-          "speaker": "霹雳火",
-          "context": "机车族记忆"
-        },
-        {
           "line": "战争没有胜利者，只有幸存者。",
           "speaker": "机战王世界",
           "context": "战场感悟"
+        },
+        {
+          "line": "机车族永不言败。",
+          "speaker": "机车族",
+          "context": "阵营信念"
         },
         {
           "line": "雷霆半月斩！",
@@ -558,29 +498,9 @@
           "context": "招式台词"
         },
         {
-          "line": "破空寒冰砍！",
-          "speaker": "急先锋",
-          "context": "招式台词"
-        },
-        {
-          "line": "泰山陨石坠！",
-          "speaker": "力霸天",
-          "context": "招式台词"
-        },
-        {
-          "line": "流影电光闪！",
-          "speaker": "龙卷风",
-          "context": "招式台词"
-        },
-        {
           "line": "龙皇异次元！",
           "speaker": "暴龙神",
           "context": "招式台词"
-        },
-        {
-          "line": "机车族永不言败。",
-          "speaker": "机车族",
-          "context": "阵营信念"
         }
       ],
       "songs": [
@@ -645,7 +565,7 @@
         "战斗"
       ],
       "color": "#5f9f67",
-      "description": "神兵天降的奇幻旅程，守护世界，也守护那个暑假的期待。",
+      "description": "南宫问天与神兵兽、伙伴们踏上奇幻旅程，集齐神兵力量，对抗邪恶势力、守护世界。",
       "poster": "/images/posters/real/shenbing-xiaojiang.webp",
       "baikeUrl": "https://baike.baidu.com/item/神兵小将",
       "addedAt": "2026-06-06",
@@ -708,39 +628,14 @@
           "context": "神兵唤醒"
         },
         {
-          "line": "守护同伴，也守护这个世界。",
-          "speaker": "小将们",
-          "context": "冒险信念"
-        },
-        {
           "line": "天晶兽，变身！",
           "speaker": "南宫问天",
-          "context": "神兵唤醒"
-        },
-        {
-          "line": "玉灵龙，变身！",
-          "speaker": "北冥雪",
           "context": "神兵唤醒"
         },
         {
           "line": "神兵小将，出动！",
           "speaker": "小将们",
           "context": "队伍出发"
-        },
-        {
-          "line": "问天，出发！",
-          "speaker": "南宫问天",
-          "context": "冒险启程"
-        },
-        {
-          "line": "邪恶一定会被打败。",
-          "speaker": "小将们",
-          "context": "正义信念"
-        },
-        {
-          "line": "神兵天降。",
-          "speaker": "神兵小将",
-          "context": "主题记忆"
         }
       ],
       "songs": [
@@ -785,8 +680,8 @@
         "科幻"
       ],
       "color": "#a94b35",
-      "description": "信念、轮回与宇宙战场交织在一起，那份少年热血至今仍会被重新点亮。",
-      "poster": "/images/posters/real/chaoshou-wuzhuang.webp",
+      "description": "火麟飞、天羽等超兽战士穿梭宇宙与轮回，与冥王、雪皇等势力交锋，在战斗中思考信念与选择。",
+      "poster": "/images/posters/real/chaoshou-wuzhuang.webp?v=c58f413a",
       "baikeUrl": "https://baike.baidu.com/item/超兽武装",
       "addedAt": "2026-06-06",
       "studio": "广州蓝弧文化传播有限公司",
@@ -946,7 +841,7 @@
         "童话"
       ],
       "color": "#6cbf5f",
-      "description": "羊村的大门永远敞开，狼堡的发明永远差一步——国民级的追逐战笑满了二十年。",
+      "description": "灰太狼每天想抓羊村的小羊，喜羊羊总能靠机智化解危机，狼堡的发明却总差一步。",
       "poster": "/images/posters/real/xiyangyang-huitailang.webp",
       "baikeUrl": "https://baike.baidu.com/item/喜羊羊与灰太狼",
       "addedAt": "2026-09-23",
@@ -1088,7 +983,7 @@
         "武侠"
       ],
       "color": "#3d5a80",
-      "description": "明朝末年的黑白棋盘上，一枚棋子丈量着成长、侠义与少年的心气。",
+      "description": "明朝末年，少年江流儿在江湖与棋局之间磨炼棋艺，逐渐理解成长、侠义与做人的道理。",
       "poster": "/images/posters/real/weiqi-shaonian.webp",
       "baikeUrl": "https://baike.baidu.com/item/围棋少年",
       "addedAt": "2026-09-23",
@@ -1197,7 +1092,7 @@
         "校园"
       ],
       "color": "#c4457d",
-      "description": "中国第一部校园音乐动画——排练室的汗水和失真吉他，是青春最早的音量。",
+      "description": "南华高中一群少年组建校园乐队，在音乐梦想、友情和青春烦恼中慢慢成长。",
       "poster": "/images/posters/real/wo-wei-ge-kuang.webp",
       "baikeUrl": "https://baike.baidu.com/item/我为歌狂",
       "addedAt": "2026-09-23",
@@ -1301,7 +1196,7 @@
         "冒险"
       ],
       "color": "#c23b22",
-      "description": "中法合拍的少林传奇，三个少年肩负千年宿命，功夫招式拳拳到肉。",
+      "description": "少林三个少年小兰、小龙、小虎肩负千年宿命，学习功夫并与黑狐王等反派斗争。",
       "poster": "/images/posters/real/zhonghua-xiaozi.webp",
       "baikeUrl": "https://baike.baidu.com/item/中华小子",
       "addedAt": "2026-09-23",
@@ -1441,8 +1336,8 @@
         "儿童"
       ],
       "color": "#f0a35e",
-      "description": "三岁图图的奇思妙想，把平凡小区过成了一场永远玩不累的探险。",
-      "poster": "/images/posters/real/daerduo-tutu.webp",
+      "description": "三岁的胡图图在小区、幼儿园和家庭生活里奇思妙想不断，把平凡日常过成一场探险。",
+      "poster": "/images/posters/real/daerduo-tutu.webp?v=ba2f2b3c",
       "baikeUrl": "https://baike.baidu.com/item/大耳朵图图",
       "addedAt": "2026-09-23",
       "studio": "上海美术电影制片厂",
@@ -1545,7 +1440,7 @@
         "儿童"
       ],
       "color": "#2f6fb3",
-      "description": "每一集回答一个问题，是95后00后最早的一套会动的百科全书。",
+      "description": "蓝猫、淘气和伙伴们通过一场场冒险解答自然与科学问题，每集讲清一个“为什么”。",
       "poster": "/images/posters/real/lanmao-taoqi-sanqianwen.webp",
       "baikeUrl": "https://baike.baidu.com/item/蓝猫淘气三千问",
       "addedAt": "2026-09-23",
@@ -1655,8 +1550,8 @@
         "励志"
       ],
       "color": "#e04a2f",
-      "description": "悠悠球甩出的弧线里，藏着一代人对炫技与翻盘的全部想象。",
-      "poster": "/images/posters/real/huoli-shaonianwang.webp",
+      "description": "少年李非和伙伴们围绕悠悠球训练、比赛与对决，经历失败后不断翻盘成长。",
+      "poster": "/images/posters/real/huoli-shaonianwang.webp?v=176d387c",
       "baikeUrl": "https://baike.baidu.com/item/火力少年王",
       "addedAt": "2026-09-23",
       "studio": "广东奥飞文化传播有限公司",
@@ -1743,7 +1638,7 @@
         "热血"
       ],
       "color": "#7b4fa5",
-      "description": "1.5亿打造的国产3D里程碑，成龙、李咏献声的精灵大陆远征。",
+      "description": "精灵世界面临黑暗势力威胁，查理等精灵踏上远征，守护精灵大陆与伙伴。",
       "poster": "/images/posters/real/jingling-shiji.webp",
       "baikeUrl": "https://baike.baidu.com/item/精灵世纪",
       "addedAt": "2026-09-23",
@@ -1840,7 +1735,7 @@
         "冒险"
       ],
       "color": "#4a6b2a",
-      "description": "狗熊岭的伐木季永不结束，光头强与熊兄弟的追逐战笑满了一个个寒假。",
+      "description": "光头强来到狗熊岭砍树，熊大、熊二不断阻止他，双方在追逐中闹出无数笑话。",
       "poster": "/images/posters/real/xiong-chu-mo.webp",
       "baikeUrl": "https://baike.baidu.com/item/熊出没",
       "addedAt": "2026-09-23",
@@ -1943,7 +1838,7 @@
         "冒险"
       ],
       "color": "#8b1e1e",
-      "description": "蛮吉踏上寻找身份的征途，是国产动画电影最悲壮的一次冲锋。",
+      "description": "少年蛮吉踏上寻找自己身份和魁拔真相的旅途，卷入元泱境界的战争与命运。",
       "poster": "/images/posters/real/kuiba.webp",
       "baikeUrl": "https://baike.baidu.com/item/魁拔",
       "addedAt": "2026-09-23",
@@ -2031,7 +1926,7 @@
         "热血"
       ],
       "color": "#1f7a8c",
-      "description": "2009年从网页启航、2012年登上金鹰卡通——赛尔号舰队的星际远征。",
+      "description": "赛尔号飞船上的赛小息、卡璐璐、阿铁打等队员展开星际探险，寻找无尽能源并对抗宇宙海盗。",
       "poster": "/images/posters/real/saierhao.webp",
       "baikeUrl": "https://baike.baidu.com/item/赛尔号",
       "addedAt": "2026-09-23",
@@ -2135,7 +2030,7 @@
         "3D"
       ],
       "color": "#8a5a2e",
-      "description": "荆轲之子天明与剑圣盖聂并肩行走乱世，诸子百家与帝国铁骑在月色下交锋——那柄渊虹划过的弧线，是很多人第一次知道国漫可以这么美。",
+      "description": "荆轲之子荆天明与剑圣盖聂在秦末乱世逃亡，卷入诸子百家与帝国铁骑的争斗。",
       "poster": "/images/posters/real/qin-shi-ming-yue.webp",
       "baikeUrl": "https://baike.baidu.com/item/秦时明月之百步飞剑",
       "addedAt": "2026-09-23",
@@ -2271,7 +2166,7 @@
         "热血"
       ],
       "color": "#b03a2e",
-      "description": "五行铠甲光影合体，ERP 研究所的五位青年扛起守护城市的责任。炎龙侠的火剑一出手，男孩们的放学路都变成了战场。",
+      "description": "五位青年在 ERP 研究所召唤五行铠甲，与异能兽和暗影势力战斗，守护城市。",
       "poster": "/images/posters/real/kaijia-yongshi.webp",
       "baikeUrl": "https://baike.baidu.com/item/铠甲勇士",
       "addedAt": "2026-09-23",
@@ -2397,8 +2292,8 @@
         "真人"
       ],
       "color": "#d14f95",
-      "description": "魔仙堡的小蓝带着仙女棒来到人类世界，凌姐妹一句「巴啦啦能量」让无数女孩在课间集体变身。粉紫色的魔法阵，是一代人的审美启蒙。",
-      "poster": "/images/posters/real/balala-xiao-moxian.webp",
+      "description": "魔仙小蓝来到人类世界，把魔法教给凌美琪、凌美雪姐妹，她们变身小魔仙对抗黑魔仙势力。",
+      "poster": "/images/posters/real/balala-xiao-moxian.webp?v=1f73af4e",
       "baikeUrl": "https://baike.baidu.com/item/巴啦啦小魔仙",
       "addedAt": "2026-09-23",
       "studio": "广东奥飞动漫文化股份有限公司",
@@ -2513,8 +2408,8 @@
         "恐龙"
       ],
       "color": "#3f7d4e",
-      "description": "斗龙机亮起，孩子们带着拍档恐龙闯入龙印之战。达力古的一声咆哮，让每个男孩都幻想过收到自己的那颗斗龙蛋。",
-      "poster": "/images/posters/real/doulong-zhanshi.webp",
+      "description": "天乐和伙伴们带着各自的宝贝龙进入斗龙世界，参与龙印之战，对抗黑暗势力。",
+      "poster": "/images/posters/real/doulong-zhanshi.webp?v=59c48be8",
       "baikeUrl": "https://baike.baidu.com/item/%E6%96%97%E9%BE%99%E6%88%98%E5%A3%AB/1105249",
       "addedAt": "2026-09-23",
       "studio": "广州市百逸动漫制作有限公司",
@@ -2624,7 +2519,7 @@
         "真人"
       ],
       "color": "#2f9e8f",
-      "description": "蓝弧把真人小演员和 CG 机甲拼在同一帧里，乐乐一句「酷宝变身」让放学后的客厅秒成异世界战场。那些会说话、会变形的机器人伙伴，是很多人对「国产变形金刚」的最初想象。",
+      "description": "乐乐等孩子与会说话、会变形的酷宝机器人成为伙伴，一起变身守护世界。",
       "poster": "/images/posters/real/kuaile-kubao.webp",
       "baikeUrl": "https://www.baike.com/wikiid/1603632493222610601",
       "addedAt": "2026-09-24",
@@ -2751,7 +2646,7 @@
         "经典"
       ],
       "color": "#c9862f",
-      "description": "央视动画版《西游记》，片尾一句「白龙马，蹄朝西」把师徒五人的九九八十一难唱进了每个 00 后的DNA。它不是原著的复刻，而是一代人关于「取经」这件事的最初想象。",
+      "description": "央视动画版《西游记》，唐僧师徒四人带着白龙马历经九九八十一难，前往西天取经。",
       "poster": "/images/posters/real/xiyou-1999.webp",
       "baikeUrl": "https://baike.baidu.com/item/西游记/4812230",
       "addedAt": "2026-09-24",
@@ -2872,7 +2767,7 @@
         "寻亲"
       ],
       "color": "#7a5cc4",
-      "description": "女娲以光明之土造出的龙凤双娃，为救被黑暗吞噬的母亲沿母亲河踏上寻亲路。太阳般的龙娃、月亮般的凤娃，是很多孩子最早的神话启蒙。",
+      "description": "女娲用光明之土造出龙娃和凤娃，兄妹俩为救被黑暗吞噬的母亲，沿母亲河踏上寻亲之路。",
       "poster": "/images/posters/real/dongfang-shenwa.webp",
       "baikeUrl": "https://baike.baidu.com/item/东方神娃/1339416",
       "addedAt": "2026-09-24",
@@ -2914,9 +2809,9 @@
       ],
       "classicQuotes": [
         {
-          "line": "这段剧情台词待考证 · 欢迎提 issue 补资料源",
-          "speaker": "待考证",
-          "context": "寻母与抗暗的主线"
+          "line": "不管天涯海角，我们都要找到妈妈。",
+          "speaker": "龙娃",
+          "context": "沿母亲河寻母的誓言"
         }
       ],
       "songs": [
@@ -2956,7 +2851,7 @@
         "成长"
       ],
       "color": "#2f9ec4",
-      "description": "为了跃过龙门、拯救家园，泡泡带着阿酷、双面龟和小美美逆流而上。「勇敢的心」加上龙鳞，是很多人第一次懂得：渺小也能对抗癞皮蛇那样的庞然邪恶。",
+      "description": "小鲤鱼泡泡为跃过龙门、拯救被癞皮蛇破坏的家园，与阿酷、双面龟、小美美逆流而上寻找龙鳞。",
       "poster": "/images/posters/real/xiaoliyu-luxianji.webp",
       "baikeUrl": "https://baike.sogou.com/v1275808.htm",
       "addedAt": "2026-09-24",
@@ -3062,8 +2957,8 @@
         "古装"
       ],
       "color": "#c9552f",
-      "description": "为救蒙冤入狱的祖父，少年小福贵凭一口锅铲闯进清宫御膳房。宏梦卡通把厨艺比做人生意气，一首《天下第一》让无数人第一次尝到什么叫「笑中带泪」。",
-      "poster": "/images/posters/real/shenchu-xiaofugui.webp",
+      "description": "小福贵为救蒙冤入狱的祖父进入清宫御膳房，凭厨艺和机灵化解一道道宫廷难题。",
+      "poster": "/images/posters/real/shenchu-xiaofugui.webp?v=143e3660",
       "baikeUrl": "https://baike.baidu.com/item/神厨小福贵/1123611",
       "addedAt": "2026-09-24",
       "studio": "湖南宏梦卡通传播有限公司",
@@ -3172,7 +3067,7 @@
         "3D"
       ],
       "color": "#c86bd6",
-      "description": "普通女孩与来自仙境的叶罗丽仙子缔结契约，一句咒语就能变身华服。它接过了《巴啦啦小魔仙》的魔法棒，成为又一整代女孩的审美与友情启蒙。",
+      "description": "普通女孩王默等与来自仙境的叶罗丽仙子缔结契约，变身魔法少女，保护人类世界与仙境。",
       "poster": "/images/posters/real/jinglingmeng-yeluoli.webp",
       "baikeUrl": "https://baike.baidu.com/item/精灵梦叶罗丽/12740112",
       "addedAt": "2026-09-25",
@@ -3232,9 +3127,9 @@
       ],
       "classicQuotes": [
         {
-          "line": "这段咒语台词待考证 · 欢迎提 issue 补资料源",
-          "speaker": "待考证",
-          "context": "经典变身咒语"
+          "line": "叶罗丽魔法，灵生灵灭，花散花开，灵犀之力，灵犀之门。",
+          "speaker": "灵公主",
+          "context": "召唤灵犀之门的咒语"
         }
       ],
       "songs": [
@@ -3284,7 +3179,7 @@
         "国创"
       ],
       "color": "#3fb0a0",
-      "description": "失忆的最强刺客在小鸡岛当起理发师，一边剪头一边接单。何小疯用一把剪刀和满嘴广普，把无厘头笑点底下藏着的温柔与宿命，剪成了国创的一股清流。",
+      "description": "失忆的最强刺客伍六七在小鸡岛当理发师，一边接刺客任务，一边逐渐找回记忆和身份。",
       "poster": "/images/posters/real/cikeyang-wu-liuqi.webp",
       "baikeUrl": "https://baike.baidu.com/item/伍六七/24253002",
       "addedAt": "2026-09-25",
@@ -3326,9 +3221,14 @@
       ],
       "classicQuotes": [
         {
-          "line": "这段名台词待考证 · 欢迎提 issue 补资料源",
-          "speaker": "待考证",
-          "context": "广普名场面"
+          "line": "我今天就要带她走，我看谁敢拦我！",
+          "speaker": "伍六七",
+          "context": "挺身护人时的名场面"
+        },
+        {
+          "line": "阿珍爱上了阿强，在一个有星星的夜晚。",
+          "speaker": "插曲《阿珍爱上了阿强》",
+          "context": "插曲一响就想起的名场面"
         }
       ],
       "songs": [
@@ -3363,7 +3263,7 @@
         "年番"
       ],
       "color": "#3a6fc4",
-      "description": "玄机科技出品的国产首部网文改编年番，唐三带着前世记忆在武魂世界重活一世。史莱克七怪的羁绊与「没有废物的武魂，只有废物的魂师」，是一代人追更到大的热血。",
+      "description": "唐三带着前世记忆在武魂世界重活一世，与史莱克七怪一起修炼、比赛，并面对武魂殿等强敌。",
       "poster": "/images/posters/real/douluo-dalu.webp",
       "baikeUrl": "https://baike.sogou.com/v166735770.htm",
       "addedAt": "2026-09-25",
@@ -3487,7 +3387,7 @@
         "搞笑"
       ],
       "color": "#b3382e",
-      "description": "考古学家成龙带着 11 岁的侄女小玉满世界追十二符咒，老爹的古董店就是据点。「还有一件事」和「乌鸦坐飞机」承包了一代人的放学档。",
+      "description": "考古学家成龙带着侄女小玉和老爹，在世界各地寻找十二符咒，对抗黑手帮和黑暗势力。",
       "poster": "/images/posters/real/jackie-chan.webp",
       "baikeUrl": "https://baike.baidu.com/item/成龙历险记",
       "addedAt": "2026-09-25",
@@ -3613,7 +3513,7 @@
         "成长"
       ],
       "color": "#c9553d",
-      "description": "大魔头石矶潜伏千年伺机反扑，指使申公豹处处陷害尚未出生的哪吒——小英雄在父母身边奇迹成长，央视动画把神话与童话揉成了 52 集。",
+      "description": "石矶娘娘与申公豹暗中作乱，哪吒从出生到长大，在父母和伙伴陪伴下与邪恶势力斗争。",
       "poster": "/images/posters/real/nezha-chuanqi.webp",
       "baikeUrl": "https://baike.baidu.com/item/哪吒传奇",
       "addedAt": "2026-09-25",
@@ -3707,7 +3607,7 @@
         "童话"
       ],
       "color": "#d98f4e",
-      "description": "追求嫦娥被贬下凡的天蓬元帅错投猪胎，从此在森林里过上惊险又爆笑的逃亡生活——江通动画的无厘头神话喜剧，104 集管饱。",
+      "description": "天蓬元帅因追求嫦娥被贬下凡，却错投猪胎，从此在森林里经历惊险又爆笑的逃亡生活。",
       "poster": "/images/posters/real/zhubajie-2005.webp",
       "baikeUrl": "https://baike.baidu.com/item/天上掉下个猪八戒",
       "addedAt": "2026-09-25",
@@ -3779,7 +3679,7 @@
         "科幻"
       ],
       "color": "#e3b83a",
-      "description": "一对黄色易拉罐父子：哈爸爸风趣爱出风头，皮儿子聪明鬼点子多。从超市公寓到垃圾海岛、冰箱城堡，父子俩的日常既爆笑又温馨。",
+      "description": "易拉罐父子哈爸爸和皮儿子在超市公寓、垃圾海岛、冰箱城堡等地方上演爆笑又温馨的日常。",
       "poster": "/images/posters/real/hapi-fuzi.webp",
       "baikeUrl": "https://baike.baidu.com/item/哈皮父子",
       "addedAt": "2026-09-25",
@@ -3856,7 +3756,7 @@
         "热血"
       ],
       "color": "#e0433f",
-      "description": "五色神奇宝石散落星星球，天才机械师宅博士无意间激活五台旧机车——开心超人带着伙伴们，和灰心星球的大大怪将军、小小怪下士斗智斗勇。",
+      "description": "宅博士激活五台旧机车，开心超人与甜心、花心、粗心、小心超人等守护星星球，对抗大大怪将军。",
       "poster": "/images/posters/real/kaixin-chaoren.webp",
       "baikeUrl": "https://baike.baidu.com/item/开心超人",
       "addedAt": "2026-09-25",
@@ -3966,8 +3866,8 @@
         "成长"
       ],
       "color": "#3f9e6e",
-      "description": "摩尔和小精灵拉姆的家园被邪恶魔法师库拉盯上——网页游戏起家的国民 IP 走上荧幕，一场守护摩尔庄园的正义较量就此开始。",
-      "poster": "/images/posters/real/mole-manor.webp",
+      "description": "摩尔和小精灵拉姆的家园被邪恶魔法师库拉盯上，摩乐乐等伙伴为守护庄园而战。",
+      "poster": "/images/posters/real/mole-manor.webp?v=8f8250de",
       "baikeUrl": "https://baike.baidu.com/item/摩尔庄园",
       "addedAt": "2026-09-25",
       "studio": "上海淘米网络科技有限公司",
@@ -4024,6 +3924,821 @@
           "from": "摩乐乐",
           "to": "库拉",
           "label": "宿敌"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "huluwa",
+      "name": "葫芦兄弟",
+      "year": 1986,
+      "genre": [
+        "神话",
+        "冒险",
+        "经典"
+      ],
+      "color": "#e06b2d",
+      "description": "七个葫芦娃从葫芦藤上诞生，各怀本领，为救被蛇精和蝎子精抓走的爷爷前赴后继，最终七子连心镇压妖精。",
+      "poster": "/images/posters/real/huluwa.webp",
+      "baikeUrl": "https://baike.baidu.com/item/葫芦兄弟",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "大娃",
+          "role": "葫芦兄弟中的老大",
+          "bio": "力大无穷，能变大变小，性格勇敢却有些鲁莽。"
+        },
+        {
+          "name": "蛇精",
+          "role": "葫芦山的妖精头领",
+          "bio": "诡计多端，擅长用如意等法宝迷惑对手。"
+        },
+        {
+          "name": "爷爷",
+          "role": "葫芦娃的爷爷",
+          "bio": "在葫芦山采药的老汉，种出七个葫芦娃后被妖精抓走。"
+        },
+        {
+          "name": "穿山甲",
+          "role": "爷爷的伙伴",
+          "bio": "误放妖精后心怀愧疚，一路帮助爷爷和葫芦娃。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=葫芦兄弟"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=葫芦兄弟&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "妖精，快还我爷爷！",
+          "speaker": "葫芦娃",
+          "context": "葫芦兄弟救爷爷时的经典台词"
+        },
+        {
+          "line": "如意如意，按我心意，快快显灵！",
+          "speaker": "蛇精",
+          "context": "蛇精使用如意法宝时的咒语"
+        }
+      ],
+      "songs": [
+        {
+          "name": "葫芦娃",
+          "type": "主题曲",
+          "singer": "上海市少年宫合唱队"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/葫芦兄弟",
+      "relations": [
+        {
+          "from": "大娃",
+          "to": "蛇精",
+          "label": "正邪对手"
+        },
+        {
+          "from": "爷爷",
+          "to": "大娃",
+          "label": "祖孙"
+        },
+        {
+          "from": "穿山甲",
+          "to": "爷爷",
+          "label": "患难伙伴"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "heimaozhang",
+      "name": "黑猫警长",
+      "year": 1984,
+      "genre": [
+        "侦探",
+        "冒险",
+        "经典"
+      ],
+      "color": "#2f4f6f",
+      "description": "森林公安局的黑猫警长带着白鸽侦探等伙伴侦破一桩桩动物案件，追捕一只耳等罪犯，守护森林秩序。",
+      "poster": "/images/posters/real/heimaozhang.webp",
+      "baikeUrl": "https://baike.baidu.com/item/黑猫警长",
+      "addedAt": "2026-12-18",
+      "studio": "上海美术电影制片厂",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "黑猫警长",
+          "role": "森林公安局警长",
+          "bio": "机智勇敢、办案果断，带领警员追捕破坏森林秩序的罪犯。"
+        },
+        {
+          "name": "一只耳",
+          "role": "反派逃犯",
+          "bio": "狡猾的老鼠罪犯，多次从黑猫警长手下逃脱又继续作恶。"
+        },
+        {
+          "name": "白鸽侦探",
+          "role": "森林公安局侦探",
+          "bio": "黑猫警长的得力搭档，负责侦察与传递情报。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=黑猫警长"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=黑猫警长&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "站住，你跑不了了！",
+          "speaker": "黑猫警长",
+          "context": "追捕一只耳时的经典台词"
+        },
+        {
+          "line": "我一只耳还会回来的！",
+          "speaker": "一只耳",
+          "context": "逃脱后留下的狠话"
+        }
+      ],
+      "songs": [
+        {
+          "name": "啊哈，黑猫警长",
+          "type": "主题曲",
+          "singer": "沈小岑"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/黑猫警长",
+      "relations": [
+        {
+          "from": "黑猫警长",
+          "to": "一只耳",
+          "label": "正邪对手"
+        },
+        {
+          "from": "黑猫警长",
+          "to": "白鸽侦探",
+          "label": "警局搭档"
+        },
+        {
+          "from": "一只耳",
+          "to": "白鸽侦探",
+          "label": "逃犯与侦探"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "datouerzi-xiaotou-baba",
+      "name": "大头儿子和小头爸爸",
+      "year": 1995,
+      "genre": [
+        "家庭",
+        "喜剧",
+        "成长"
+      ],
+      "color": "#e6a23c",
+      "description": "大头儿子、小头爸爸和围裙妈妈组成普通又温暖的三口之家，用一件件生活小事讲亲子陪伴与成长。",
+      "poster": "/images/posters/real/datouerzi-xiaotou-baba.webp",
+      "baikeUrl": "https://baike.baidu.com/item/大头儿子和小头爸爸",
+      "addedAt": "2026-12-18",
+      "studio": "中央电视台动画部",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "大头儿子",
+          "role": "家里的儿子",
+          "bio": "活泼好奇的小男孩，总爱追问为什么，鬼点子很多。"
+        },
+        {
+          "name": "小头爸爸",
+          "role": "家里的爸爸",
+          "bio": "温和幽默的爸爸，愿意陪儿子一起尝试各种新鲜事。"
+        },
+        {
+          "name": "围裙妈妈",
+          "role": "家里的妈妈",
+          "bio": "操持家务、细心又严厉，常被父子俩的鬼点子弄得哭笑不得。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=大头儿子和小头爸爸"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=大头儿子和小头爸爸&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "大头儿子，小头爸爸，一对好朋友，快乐父子俩。",
+          "speaker": "主题曲",
+          "context": "主题曲歌词"
+        },
+        {
+          "line": "爸爸，为什么会这样呀？",
+          "speaker": "大头儿子",
+          "context": "总爱追问为什么"
+        }
+      ],
+      "songs": [
+        {
+          "name": "一对好朋友，快乐父子俩",
+          "type": "主题曲",
+          "singer": "宋怀强"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/大头儿子和小头爸爸",
+      "relations": [
+        {
+          "from": "大头儿子",
+          "to": "小头爸爸",
+          "label": "父子"
+        },
+        {
+          "from": "大头儿子",
+          "to": "围裙妈妈",
+          "label": "母子"
+        },
+        {
+          "from": "小头爸爸",
+          "to": "围裙妈妈",
+          "label": "夫妻"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "haier-xiongdi",
+      "name": "海尔兄弟",
+      "year": 1995,
+      "genre": [
+        "科普",
+        "冒险",
+        "经典"
+      ],
+      "color": "#2b7bd6",
+      "description": "聪明勇敢的海尔兄弟与爷爷、詹妮一起乘飞艇环游世界，在自然奇观和危险中讲清科学与地理知识。",
+      "poster": "/images/posters/real/haier-xiongdi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/海尔兄弟",
+      "addedAt": "2026-12-18",
+      "studio": "海尔集团、北京红叶电脑动画公司",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "海尔哥",
+          "role": "海尔兄弟中的哥哥",
+          "bio": "黑发哥哥，冷静聪明，擅长分析问题、寻找解决办法。"
+        },
+        {
+          "name": "海尔弟",
+          "role": "海尔兄弟中的弟弟",
+          "bio": "金发弟弟，活泼好问，总是对世界充满好奇。"
+        },
+        {
+          "name": "爷爷",
+          "role": "探险队的领队",
+          "bio": "知识渊博、经验丰富，带着孩子们乘飞艇环游世界。"
+        },
+        {
+          "name": "詹妮",
+          "role": "旅行伙伴",
+          "bio": "来自挪威的女孩，在旅途中与海尔兄弟一起探险。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=海尔兄弟"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=海尔兄弟&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "打雷要下雨，雷欧；下雨要打伞，雷欧。",
+          "speaker": "主题曲",
+          "context": "《雷欧之歌》歌词"
+        },
+        {
+          "line": "知识就是力量，我们一起出发吧！",
+          "speaker": "海尔哥",
+          "context": "冒险途中鼓励伙伴"
+        }
+      ],
+      "songs": [
+        {
+          "name": "雷欧之歌",
+          "type": "主题曲",
+          "singer": "蒋小涵领唱、黑鸭子演唱组"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/海尔兄弟",
+      "relations": [
+        {
+          "from": "海尔哥",
+          "to": "海尔弟",
+          "label": "兄弟"
+        },
+        {
+          "from": "海尔哥",
+          "to": "爷爷",
+          "label": "探险伙伴"
+        },
+        {
+          "from": "詹妮",
+          "to": "海尔弟",
+          "label": "旅行伙伴"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "lanpishu-dalianmao",
+      "name": "蓝皮鼠和大脸猫",
+      "year": 1993,
+      "genre": [
+        "喜剧",
+        "冒险",
+        "经典"
+      ],
+      "color": "#5a73c9",
+      "description": "蓝皮小老鼠和大脸猫是一对欢喜冤家，也是默契搭档，在杂技团和日常冒险里闹出一串串幽默故事。",
+      "poster": "/images/posters/real/lanpishu-dalianmao.webp",
+      "baikeUrl": "https://baike.baidu.com/item/蓝皮鼠和大脸猫",
+      "addedAt": "2026-12-18",
+      "studio": "中央电视台动画部",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "蓝皮鼠",
+          "role": "机灵的小老鼠",
+          "bio": "聪明活泼、鬼点子多，是搭档里的行动派。"
+        },
+        {
+          "name": "大脸猫",
+          "role": "憨厚的大脸猫",
+          "bio": "贪吃又憨厚，经常被蓝皮鼠拉着一同冒险。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=蓝皮鼠和大脸猫"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=蓝皮鼠和大脸猫&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "小小老鼠，小小老鼠，穿蓝衣……",
+          "speaker": "主题曲",
+          "context": "主题曲《世上有我就有你》歌词"
+        },
+        {
+          "line": "看我的！",
+          "speaker": "蓝皮鼠",
+          "context": "遇到难题时的口头禅"
+        }
+      ],
+      "songs": [
+        {
+          "name": "世上有我就有你",
+          "type": "主题曲",
+          "singer": "张中锦主唱、北京少年宫合唱团"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/蓝皮鼠和大脸猫",
+      "relations": [
+        {
+          "from": "蓝皮鼠",
+          "to": "大脸猫",
+          "label": "欢喜搭档"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "xiaohutushen",
+      "name": "小糊涂神",
+      "year": 1998,
+      "genre": [
+        "奇幻",
+        "喜剧",
+        "经典"
+      ],
+      "color": "#d9a441",
+      "description": "迷糊又好心的小糊涂神住进小学生小宝家，念错咒语、办砸好事，却在一次次乌龙里帮伙伴解决问题。",
+      "poster": "/images/posters/real/xiaohutushen.webp",
+      "baikeUrl": "https://baike.baidu.com/item/小糊涂神",
+      "addedAt": "2026-12-18",
+      "studio": "中央电视台动画部",
+      "broadcastPlatform": "中央电视台",
+      "characters": [
+        {
+          "name": "小糊涂神",
+          "role": "住在小宝家的神仙",
+          "bio": "心地善良却常常犯迷糊，念咒施法总会闹出乌龙。"
+        },
+        {
+          "name": "小宝",
+          "role": "小学生",
+          "bio": "聪明热心的男孩，和小糊涂神成为室友与伙伴。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=小糊涂神"
+        },
+        {
+          "label": "央视网",
+          "url": "https://search.cctv.com/search.php?qtext=小糊涂神&type=video"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "金糊涂，银糊涂，比不上咱家的老糊涂。",
+          "speaker": "主题曲",
+          "context": "主题曲歌词"
+        },
+        {
+          "line": "哎呀，又念错咒语了！",
+          "speaker": "小糊涂神",
+          "context": "施法失误时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "金糊涂银糊涂比不上咱家的老糊涂",
+          "type": "主题曲",
+          "singer": "北京青少年童声合唱团"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/小糊涂神",
+      "relations": [
+        {
+          "from": "小糊涂神",
+          "to": "小宝",
+          "label": "同住伙伴"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "luoxiaohei",
+      "name": "罗小黑战记",
+      "year": 2011,
+      "genre": [
+        "奇幻",
+        "治愈",
+        "冒险"
+      ],
+      "color": "#3d8f6c",
+      "description": "猫妖罗小黑在盗取天明珠时受伤，被少女罗小白收留；一人一猫与妖精伙伴在人类城市里展开轻松又温暖的日常冒险。",
+      "poster": "/images/posters/real/luoxiaohei.webp",
+      "baikeUrl": "https://baike.baidu.com/item/罗小黑战记",
+      "addedAt": "2026-12-18",
+      "studio": "寒木春华",
+      "broadcastPlatform": "网络平台",
+      "characters": [
+        {
+          "name": "罗小黑",
+          "role": "猫妖",
+          "bio": "黑色的小猫妖，能变成人形，表面冷静其实很重感情。"
+        },
+        {
+          "name": "罗小白",
+          "role": "收留小黑的少女",
+          "bio": "善良活泼的女孩，把受伤的罗小黑带回了家。"
+        },
+        {
+          "name": "阿根",
+          "role": "罗小白的哥哥",
+          "bio": "懂法术、性格随性的哥哥，和小黑相处融洽。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=罗小黑战记"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=罗小黑战记"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我叫罗小黑。",
+          "speaker": "罗小黑",
+          "context": "自我介绍"
+        },
+        {
+          "line": "小黑，我们回家吧。",
+          "speaker": "罗小白",
+          "context": "收留小黑后"
+        }
+      ],
+      "songs": [
+        {
+          "name": "嘘",
+          "type": "主题曲",
+          "singer": "艾索"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/罗小黑战记",
+      "relations": [
+        {
+          "from": "罗小黑",
+          "to": "罗小白",
+          "label": "收养伙伴"
+        },
+        {
+          "from": "罗小黑",
+          "to": "阿根",
+          "label": "朋友"
+        },
+        {
+          "from": "罗小白",
+          "to": "阿根",
+          "label": "兄妹"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "xingyouji",
+      "name": "星游记",
+      "year": 2011,
+      "genre": [
+        "科幻",
+        "冒险",
+        "热血"
+      ],
+      "color": "#e0584a",
+      "description": "少年麦当带着父亲留下的彩虹石踏上星际旅程，与伙伴们穿越一个个星球，寻找传说中的彩虹海。",
+      "poster": "/images/posters/real/xingyouji.webp",
+      "baikeUrl": "https://baike.baidu.com/item/星游记",
+      "addedAt": "2026-12-18",
+      "studio": "北京卡酷传媒有限公司",
+      "broadcastPlatform": "卡酷少儿频道",
+      "characters": [
+        {
+          "name": "麦当",
+          "role": "主角",
+          "bio": "乐观热血、爱吃汉堡的少年，坚信彩虹海真的存在。"
+        },
+        {
+          "name": "笛亚",
+          "role": "麦当的伙伴",
+          "bio": "冷静聪明的少女，在旅途中逐渐敞开心扉。"
+        },
+        {
+          "name": "咕咚",
+          "role": "同行伙伴",
+          "bio": "会说话的外星兔子，自称国王，是队伍里的活宝。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=星游记"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=星游记"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "我要找到彩虹海！",
+          "speaker": "麦当",
+          "context": "出发时的宣言"
+        },
+        {
+          "line": "麦当，别忘了我们的约定。",
+          "speaker": "笛亚",
+          "context": "旅途中的约定"
+        }
+      ],
+      "songs": [
+        {
+          "name": "再飞行",
+          "type": "主题曲",
+          "singer": "逃跑计划乐队"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/星游记",
+      "relations": [
+        {
+          "from": "麦当",
+          "to": "笛亚",
+          "label": "冒险伙伴"
+        },
+        {
+          "from": "麦当",
+          "to": "咕咚",
+          "label": "同行伙伴"
+        },
+        {
+          "from": "笛亚",
+          "to": "咕咚",
+          "label": "同伴"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "natuzheixieshi",
+      "name": "那年那兔那些事儿",
+      "year": 2015,
+      "genre": [
+        "历史",
+        "励志",
+        "热血"
+      ],
+      "color": "#d94b3d",
+      "description": "一群“兔子”在近现代历史中建国、奋斗、搞建设，以拟人化方式讲述新中国成长历程中的重大事件。",
+      "poster": "/images/posters/real/natuzheixieshi.webp",
+      "baikeUrl": "https://baike.baidu.com/item/那年那兔那些事儿",
+      "addedAt": "2026-12-18",
+      "studio": "厦门翼下之风动漫科技有限公司",
+      "broadcastPlatform": "网络平台",
+      "characters": [
+        {
+          "name": "兔子",
+          "role": "主角",
+          "bio": "代表努力建设国家的可爱兔子们，乐观坚韧、珍惜和平。"
+        },
+        {
+          "name": "秃子",
+          "role": "对立阵营",
+          "bio": "代表旧时代的另一股势力，曾与兔子兵戎相见。"
+        },
+        {
+          "name": "毛熊",
+          "role": "老大哥",
+          "bio": "苏联的拟人化形象，曾在建设初期给予帮助。"
+        },
+        {
+          "name": "鹰酱",
+          "role": "对手",
+          "bio": "美国的拟人化形象，与兔子在国际舞台上多次交锋。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=那年那兔那些事儿"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=那年那兔那些事儿"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "亲，我们回家。",
+          "speaker": "兔子",
+          "context": "接烈士回家的经典台词"
+        },
+        {
+          "line": "每一个兔子都有一个大国梦。",
+          "speaker": "兔子",
+          "context": "讲述家国梦想时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "追梦赤子心",
+          "type": "主题曲",
+          "singer": "GALA乐队"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/那年那兔那些事儿",
+      "relations": [
+        {
+          "from": "兔子",
+          "to": "秃子",
+          "label": "宿敌"
+        },
+        {
+          "from": "兔子",
+          "to": "毛熊",
+          "label": "老大哥与后辈"
+        },
+        {
+          "from": "兔子",
+          "to": "鹰酱",
+          "label": "对手"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "tianxin-gege",
+      "name": "甜心格格",
+      "year": 2011,
+      "genre": [
+        "宫廷",
+        "喜剧",
+        "少女"
+      ],
+      "color": "#e25b8a",
+      "description": "清朝格格甜丝丝被寻回宫中，她用天真率直和鬼点子适应宫廷生活，与尚书房的伙伴们闹出一连串轻松趣事。",
+      "poster": "/images/posters/real/tianxin-gege.webp",
+      "baikeUrl": "https://baike.baidu.com/item/甜心格格",
+      "addedAt": "2026-12-18",
+      "studio": "方块动漫",
+      "broadcastPlatform": "中央电视台少儿频道",
+      "characters": [
+        {
+          "name": "甜丝丝",
+          "role": "甜心格格",
+          "bio": "在民间长大的格格，顽皮爱捣蛋，内心善良直率。"
+        },
+        {
+          "name": "心柔柔",
+          "role": "尚书房班长",
+          "bio": "认真守规矩的班长，和甜丝丝成为好朋友。"
+        },
+        {
+          "name": "华伦",
+          "role": "从西洋归来的同学",
+          "bio": "见多识广、风度翩翩的少年，是甜丝丝的伙伴。"
+        },
+        {
+          "name": "王坤",
+          "role": "宫廷大臣",
+          "bio": "讨厌小朋友的大臣，总想约束格格的顽皮行为。"
+        }
+      ],
+      "watchLinks": [
+        {
+          "label": "哔哩哔哩",
+          "url": "https://search.bilibili.com/all?keyword=甜心格格"
+        },
+        {
+          "label": "腾讯视频",
+          "url": "https://v.qq.com/x/search/?q=甜心格格"
+        }
+      ],
+      "classicQuotes": [
+        {
+          "line": "本格格才不要学那些规矩呢！",
+          "speaker": "甜丝丝",
+          "context": "初入宫廷时的率直发言"
+        },
+        {
+          "line": "甜丝丝，你又闯祸了！",
+          "speaker": "王坤",
+          "context": "被格格气得跳脚时"
+        }
+      ],
+      "songs": [
+        {
+          "name": "快乐女孩",
+          "type": "主题曲",
+          "singer": "刘惜君"
+        }
+      ],
+      "themeSongSource": "https://zh.moegirl.org.cn/甜心格格",
+      "relations": [
+        {
+          "from": "甜丝丝",
+          "to": "心柔柔",
+          "label": "好友"
+        },
+        {
+          "from": "甜丝丝",
+          "to": "华伦",
+          "label": "好友"
+        },
+        {
+          "from": "甜丝丝",
+          "to": "王坤",
+          "label": "宫廷对手"
+        },
+        {
+          "from": "心柔柔",
+          "to": "华伦",
+          "label": "好友"
         }
       ]
     }

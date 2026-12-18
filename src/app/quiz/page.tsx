@@ -12,23 +12,19 @@ export const metadata: Metadata = pageMetadata({
 
 export default function QuizPage() {
   return (
-    <div className="relative min-h-screen bg-[#070806] text-[#fff3df] vignette">
-      {/* 规范 §10：胶片颗粒 + 尘埃氛围，替代科技粒子背景 */}
-      <div className="dust-layer" aria-hidden="true" />
+    <div className="museum-page relative min-h-screen">
       <Navbar />
-      <main className="pb-16 pt-[110px]">
-        <section className="site-shell mx-auto max-w-[860px] px-5">
-          <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">Childhood Test</p>
-          <h1 className="hero-title retro-title mt-3 text-5xl leading-[1.05] text-[#fff6e6] sm:text-6xl">
-            童年浓度测试
-          </h1>
-          <p className="memory-text mt-4 max-w-2xl text-base text-[#d9c39a]/85">
-            六道题，测出你的童年浓度。有守着电视的记忆，也有台词、主题曲和角色的默契。凭第一感觉选就好。
-          </p>
-          <div className="mt-8">
-            <ChildhoodQuiz />
-          </div>
-        </section>
+      <main className="page-main">
+        <div className="site-shell mx-auto max-w-[860px]">
+          <header className="page-heading">
+            <p className="archive-kicker">A LITTLE TRIP BACK</p>
+            <h1 className="page-title">童年浓度测试</h1>
+            <p className="page-deck">
+              六道题，测出你的童年浓度。有守着电视的记忆，也有台词、主题曲和角色的默契。凭第一感觉选就好。
+            </p>
+          </header>
+          <ChildhoodQuiz />
+        </div>
       </main>
       <Footer />
     </div>
