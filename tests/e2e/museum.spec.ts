@@ -343,13 +343,13 @@ test("回忆册可以备份成文件并从备份恢复", async ({ page }) => {
 
 test("站点地图与 robots 覆盖全部展厅和馆藏", async ({ request }) => {
   const robots = await (await request.get("/robots.txt")).text();
-  expect(robots).toContain("Sitemap: https://museum.seanwalter.top/sitemap.xml");
+  expect(robots).toContain("Sitemap: https://museum.seanwalter.cn/sitemap.xml");
 
   const sitemap = await (await request.get("/sitemap.xml")).text();
   // 首页 + 8 个展厅 + 35 部馆藏详情
   expect(sitemap.match(/<url>/g)).toHaveLength(44);
-  expect(sitemap).toContain("<loc>https://museum.seanwalter.top/guess</loc>");
-  expect(sitemap).toContain("<loc>https://museum.seanwalter.top/archive/chaoshou-wuzhuang</loc>");
+  expect(sitemap).toContain("<loc>https://museum.seanwalter.cn/guess</loc>");
+  expect(sitemap).toContain("<loc>https://museum.seanwalter.cn/archive/chaoshou-wuzhuang</loc>");
 });
 
 test("AI 搜索可以读到站点导读、爬虫放行和结构化数据", async ({ page, request }) => {
@@ -360,7 +360,7 @@ test("AI 搜索可以读到站点导读、爬虫放行和结构化数据", async
   expect(llms.headers()["content-type"]).toContain("text/plain");
   const guide = await llms.text();
   expect(guide).toContain("# 00后动画记忆馆");
-  expect(guide).toContain("[超兽武装（2011）](https://museum.seanwalter.top/archive/chaoshou-wuzhuang)");
+  expect(guide).toContain("[超兽武装（2011）](https://museum.seanwalter.cn/archive/chaoshou-wuzhuang)");
 
   await page.goto("/archive/chaoshou-wuzhuang", { waitUntil: "networkidle" });
   const jsonLd = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
