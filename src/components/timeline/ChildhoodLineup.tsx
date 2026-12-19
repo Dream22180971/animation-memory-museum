@@ -87,31 +87,31 @@ export default function ChildhoodLineup() {
   };
 
   return (
-    <section id="lineup" className="site-shell mx-auto max-w-[1180px] px-5 pt-10">
-      <div className="museum-card rounded-2xl px-6 py-8 sm:px-10">
+    <section id="lineup" className="site-shell mb-10">
+      <div className="border-b border-card-border pb-8">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="archive-kicker flex items-center gap-2 text-xs font-black text-[#d8ac55]/75">
+            <p className="archive-kicker flex items-center gap-2 text-xs font-black">
               <Backpack size={14} />
               My Childhood Lineup
             </p>
-            <h2 className="retro-title mt-2 text-4xl text-[#fff6e8]">你哪年上小学？</h2>
-            <p className="memory-text mt-3 max-w-xl text-sm text-[#d9c39a]/82">
+            <h2 className="retro-title mt-2 text-4xl">你哪年上小学？</h2>
+            <p className="memory-text mt-3 max-w-xl text-sm">
               选出入学年份，看看小学六年里首播了哪些国产动画——那就是你放学后守着的电视。
             </p>
           </div>
           <label className="block w-full sm:w-56">
-            <span className="archive-kicker mb-2 block text-[10px] font-black text-[#f3c76a]/72">入学年份</span>
+            <span className="archive-kicker mb-2 block text-[10px] font-black">入学年份</span>
             <select
               value={entry ?? ""}
               onChange={(event) => choose(event.target.value)}
-              className="retro-field w-full rounded-lg px-3 py-3 text-sm font-bold outline-none transition"
+              className="retro-field w-full rounded-lg bg-card px-3 py-3 text-sm font-bold outline-none transition"
             >
-              <option value="" disabled className="bg-[#100d08] text-[#fff6e8]">
+              <option value="" disabled>
                 选择入学年份
               </option>
               {entryYears.map((year) => (
-                <option key={year} value={year} className="bg-[#100d08] text-[#fff6e8]">
+                <option key={year} value={year}>
                   {year} 年
                 </option>
               ))}
@@ -127,7 +127,7 @@ export default function ChildhoodLineup() {
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="mt-7"
           >
-            <p className="text-sm font-bold text-[#e6bd70]/90" role="status">
+            <p className="text-sm font-bold text-primary" role="status">
               {lineup.length > 0
                 ? `${entry}–${entry + SCHOOL_YEARS - 1} 年，馆里有 ${lineup.length} 部动画首播`
                 : `${entry}–${entry + SCHOOL_YEARS - 1} 年首播的作品馆里还没收录，往下翻翻时间线吧`}
@@ -137,7 +137,7 @@ export default function ChildhoodLineup() {
                 <div className="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
                   {lineup.map((animation) => (
                     <Link key={animation.slug} href={`/archive/${animation.slug}`} className="group/card block">
-                      <div className="archive-card grid aspect-square place-items-center overflow-hidden rounded-lg border border-[#d8ac55]/60 bg-[#140e09] p-1.5">
+                      <div className="archive-card grid aspect-square place-items-center overflow-hidden rounded-lg border border-card-border bg-background p-1.5">
                         <Image
                           src={animation.poster}
                           alt={animation.name}
@@ -147,8 +147,8 @@ export default function ChildhoodLineup() {
                           sizes="(max-width:640px) 30vw, (max-width:1024px) 22vw, 15vw"
                         />
                       </div>
-                      <p className="mt-2 truncate text-center text-xs text-[#e8d9b8]/85">{animation.name}</p>
-                      <p className="text-center font-mono text-[10px] tracking-[.12em] text-[#d9c39a]/50">
+                      <p className="mt-2 truncate text-center text-xs text-foreground">{animation.name}</p>
+                      <p className="text-center font-mono text-[10px] tracking-[.12em] text-muted">
                         {animation.year} · {animation.year - entry + 1} 年级
                       </p>
                     </Link>

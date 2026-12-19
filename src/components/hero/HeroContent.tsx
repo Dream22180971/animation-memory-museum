@@ -11,7 +11,7 @@ export default function HeroContent() {
       <p className={styles.subline}>是我们等了很久的动画时间。</p>
       <div className="mt-7 flex flex-wrap items-center gap-3 sm:mt-9">
         <a href="#archive" className="retro-button retro-button-primary sm:px-6">开启回忆之旅 <ArrowRight size={17} /></a>
-        <a href="#contribute" className="retro-button border-white/25 bg-black/30 hover:bg-background/80"><PenLine size={16} />写进我的回忆册</a>
+        <a href="#contribute" className="retro-button border-white/25 bg-black/30 hover:bg-background/80 light:border-ink/30 light:bg-card/80"><PenLine size={16} />写进我的回忆册</a>
       </div>
       <StatsBar />
     </div>

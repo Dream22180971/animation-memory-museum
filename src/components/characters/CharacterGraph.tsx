@@ -38,13 +38,13 @@ const CLICK_SLOP = 4;
 
 /** 馆藏里有 45 种关系措辞，逐条上色读不过来，先收敛成语义族 */
 const RELATION_FAMILIES = [
-  { key: "kin", label: "亲缘与情感", color: "#ff8fa3", match: /兄妹|夫妻|恋人|暗恋|青梅竹马|暧昧|父子|兄弟|母女|姐妹/ },
-  { key: "lineage", label: "师承与统属", color: "#61c7bb", match: /师徒|师生|传人|传承|统帅|麾下|队长|队员/ },
-  { key: "bond", label: "同伴与战友", color: "#ffd24d", match: /同伴|伙伴|搭档|战友|小队|好友|结盟|同盟|协同|守护|并肩|护送/ },
-  { key: "rival", label: "对手与宿敌", color: "#ff7a5c", match: /对手|宿敌|敌对|先敌|争|同代/ },
+  { key: "kin", label: "亲缘与情感", color: "light-dark(#a13861, #f6aac4)", match: /兄妹|夫妻|恋人|暗恋|青梅竹马|暧昧|父子|兄弟|母女|姐妹/ },
+  { key: "lineage", label: "师承与统属", color: "light-dark(#17695e, #8edbca)", match: /师徒|师生|传人|传承|统帅|麾下|队长|队员/ },
+  { key: "bond", label: "同伴与战友", color: "light-dark(#8b5604, #f5ca7d)", match: /同伴|伙伴|搭档|战友|小队|好友|结盟|同盟|协同|守护|并肩|护送/ },
+  { key: "rival", label: "对手与宿敌", color: "light-dark(#ad371d, #ffa88e)", match: /对手|宿敌|敌对|先敌|争|同代/ },
 ] as const;
 
-const OTHER_FAMILY = { key: "other", label: "其他羁绊", color: "#c9a25f" } as const;
+const OTHER_FAMILY = { key: "other", label: "其他羁绊", color: "light-dark(#485b81, #b5cafe)" } as const;
 
 const familyOf = (label: string) =>
   RELATION_FAMILIES.find((family) => family.match.test(label)) ?? OTHER_FAMILY;
@@ -56,19 +56,6 @@ const clamp = (value: number, lo: number, hi: number) => Math.min(hi, Math.max(l
 const nodeLabelWidth = (text: string) => Math.max(46, [...text].length * 14 + 22);
 const edgeLabelWidth = (text: string) => [...text].length * 12 + 18;
 const nodeFontSize = (name: string) => ([...name].length >= 5 ? 12 : [...name].length >= 4 ? 12.5 : 13.5);
-
-/** 深色底上直接用地本色会发闷，向白提亮一档再用作描边与光晕 */
-function liftColor(hex: string, amount: number) {
-  const digits = hex.replace("#", "");
-  const full = digits.length === 3 ? digits.split("").map((digit) => digit + digit).join("") : digits;
-  const parsed = Number.parseInt(full.slice(0, 6), 16);
-  if (Number.isNaN(parsed)) return hex;
-  const channel = (shift: number) => {
-    const base = (parsed >> shift) & 0xff;
-    return Math.round(base + (255 - base) * amount);
-  };
-  return `#${[16, 8, 0].map((shift) => channel(shift).toString(16).padStart(2, "0")).join("")}`;
-}
 
 /** 计算每个角色在关系里的羁绊数 */
 function degreesOf(characters: string[], relations: { from: string; to: string }[]) {
@@ -253,27 +240,27 @@ export default function CharacterGraph() {
               每一部馆藏都是一个小宇宙。点亮一部动画，拖拽角色、滚轮缩放，看羁绊如何连成星座。
             </p>
           </div>
-          <p className="font-mono text-xs tracking-[0.12em] text-[#c5bfb3]">
-            {animations.length} 部作品 <span className="px-2 text-[#edbf76]">/</span> {totalCharacters} 位角色
+          <p className="font-mono text-xs tracking-[0.12em] text-muted">
+            {animations.length} 部作品 <span className="px-2 text-primary">/</span> {totalCharacters} 位角色
           </p>
         </div>
       </header>
 
-      <div className="graph-picker mb-5 overflow-hidden rounded-2xl border border-[#c99a45]/20 bg-[#11120f]/90">
-        <div className="flex flex-wrap items-center gap-2 border-b border-white/8 px-4 py-3">
-          <Network size={15} className="text-[#edbf76]" aria-hidden="true" />
-          <span className="text-xs font-black tracking-[0.16em] text-[#edbf76]/85">选择作品</span>
-          <span className="rounded-full bg-white/[.05] px-2 py-0.5 font-mono text-[10px] text-[#c5bfb3]/75">
+      <div className="graph-picker museum-card mb-5 overflow-hidden rounded-2xl">
+        <div className="flex flex-wrap items-center gap-2 border-b border-card-border px-4 py-3">
+          <Network size={15} className="text-primary" aria-hidden="true" />
+          <span className="text-xs font-black tracking-[0.16em] text-primary">选择作品</span>
+          <span className="rounded-full bg-background px-2 py-0.5 font-mono text-[10px] text-muted">
             {filteredAnimations.length} / {animations.length}
           </span>
           <label className="relative ml-auto flex w-full items-center sm:w-56">
-            <Search size={14} className="pointer-events-none absolute left-3 text-[#c5bfb3]/70" aria-hidden="true" />
+            <Search size={14} className="pointer-events-none absolute left-3 text-muted" aria-hidden="true" />
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="搜索作品或角色"
               aria-label="搜索作品或角色"
-              className="h-9 w-full rounded-full border border-white/10 bg-black/30 pl-9 pr-3 text-xs text-[#fff4df] outline-none transition placeholder:text-[#c5bfb3]/55 focus:border-[#edbf76]/60"
+              className="retro-field min-h-9 w-full rounded-full pl-9 pr-3 text-xs"
             />
           </label>
         </div>
@@ -293,16 +280,16 @@ export default function CharacterGraph() {
                   data-slug={item.slug}
                   onClick={() => setPicked(item.slug)}
                   aria-pressed={active}
-                  className={`inline-flex min-h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#edbf76] ${
+                  className={`inline-flex min-h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
                     active
-                      ? "border-[#edbf76] bg-[#edbf76] text-[#1a160d] shadow-[0_6px_20px_rgba(237,191,118,.16)]"
-                      : "border-white/10 bg-white/[.025] text-[#c5bfb3] hover:border-[#edbf76]/50 hover:bg-white/[.06] hover:text-[#fff4df]"
+                      ? "border-primary bg-primary text-card"
+                      : "border-card-border bg-card text-muted hover:border-primary/50 hover:bg-card-hover hover:text-foreground"
                   }`}
                 >
                   {item.name}
                   <span
                     className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] ${
-                      active ? "bg-black/10 text-[#1a160d]/70" : "bg-white/[.06] text-[#c5bfb3]/65"
+                      active ? "bg-black/10" : "bg-background"
                     }`}
                   >
                     {item.characters.length}
@@ -312,7 +299,7 @@ export default function CharacterGraph() {
             })}
           </div>
         ) : (
-          <p className="px-4 py-5 text-xs text-[#c5bfb3]/70">没有匹配的作品，换个关键词试试。</p>
+          <p className="px-4 py-5 text-xs text-muted">没有匹配的作品，换个关键词试试。</p>
         )}
       </div>
 
@@ -334,7 +321,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
     () => clusterLayout(animation.characters.map((character) => character.name), animation.relations, size),
     [animation, size],
   );
-  const ink = useMemo(() => liftColor(animation.color, 0.34), [animation.color]);
+  const ink = `color-mix(in srgb, ${animation.color} 60%, var(--color-foreground))`;
   const degreeByNode = useMemo(
     () => degreesOf(animation.characters.map((character) => character.name), animation.relations),
     [animation],
@@ -860,13 +847,13 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
     : "拖动角色改位置 · 拖空白平移 · 滚轮缩放 · 双击放大";
 
   return (
-    <div className="museum-card overflow-hidden border border-white/10 bg-[#171814]">
-      <div className="flex flex-wrap items-center gap-2 border-b border-white/8 px-3 py-3 sm:px-4">
-        <div className="flex items-center gap-0.5 rounded-full border border-white/10 bg-black/25 p-1">
+    <div className="museum-card overflow-hidden">
+      <div className="flex flex-wrap items-center gap-2 border-b border-card-border px-3 py-3 sm:px-4">
+        <div className="flex items-center gap-0.5 rounded-full border border-card-border bg-background p-1">
           <button type="button" className="graph-tool" aria-label="缩小图谱" onClick={() => zoomFromToolbar(0.8)}>
             <Minus size={15} />
           </button>
-          <span className="min-w-[48px] text-center font-mono text-[11px] font-bold text-[#edbf76]">
+          <span className="min-w-[48px] text-center font-mono text-[11px] font-bold text-primary">
             {zoomLabel}%
           </span>
           <button type="button" className="graph-tool" aria-label="放大图谱" onClick={() => zoomFromToolbar(1.25)}>
@@ -908,7 +895,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
             <span className="text-[11px] font-black">画布手势：{gestureOn ? "开" : "关"}</span>
           </button>
         ) : null}
-        <p className="ml-auto hidden max-w-[300px] text-right text-[11px] leading-4 text-[#c5bfb3]/70 lg:block">
+        <p className="ml-auto hidden max-w-[300px] text-right text-[11px] leading-4 text-muted lg:block">
           {interactionHint}
         </p>
       </div>
@@ -916,7 +903,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
       <div className="grid gap-0 xl:grid-cols-[minmax(0,1fr)_21rem]">
         <div className="min-w-0 p-3 sm:p-4">
           <div
-            className="graph-stage relative overflow-hidden rounded-2xl border border-white/10"
+            className="graph-stage relative overflow-hidden rounded-2xl border border-card-border"
             role="region"
             aria-label={`${animation.name}角色关系图`}
             tabIndex={0}
@@ -924,14 +911,14 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
           >
             <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-3 p-4">
               <div>
-                <p className="archive-kicker text-[10px] text-[#edbf76]/80">
+                <p className="archive-kicker text-[10px]">
                   Exhibit {String(animation.id).padStart(2, "0")} · {animation.name}
                 </p>
-                <p className="mt-1 font-mono text-[10px] tracking-[0.06em] text-[#c5bfb3]/70">
+                <p className="mt-1 font-mono text-[10px] tracking-[0.06em] text-muted">
                   {animation.year} · {animation.genre.join(" / ")}
                 </p>
               </div>
-              <span className="shrink-0 rounded-full border border-white/10 bg-black/30 px-2.5 py-1 font-mono text-[10px] text-[#d9c39a]/75 backdrop-blur-sm">
+              <span className="shrink-0 rounded-full border border-card-border bg-card px-2.5 py-1 font-mono text-[10px] text-muted">
                 {animation.characters.length} 角色 · {animation.relations.length} 关系
               </span>
             </div>
@@ -950,12 +937,11 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
             >
               <defs>
                 <radialGradient id={`graph-bg-${slug}`} cx="50%" cy="46%" r="70%">
-                  <stop offset="0%" stopColor={animation.color} stopOpacity="0.12" />
-                  <stop offset="48%" stopColor="#141510" stopOpacity="0.96" />
-                  <stop offset="100%" stopColor="#0b0c0a" />
+                  <stop offset="0%" stopColor={animation.color} stopOpacity="0.1" />
+                  <stop offset="78%" stopColor={animation.color} stopOpacity="0" />
                 </radialGradient>
                 <pattern id={`graph-dots-${slug}`} width="30" height="30" patternUnits="userSpaceOnUse">
-                  <circle cx="2" cy="2" r="1" fill="#edbf76" fillOpacity="0.14" />
+                  <circle cx="2" cy="2" r="1" fill="var(--color-primary)" fillOpacity="0.19" />
                 </pattern>
               </defs>
 
@@ -964,7 +950,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
               <g ref={viewRef}>
                 <rect x={-W} y={-H} width={W * 3} height={H * 3} fill={`url(#graph-dots-${slug})`} />
 
-                <g fill="none" stroke="#edbf76" pointerEvents="none">
+                <g fill="none" stroke="var(--color-primary)" pointerEvents="none">
                   <circle
                     cx={CX}
                     cy={CY}
@@ -1003,7 +989,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                               width={width}
                               height="22"
                               rx="11"
-                              fill="#10110e"
+                              fill="var(--color-card)"
                               stroke={edge.family.color}
                               strokeOpacity={lit ? 0.6 : 0.2}
                               strokeWidth="1"
@@ -1014,7 +1000,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                               fontSize="11.5"
                               fontWeight="800"
                               letterSpacing=".4"
-                              fill={lit ? edge.family.color : "#8c7b5b"}
+                              fill={lit ? edge.family.color : "var(--color-muted)"}
                             >
                               {edge.label}
                             </text>
@@ -1070,15 +1056,15 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                           className="node-halo"
                           r={36}
                           fill="none"
-                          stroke="#edbf76"
+                          stroke="var(--color-primary)"
                           strokeOpacity={isSelected ? 0.85 : 0}
                           strokeWidth="1.3"
                           strokeDasharray="3 5"
                         />
                         <circle
                           r={NODE_R}
-                          fill="#141511"
-                          stroke={isSelected ? "#edbf76" : ink}
+                          fill="var(--color-card)"
+                          stroke={isSelected ? "var(--color-primary)" : ink}
                           strokeOpacity={isActive || isSelected ? 1 : 0.55}
                           strokeWidth={isActive || isSelected ? 2.2 : 1.4}
                         />
@@ -1089,7 +1075,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                           fontSize="24"
                           fontWeight="900"
                           fontFamily="var(--font-serif-sc)"
-                          fill={isActive || isSelected ? "#fff6e8" : "#e9dfcc"}
+                          fill={isActive || isSelected ? "var(--color-primary-light)" : "var(--color-foreground)"}
                           aria-hidden="true"
                         >
                           {initial}
@@ -1101,8 +1087,8 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                             width={nameWidth}
                             height="22"
                             rx="11"
-                            fill="#10110e"
-                            stroke={isSelected ? "#edbf76" : ink}
+                            fill="var(--color-card)"
+                            stroke={isSelected ? "var(--color-primary)" : ink}
                             strokeOpacity={isActive || isSelected ? 0.8 : 0.26}
                             strokeWidth="1"
                           />
@@ -1111,7 +1097,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                             y="4.5"
                             fontSize={nodeFontSize(node.name)}
                             fontWeight="800"
-                            fill={isActive || isSelected ? "#fff6e8" : "#ded3bd"}
+                            fill={isActive || isSelected ? "var(--color-primary-light)" : "var(--color-foreground)"}
                           >
                             {node.name}
                           </text>
@@ -1130,21 +1116,21 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
               </g>
             </svg>
 
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-gradient-to-t from-[#0b0c0a] via-[#0b0c0a]/80 to-transparent px-4 pb-3 pt-9 text-[10px] text-[#c5bfb3]/70">
+            <div className="pointer-events-none flex items-center justify-between gap-3 px-4 pb-3 text-[10px] text-muted">
               <span className="truncate">{interactionHint}</span>
               {selected ? (
-                <span className="shrink-0 font-mono text-[#d9c39a]/75">已选 · {selected}</span>
+                <span className="shrink-0 font-mono text-primary">已选 · {selected}</span>
               ) : null}
             </div>
           </div>
         </div>
 
-        <aside className="flex min-w-0 flex-col gap-4 border-t border-white/8 p-4 xl:border-l xl:border-t-0">
+        <aside className="flex min-w-0 flex-col gap-4 border-t border-card-border p-4 xl:border-l xl:border-t-0">
           <section>
             <div className="flex items-center justify-between gap-2">
-              <p className="archive-kicker text-[11px] font-black text-[#edbf76]/80">角色档案</p>
+              <p className="archive-kicker text-[11px] font-black">角色档案</p>
               {selected ? (
-                <span className="font-mono text-[10px] tracking-[.12em] text-[#edbf76]/60">SELECTED</span>
+                <span className="font-mono text-[10px] tracking-[.12em] text-primary">SELECTED</span>
               ) : null}
             </div>
             {selected ? (
@@ -1162,9 +1148,9 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                 />
               </motion.div>
             ) : (
-              <div className="mt-2 rounded-xl border border-dashed border-[#c99a45]/22 bg-[#10110e]/60 px-4 py-4">
-                <Users size={16} className="text-[#edbf76]/70" aria-hidden="true" />
-                <p className="mt-2 text-sm leading-6 text-[#d9c39a]/75">
+              <div className="mt-2 rounded-xl border border-dashed border-primary/30 bg-background px-4 py-4">
+                <Users size={16} className="text-primary" aria-hidden="true" />
+                <p className="mt-2 text-sm leading-6 text-muted">
                   点击画布里的任意角色，这里会展开 TA 的人物小传与羁绊。
                 </p>
               </div>
@@ -1172,7 +1158,7 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
           </section>
 
           <section>
-            <p className="archive-kicker border-b border-white/8 pb-2 text-[11px] font-black text-[#edbf76]/80">
+            <p className="archive-kicker border-b border-card-border pb-2 text-[11px] font-black">
               已标注的关系
             </p>
             <ul className="mt-2 max-h-[15rem] space-y-1 overflow-y-auto pr-1">
@@ -1184,13 +1170,13 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
                       type="button"
                       className={`flex w-full items-center gap-1.5 rounded-lg px-2 py-1.5 text-left text-xs font-bold transition ${
                         focused
-                          ? "bg-[#edbf76]/10 text-[#fff6e8]"
-                          : "text-[#f0ddba]/80 hover:bg-white/[.045] hover:text-[#fff6e8]"
+                          ? "bg-card-hover text-foreground"
+                          : "text-muted hover:bg-background hover:text-foreground"
                       }`}
                       onClick={() => setSelected((prev) => (prev === relation.from ? null : relation.from))}
                     >
                       <span className="truncate">{relation.from}</span>
-                      <span className="shrink-0 rounded border border-[#ffd24d]/30 bg-[#ffd24d]/[.08] px-1.5 py-0.5 text-[10px] text-[#ffd24d]">
+                      <span className="shrink-0 rounded border border-primary/30 bg-primary/5 px-1.5 py-0.5 text-[10px] text-primary">
                         {relation.label}
                       </span>
                       <span className="truncate">{relation.to}</span>
@@ -1202,17 +1188,17 @@ function Constellation({ animation, compact }: { animation: AnimationRecord; com
           </section>
 
           <section>
-            <p className="archive-kicker text-[11px] font-black text-[#edbf76]/80">关系图例</p>
+            <p className="archive-kicker text-[11px] font-black">关系图例</p>
             <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1.5">
               {legendRows.map((row) => (
                 <li key={row.key} className="flex items-center gap-1.5 text-[11px] font-bold">
                   <span className="h-[3px] w-5 rounded-full" style={{ background: row.color }} />
-                  <span className="text-[#f0ddba]/90">{row.label}</span>
-                  <span className="font-mono text-[10px] text-[#d9c39a]/55">{row.count}</span>
+                  <span>{row.label}</span>
+                  <span className="font-mono text-[10px] text-muted">{row.count}</span>
                 </li>
               ))}
             </ul>
-            <p className="mt-2 text-[11px] leading-5 text-[#d9c39a]/65">
+            <p className="mt-2 text-[11px] leading-5 text-muted">
               默认只画线不画标签；悬停角色或打开「关系标签」，可查看每一段关系。
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
@@ -1261,41 +1247,41 @@ function CharacterCard({
     <div
       role="region"
       aria-label={`${name} 的人物档案`}
-      className="mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#11120f]"
+      className="mt-2 overflow-hidden rounded-xl border border-card-border bg-card"
       style={{ borderTopColor: animation.color, borderTopWidth: 2 }}
     >
-      <div className="flex items-start justify-between gap-3 border-b border-white/8 px-4 py-3">
+      <div className="flex items-start justify-between gap-3 border-b border-card-border px-4 py-3">
         <div className="flex min-w-0 items-center gap-3">
           <span
-            className="grid size-11 shrink-0 place-items-center rounded-full border font-serif-sc text-xl font-black text-[#fff6e8]"
+            className="grid size-11 shrink-0 place-items-center rounded-full border font-serif-sc text-xl font-black"
             style={{ borderColor: animation.color, backgroundColor: `${animation.color}1f` }}
             aria-hidden="true"
           >
             {[...name][0]}
           </span>
           <div className="min-w-0">
-            <p className="archive-kicker text-[9px] font-black text-[#d8ac55]/65">Character Profile</p>
-            <h2 className="retro-title truncate text-2xl leading-tight text-[#fff6e8]">{name}</h2>
+            <p className="archive-kicker text-[9px] font-black">Character Profile</p>
+            <h2 className="retro-title truncate text-2xl leading-tight">{name}</h2>
           </div>
         </div>
         <button
           type="button"
           aria-label="关闭人物档案"
           onClick={onClose}
-          className="graph-tool shrink-0 border-[#c99a45]/25"
+          className="graph-tool shrink-0"
         >
           <X size={14} />
         </button>
       </div>
 
       <div className="max-h-[30rem] overflow-y-auto p-4">
-        {profile?.role ? <p className="text-sm font-black text-[#ffe4a3]">{profile.role}</p> : null}
-        <p className="mt-1 font-mono text-[11px] font-black text-[#f2c96a]/80">
+        {profile?.role ? <p className="text-sm font-black text-foreground">{profile.role}</p> : null}
+        <p className="mt-1 font-mono text-[11px] font-black text-primary">
           《{animation.name}》 · {animation.year} · {animation.genre.join(" / ")}
         </p>
 
         <section className="mt-4">
-          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black text-[#d8ac55]/70">
+          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black">
             <Link2 size={12} /> 羁绊
           </p>
           {bonds.length > 0 ? (
@@ -1305,38 +1291,38 @@ function CharacterCard({
                   <button
                     type="button"
                     onClick={() => onPick(bond.other)}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[.03] px-2.5 py-1 text-xs font-bold text-[#f0ddba]/90 transition hover:border-[#ffd24d]/45 hover:bg-[#ffd24d]/[.06] hover:text-[#fff6e8]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-card-border bg-card px-2.5 py-1 text-xs font-bold text-muted transition hover:border-primary/45 hover:bg-card-hover hover:text-foreground"
                   >
-                    <span className="text-[10px] text-[#ffd24d]">{bond.label}</span>
+                    <span className="text-[10px] text-primary">{bond.label}</span>
                     {bond.other}
                   </button>
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="mt-2 text-sm text-[#d9c39a]/65">这位角色还没有被标注羁绊，欢迎来补一笔。</p>
+            <p className="mt-2 text-sm text-muted">这位角色还没有被标注羁绊，欢迎来补一笔。</p>
           )}
         </section>
 
         <section className="mt-4">
-          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black text-[#d8ac55]/70">
+          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black">
             <BookOpen size={12} /> 作品简介
           </p>
-          <p className="memory-text mt-2 text-sm leading-6 text-[#d9c39a]/82">{animation.description}</p>
+          <p className="memory-text mt-2 text-sm leading-6">{animation.description}</p>
         </section>
 
-        <section className="mt-4 rounded-xl border border-dashed border-[#c99a45]/22 bg-white/[.02] px-3 py-2.5">
-          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black text-[#d8ac55]/70">
+        <section className="mt-4 rounded-xl border border-dashed border-primary/30 bg-background px-3 py-2.5">
+          <p className="archive-kicker flex items-center gap-1.5 text-[10px] font-black">
             <Sparkles size={12} /> 人物小传
           </p>
           {profile?.bio ? (
-            <p className="memory-text mt-1.5 text-sm leading-6 text-[#e6cf9f]">{profile.bio}</p>
+            <p className="memory-text mt-1.5 text-sm leading-6">{profile.bio}</p>
           ) : (
             <a
               href={FEEDBACK_URL}
               target="_blank"
               rel="noreferrer noopener"
-              className="mt-1.5 inline-block text-sm text-[#e6cf9f]/78 underline decoration-dotted underline-offset-4 transition hover:text-[#ffd24d]"
+              className="mt-1.5 inline-block text-sm text-muted underline decoration-dotted underline-offset-4 transition hover:text-primary"
             >
               这段人物小传待考证 · 提 issue 补资料源
             </a>
@@ -1346,7 +1332,7 @@ function CharacterCard({
               href={profile.sourceUrl}
               target="_blank"
               rel="noreferrer noopener"
-              className="mt-2 inline-block font-mono text-[10px] font-black text-[#f2c96a]/60 underline decoration-dotted underline-offset-4 transition hover:text-[#ffd24d]"
+              className="mt-2 inline-block font-mono text-[10px] font-black text-primary underline decoration-dotted underline-offset-4 transition hover:text-primary-light"
             >
               资料源
             </a>

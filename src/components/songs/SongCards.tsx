@@ -3,9 +3,9 @@ import { ArrowRight, ArrowUpRight, Disc3 } from "lucide-react";
 import { animations as animationRecords, bilibiliSongUrl } from "@/lib/animations";
 
 const typeColors: Record<string, string> = {
-  "主题曲": "border-[#edbf76]/35 bg-[#edbf76]/10 text-[#edbf76]",
-  "片头曲": "border-[#9db78d]/35 bg-[#9db78d]/10 text-[#c4d5b7]",
-  "片尾曲": "border-[#c17b69]/35 bg-[#c17b69]/10 text-[#e4b0a1]",
+  "主题曲": "border-primary/35 bg-primary/10 text-primary",
+  "片头曲": "border-[#9db78d]/35 bg-[#9db78d]/10 text-opening",
+  "片尾曲": "border-[#c17b69]/35 bg-[#c17b69]/10 text-ending",
 };
 
 /** 卡带 A/B 面编号，最多展示 4 首 */
@@ -41,8 +41,8 @@ export default function SongCards({ preview = false }: SongCardsProps) {
           </p>
         </div>
         <div className="flex items-center gap-4">
-          <p className="hidden font-mono text-xs tracking-[.16em] text-[#c5bfb3] sm:block">
-            {cassettes.length} TAPES <span className="mx-1 text-[#edbf76]">/</span> {songCount} TRACKS
+          <p className="hidden font-mono text-xs tracking-[.16em] text-muted sm:block">
+            {cassettes.length} TAPES <span className="mx-1 text-primary">/</span> {songCount} TRACKS
           </p>
           {preview ? (
             <Link href="/songs" className="retro-button retro-button-ghost">
@@ -68,7 +68,7 @@ export default function SongCards({ preview = false }: SongCardsProps) {
               {/* 贴纸区：标题 + 双卷轴窗口 */}
               <div className="cassette-face">
                 <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="retro-title min-w-0 truncate text-xl leading-tight text-[#fff4df] sm:text-2xl">{animation.name}</h3>
+                  <h3 className="retro-title min-w-0 truncate text-xl leading-tight sm:text-2xl">{animation.name}</h3>
                   <span className="cassette-side shrink-0">{animation.year}</span>
                 </div>
                 <div className="cassette-window mt-3" aria-hidden="true">
@@ -86,21 +86,21 @@ export default function SongCards({ preview = false }: SongCardsProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       title={`在 B 站搜索《${song.name}》`}
-                      className="cassette-track min-h-12 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#edbf76]"
+                      className="cassette-track min-h-12 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                     >
                       <span className="cassette-side">{SIDE_LETTERS[index] ?? `·${index + 1}`}</span>
                       <span className="min-w-0 flex-1">
-                        <span className="block truncate text-sm font-bold text-[#fff7e8]">{song.name}</span>
-                        <span className="mt-0.5 block truncate text-[11px] text-[#d9c39a]/60">{song.singer}</span>
+                        <span className="block truncate text-sm font-bold text-track">{song.name}</span>
+                        <span className="mt-0.5 block truncate text-[11px] text-singer">{song.singer}</span>
                       </span>
                       <span
                         className={`shrink-0 rounded-sm border px-1.5 py-0.5 text-[10px] font-bold ${
-                          typeColors[song.type] ?? "bg-[#c99a45]/10 text-[#d9c39a]/70 border-[#c99a45]/20"
+                          typeColors[song.type] ?? "bg-primary/10 text-muted border-primary/20"
                         }`}
                       >
                         {song.type}
                       </span>
-                      <ArrowUpRight size={13} aria-hidden="true" className="shrink-0 text-[#c5bfb3]/0 transition-colors group-hover/cassette:text-[#edbf76] group-focus-visible/cassette:text-[#edbf76]" />
+                      <ArrowUpRight size={13} aria-hidden="true" className="shrink-0 text-transparent transition-colors group-hover/cassette:text-primary group-focus-visible/cassette:text-primary" />
                     </a>
                   </li>
                 ))}

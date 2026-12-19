@@ -6,6 +6,7 @@ export const AUTHOR_GITHUB = "https://github.com/Dream22180971";
 export const REPOSITORY_URL = "https://github.com/Dream22180971/animation-memory-museum";
 export const FEEDBACK_URL = "https://github.com/Dream22180971/animation-memory-museum/issues";
 export const SITE_URL = "https://museum.seanwalter.cn/";
+export const THEME_STORAGE_KEY = "museum-theme";
 
 export const NAV_LINKS = [
   { label: "首页", href: "/" },

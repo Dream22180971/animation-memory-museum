@@ -100,9 +100,9 @@ export default function QuoteGuessGame() {
   if (!rounds) {
     return (
       <section className="museum-card rounded-2xl px-6 py-10 text-center sm:px-12">
-        <Quote className="mx-auto text-[#ffd24d]" size={30} />
-        <h2 className="retro-title mt-4 text-4xl text-[#fff6e8]">一句台词，认出是哪部</h2>
-        <p className="memory-text mx-auto mt-4 max-w-xl text-base text-[#d9c39a]/85">
+        <Quote className="mx-auto text-primary" size={30} />
+        <h2 className="retro-title mt-4 text-4xl">一句台词，认出是哪部</h2>
+        <p className="memory-text mx-auto mt-4 max-w-xl text-base">
           从 {guessQuoteCount} 句馆藏台词里随机抽 {GUESS_ROUNDS} 句，每句来自不同的动画。台词里直接喊出片名的已经剔掉了，全凭记忆。
         </p>
         <button type="button" onClick={start} className="retro-button retro-button-secondary mt-8 text-sm">
@@ -121,13 +121,13 @@ export default function QuoteGuessGame() {
         className="museum-card rounded-2xl px-6 py-10 text-center sm:px-12"
         aria-live="polite"
       >
-        <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">Your Score</p>
-        <p className="mt-5 text-sm font-bold text-[#d9c39a]/80">{GUESS_ROUNDS} 句台词，你认出了</p>
-        <p className="retro-title mt-2 text-7xl text-[#ffd24d]">
+        <p className="archive-kicker text-xs font-black">Your Score</p>
+        <p className="mt-5 text-sm font-bold text-muted">{GUESS_ROUNDS} 句台词，你认出了</p>
+        <p className="retro-title mt-2 text-7xl text-primary">
           {score} / {GUESS_ROUNDS}
         </p>
-        <h2 className="retro-title mt-4 text-5xl text-[#fff6e8]">{tier.title}</h2>
-        <p className="memory-text mx-auto mt-4 max-w-xl text-base text-[#d9c39a]/85">{tier.description}</p>
+        <h2 className="retro-title mt-4 text-5xl">{tier.title}</h2>
+        <p className="memory-text mx-auto mt-4 max-w-xl text-base">{tier.description}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <button onClick={handleShare} className="retro-button retro-button-secondary text-sm">
             {shareState === "idle" || shareState === "error" ? <Share2 size={17} /> : <CheckCircle2 size={17} />}
@@ -146,7 +146,7 @@ export default function QuoteGuessGame() {
           </Link>
         </div>
         {shareState === "error" ? (
-          <p role="alert" className="mt-4 text-xs font-bold text-[#ff9a85]">分享失败，请稍后重试。</p>
+          <p role="alert" className="mt-4 text-xs font-bold text-danger">分享失败，请稍后重试。</p>
         ) : null}
       </motion.section>
     );
@@ -159,22 +159,22 @@ export default function QuoteGuessGame() {
   return (
     <section className="museum-card rounded-2xl px-6 py-8 sm:px-12">
       <div className="flex items-center justify-between gap-4">
-        <p className="archive-kicker text-xs font-black text-[#d8ac55]/75">
+        <p className="archive-kicker text-xs font-black">
           第 {step + 1} / {rounds.length} 句
         </p>
-        <p className="font-mono text-xs font-bold tracking-[.16em] text-[#d9c39a]/70">已答对 {score}</p>
+        <p className="font-mono text-xs font-bold tracking-[.16em] text-muted">已答对 {score}</p>
       </div>
-      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#c99a45]/18">
+      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-primary/15">
         <div
-          className="h-full rounded-full bg-[#ffd24d]/80 transition-all"
+          className="h-full rounded-full bg-primary transition-all"
           style={{ width: `${((step + (picked ? 1 : 0)) / rounds.length) * 100}%` }}
         />
       </div>
 
-      <blockquote className="retro-title mt-7 break-words text-3xl leading-snug text-[#fff6e8] [overflow-wrap:anywhere] sm:text-4xl">
+      <blockquote className="retro-title mt-7 break-words text-3xl leading-snug [overflow-wrap:anywhere] sm:text-4xl">
         “{round.quote.line}”
       </blockquote>
-      <p className="memory-text mt-3 text-sm text-[#d9c39a]/75">这句台词出自哪部动画？</p>
+      <p className="memory-text mt-3 text-sm">这句台词出自哪部动画？</p>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         {round.options.map((option) => {
@@ -188,9 +188,9 @@ export default function QuoteGuessGame() {
               aria-pressed={isPicked}
               disabled={Boolean(picked)}
               className={[
-                "retro-button retro-button-ghost justify-between text-base",
-                picked && isAnswer ? "border-[#ffd24d]/80 text-[#ffe2a0]" : "",
-                isPicked && !isAnswer ? "border-[#ff9a85]/70 text-[#ff9a85]" : "",
+                "retro-button justify-between text-base disabled:opacity-100",
+                picked && isAnswer ? "border-success bg-success/10 text-success" : "",
+                isPicked && !isAnswer ? "border-danger bg-danger/10 text-danger" : "",
               ].join(" ")}
             >
               {option.name}
@@ -201,14 +201,14 @@ export default function QuoteGuessGame() {
       </div>
 
       {picked ? (
-        <div className="mt-5 text-sm font-bold text-[#e6bd70]/85" aria-live="polite">
+        <div className="mt-5 text-sm font-bold text-primary" aria-live="polite">
           <p>
             {picked === round.answer.slug ? "答对啦！" : "记忆偏差："}
             出自《{round.answer.name}》（{round.answer.year}） · {round.quote.speaker} · {round.quote.context}
           </p>
           <Link
             href={`/archive/${round.answer.slug}`}
-            className="mt-2 inline-flex text-xs font-black text-[#ffd24d]/80 underline-offset-4 transition hover:text-[#ffd24d] hover:underline"
+            className="mt-2 inline-flex text-xs font-black text-primary underline-offset-4 transition hover:text-primary-light hover:underline"
           >
             查看《{round.answer.name}》档案 →
           </Link>
@@ -219,7 +219,7 @@ export default function QuoteGuessGame() {
         type="button"
         onClick={() => (isLast ? setFinished(true) : setStep((current) => current + 1))}
         disabled={!picked}
-        className="retro-button retro-button-secondary mt-7 text-sm disabled:cursor-not-allowed disabled:opacity-45"
+        className="retro-button retro-button-secondary mt-7 text-sm disabled:border-card-border disabled:bg-ink/10 disabled:text-muted disabled:opacity-100"
       >
         {isLast ? "查看成绩" : "下一句"}
         <ArrowRight size={17} />

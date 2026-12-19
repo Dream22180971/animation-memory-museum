@@ -56,7 +56,7 @@ export default function SeriesExplorer({ series }: SeriesExplorerProps) {
                 className={`retro-button text-sm ${active ? "retro-button-primary" : "retro-button-secondary"}`}
               >
                 {item.name}
-                <span className="font-mono text-[11px] opacity-60">{countSeriesWorks(item)}</span>
+                <span className="font-mono text-[11px]">{countSeriesWorks(item)}</span>
               </button>
             );
           })}
@@ -127,7 +127,7 @@ function SeriesView({ series }: { series: SeriesRecord }) {
                 </span>
                 <span className="font-mono text-xs text-muted">{group.works.length} 部</span>
               </span>
-              <span className="mt-1.5 block text-[11px] font-bold text-primary/70">{groupHints[group.id] ?? "关联作品"}</span>
+              <span className="mt-1.5 block text-[11px] font-bold text-primary-light">{groupHints[group.id] ?? "关联作品"}</span>
               <span className="mt-2 block text-xs leading-5 text-muted">{group.description}</span>
             </button>
           );

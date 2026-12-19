@@ -3,12 +3,23 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Search, X } from "lucide-react";
-import { NAV_LINKS, SECTION_LINKS, SITE_NAME, SITE_NAME_EN } from "@/lib/constants";
+import { Menu, Moon, Search, Sun, X } from "lucide-react";
+import { NAV_LINKS, SECTION_LINKS, SITE_NAME, SITE_NAME_EN, THEME_STORAGE_KEY } from "@/lib/constants";
 import GlobalSearch from "@/components/search/GlobalSearch";
 
 const links = [...NAV_LINKS, ...SECTION_LINKS];
 const mainLinks = links.filter(({ href }) => href !== "/#contribute" && href !== "/about");
+
+function toggleTheme() {
+  const root = document.documentElement;
+  const theme = root.dataset.theme === "light" ? "dark" : "light";
+  root.dataset.theme = theme;
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, theme);
+  } catch {
+    // 存储受限时，本次站内导航仍沿用当前选择。
+  }
+}
 
 export default function Navbar() {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -16,6 +27,16 @@ export default function Navbar() {
   const toggle = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
   const closeSearch = useCallback(() => setSearchOpen(false), []);
+
+  useEffect(() => {
+    const syncTheme = (event: StorageEvent) => {
+      if (event.key === THEME_STORAGE_KEY || event.key === null) {
+        document.documentElement.dataset.theme = event.newValue === "light" ? "light" : "dark";
+      }
+    };
+    window.addEventListener("storage", syncTheme);
+    return () => window.removeEventListener("storage", syncTheme);
+  }, []);
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
@@ -35,7 +56,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-background/95 backdrop-blur-lg" aria-label="主导航">
+      <nav className="fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-nav/95 backdrop-blur-lg" aria-label="主导航">
         <div className="site-shell flex h-[72px] items-center justify-between gap-2">
           <Link id="museum-home" href="/" className="group flex min-w-0 items-center gap-2.5" onClick={() => setMenuOpen(false)}>
             <svg
@@ -81,11 +102,11 @@ export default function Navbar() {
               <path d="M14.2 40.2l-1.1 3M33.8 40.2l1.1 3" stroke="url(#brand-tv-gold)" strokeWidth="2.2" strokeLinecap="round" />
             </svg>
             <div className="min-w-0">
-              <div className="retro-title truncate text-xl xl:text-2xl">{SITE_NAME}</div>
+              <div className="retro-title truncate text-lg min-[390px]:text-xl xl:text-2xl">{SITE_NAME}</div>
               <div className="mt-1 hidden font-mono text-[10px] leading-none tracking-[.15em] text-primary uppercase sm:block">{SITE_NAME_EN}</div>
             </div>
           </Link>
-          <div className="hidden h-full items-center gap-6 text-sm lg:flex xl:gap-8">
+          <div className="hidden h-full items-center gap-3.5 text-sm lg:flex min-[1120px]:gap-5 xl:gap-6 min-[1360px]:gap-8">
             {mainLinks.map(({ href, label }) => (
               <Link key={href} href={href} className="nav-link" aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
                 {label}
@@ -94,7 +115,15 @@ export default function Navbar() {
           </div>
           <div className="flex shrink-0 items-center gap-1.5">
             <button className="retro-icon-button xl:gap-3 xl:rounded-xl xl:px-4" aria-label="搜索" onClick={() => { setMenuOpen(false); setSearchOpen(true); }}>
-              <Search size={18} /><span className="hidden xl:inline">搜索馆藏</span><kbd className="hidden rounded border border-white/20 px-1.5 font-mono text-xs text-muted xl:inline">/</kbd>
+              <Search size={18} /><span className="hidden xl:inline">搜索馆藏</span><kbd className="hidden rounded border border-ink/20 px-1.5 font-mono text-xs text-muted xl:inline">/</kbd>
+            </button>
+            <button type="button" className="retro-icon-button size-11 text-primary-light" onClick={toggleTheme}>
+              <span className="grid size-full place-items-center light:hidden" title="切换到浅色模式">
+                <Sun size={19} aria-hidden="true" /><span className="sr-only">切换到浅色模式</span>
+              </span>
+              <span className="hidden size-full place-items-center light:grid" title="切换到深色模式">
+                <Moon size={18} aria-hidden="true" /><span className="sr-only">切换到深色模式</span>
+              </span>
             </button>
             <button ref={toggle} className="retro-icon-button lg:hidden" aria-label={menuOpen ? "关闭菜单" : "打开菜单"} aria-expanded={menuOpen} aria-controls="museum-menu" onClick={() => setMenuOpen(!menuOpen)}>
               {menuOpen ? <X size={20} /> : <Menu size={20} />}

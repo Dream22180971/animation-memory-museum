@@ -46,7 +46,7 @@ export default function GlobalSearch({ open, onClose }: { open: boolean; onClose
       aria-label="搜索动画馆藏"
       onCancel={onClose}
       onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
-      className="menu-panel m-auto w-[min(92vw,720px)] max-w-none rounded-2xl border border-white/15 bg-card text-foreground shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+      className="menu-panel m-auto w-[min(92vw,720px)] max-w-none rounded-2xl border border-ink/15 bg-card text-foreground shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
     >
       <div className="flex max-h-[85dvh] flex-col">
         <div className="flex shrink-0 items-center gap-3 border-b border-card-border px-4 py-3 sm:px-6">
@@ -59,7 +59,7 @@ export default function GlobalSearch({ open, onClose }: { open: boolean; onClose
             <summary className="py-2.5 text-sm text-primary-light">按题材筛选{genre && ` · ${genre}`}</summary>
             <div className="flex flex-wrap gap-2 py-2">
               {genresByCount.map(([label, count]) => (
-                <button key={label} aria-pressed={genre === label} onClick={() => setGenre(genre === label ? "" : label)} className="min-h-10 rounded-md bg-white/5 px-3 text-sm text-muted hover:text-foreground aria-pressed:bg-primary aria-pressed:text-background">
+                <button key={label} aria-pressed={genre === label} onClick={() => setGenre(genre === label ? "" : label)} className="min-h-10 rounded-md bg-ink/5 px-3 text-sm text-muted hover:text-foreground aria-pressed:bg-primary aria-pressed:text-background">
                   {label} <span className="font-mono text-xs">{count}</span>
                 </button>
               ))}
