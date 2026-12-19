@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import CrtBootIntro from "@/components/hero/CrtBootIntro";
 import BackToTop from "@/components/layout/BackToTop";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/constants";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, THEME_STORAGE_KEY } from "@/lib/constants";
 import "./globals.css";
 
 /**
@@ -41,8 +41,12 @@ export const metadata: Metadata = {
   },
 };
 
+// 首帧就用上次选择的主题。禁用存储时仍按默认暮色显示。
+const THEME_INIT =
+  `try{if(localStorage.getItem("${THEME_STORAGE_KEY}")==="light")document.documentElement.dataset.theme="light"}catch{}`;
+
 /* 规范 §9：CRT 开机只在首页、每会话一次、reduced-motion 跳过。
-   必须在 paint 前判定并挂 html[data-crt-boot]，让 body 立即压黑防闪白，
+   必须在 paint 前判定并挂 html[data-crt-boot]，让开机底色与选中的主题一致，
    所以用阻塞内联脚本而不是 React 组件。
    4s 保险：即使 hydration 迟迟不来（dev 冷编译/极慢网络），也不会一直黑屏。 */
 const CRT_BOOT_GATE =
@@ -56,7 +60,7 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: CRT_BOOT_GATE }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT + CRT_BOOT_GATE }} />
       </head>
       <body className="min-h-screen bg-background text-foreground">
         <CrtBootIntro />

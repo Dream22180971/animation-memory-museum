@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
-import Image from "next/image";
 import PosterImage from "@/components/ui/PosterImage";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
@@ -98,7 +97,6 @@ export default function HeroSwiper() {
   return (
     <>
       <div className={styles.scene}>
-        <Image src="/images/memories/tv-room-hero.webp" alt="" fill unoptimized preload />
         <Link
           className={styles.screen}
           href={`/archive/${current.slug}`}

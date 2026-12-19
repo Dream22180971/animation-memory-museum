@@ -135,7 +135,7 @@ export default function WatchedButton({ slug, name }: { slug: string; name: stri
       {storageError ? (
         <span
           role="alert"
-          className="absolute left-0 top-full mt-1 w-max max-w-[220px] text-xs font-bold text-[#ff9a85]"
+          className="absolute left-0 top-full mt-1 w-max max-w-[220px] text-xs font-bold text-danger"
         >
           浏览器无法保存此标记
         </span>

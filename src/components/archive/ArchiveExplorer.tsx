@@ -66,7 +66,7 @@ export default function ArchiveExplorer() {
         </div>
       </div>
       <div className="my-3 flex items-center gap-4">
-        <p role="status" className="flex items-center gap-2 text-sm text-[#eadabe]">
+        <p role="status" className="flex items-center gap-2 text-sm text-foreground">
           <Library aria-hidden="true" size={18} className="text-primary-light" />
           {filteredItems.length === animations.length ? "全部馆藏" : "筛选结果"}
           <span className="font-mono text-base font-bold text-primary-light">{filteredItems.length}</span>
@@ -76,7 +76,7 @@ export default function ArchiveExplorer() {
         <button
           type="button"
           onClick={resetFilters}
-          className="flex min-h-11 items-center gap-2 rounded-sm text-sm text-[#d3bea0] hover:text-primary-light focus-visible:outline-2 focus-visible:outline-primary-light"
+          className="flex min-h-11 items-center gap-2 rounded-sm text-sm text-muted hover:text-primary-light focus-visible:outline-2 focus-visible:outline-primary-light"
         >
           <RotateCcw size={15} aria-hidden="true" />
           重置筛选
@@ -90,7 +90,7 @@ export default function ArchiveExplorer() {
       ) : (
         <div className="museum-card mt-6 p-8 text-center">
           <h2 className="section-title">这部动画还没被找到</h2>
-          <p className="memory-text mx-auto mt-3 max-w-xl text-sm text-[#d9c39a]/82">
+          <p className="memory-text mx-auto mt-3 max-w-xl text-sm">
             馆藏里还没有它。换个关键词试试，或者把它先写进你自己的回忆册。
           </p>
           <Link
@@ -126,7 +126,7 @@ function FilterSelect({
         className="retro-field w-full bg-card px-1 py-3 text-xs sm:px-3 sm:text-sm"
       >
         {options.map((option) => (
-          <option key={option} value={option} className="bg-[#100d08] text-[#fff6e8]">
+          <option key={option} value={option}>
             {option}
           </option>
         ))}

@@ -11,7 +11,7 @@ const externalLinks = [
 
 export default function Footer() {
   return (
-    <footer id="about" className="border-t border-card-border bg-[#0c0d0c] text-sm text-muted [&_a:hover]:text-primary-light">
+    <footer id="about" className="border-t border-card-border bg-footer text-sm text-muted [&_a:hover]:text-primary-light">
       <div className="site-shell py-9 md:py-12">
         <div className="grid gap-7 lg:grid-cols-[1fr_1.7fr_auto]">
           <Link href="/" className="w-fit self-start">
@@ -27,7 +27,7 @@ export default function Footer() {
             ))}
           </div>
         </div>
-        <div className="mt-8 flex flex-wrap justify-between gap-2 border-t border-white/10 pt-5 text-xs leading-6 text-[#aaa69c]">
+        <div className="mt-8 flex flex-wrap justify-between gap-2 border-t border-ink/10 pt-5 text-xs leading-6 text-fine-print">
           <p>© {COPYRIGHT_YEAR} {SITE_NAME} · 我们仍然怀念过去的童年。</p>
           <p>动画名称、海报与台词等素材版权归原作者所有，本站仅作非商业展示 · <Link className="underline underline-offset-4" href="/about#copyright">版权与致谢</Link></p>
         </div>

@@ -55,7 +55,7 @@ export default function ShareDetailButton({ name, url }: { name: string; url: st
         type="button"
         onClick={handleShare}
         className={[
-          "retro-icon-button tooltip-end h-10 w-10 text-[#f4d57d]",
+          "retro-icon-button tooltip-end h-10 w-10 text-primary",
           status === "idle" ? "" : "tooltip-open",
         ].join(" ")}
         aria-label={label}

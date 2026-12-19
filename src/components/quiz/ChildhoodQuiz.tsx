@@ -125,11 +125,11 @@ export default function ChildhoodQuiz() {
       >
         <div className="mx-auto max-w-xl text-center">
           <p className="archive-kicker">YOUR RESULT</p>
-          <p className="mt-5 text-sm text-[#c5bfb3]">你的童年浓度</p>
-          <p className="retro-title mt-1 text-6xl leading-none text-[#edbf76] sm:text-7xl">{result.percent}%</p>
-          <h2 className="retro-title mt-4 text-3xl text-[#fff4df] sm:text-4xl">{result.tier.title}</h2>
-          <p className="memory-text mx-auto mt-3 max-w-lg text-base text-[#c5bfb3]">{result.tier.description}</p>
-          <p className="mt-3 text-sm text-[#edbf76]">
+          <p className="mt-5 text-sm text-muted">你的童年浓度</p>
+          <p className="retro-title mt-1 text-6xl leading-none text-primary sm:text-7xl">{result.percent}%</p>
+          <h2 className="retro-title mt-4 text-3xl sm:text-4xl">{result.tier.title}</h2>
+          <p className="memory-text mx-auto mt-3 max-w-lg text-base">{result.tier.description}</p>
+          <p className="mt-3 text-sm text-primary">
             记忆题答对 {result.correctCount} / {result.gradedCount} 道
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-2.5">
@@ -148,7 +148,7 @@ export default function ChildhoodQuiz() {
             <Link href="/archive" className="retro-button retro-button-ghost text-sm">去翻完整档案</Link>
           </div>
           {shareState === "error" ? (
-            <p role="alert" className="mt-4 text-sm text-[#ff9a85]">分享失败，请稍后重试。</p>
+            <p role="alert" className="mt-4 text-sm text-danger">分享失败，请稍后重试。</p>
           ) : null}
         </div>
       </section>
@@ -162,21 +162,21 @@ export default function ChildhoodQuiz() {
     <section className="museum-card rounded-2xl p-5 sm:p-8">
       <div className="flex items-center justify-between gap-4">
         <p className="archive-kicker text-xs">第 {step + 1} / {QUIZ_QUESTIONS.length} 题</p>
-        <Sparkles aria-hidden="true" className="text-[#edbf76]" size={19} />
+        <Sparkles aria-hidden="true" className="text-primary" size={19} />
       </div>
       <div
-        className="mt-3 h-1 overflow-hidden rounded-full bg-[#edbf76]/15"
+        className="mt-3 h-1 overflow-hidden rounded-full bg-primary/15"
         role="progressbar"
         aria-label="答题进度"
         aria-valuemin={0}
         aria-valuemax={QUIZ_QUESTIONS.length}
         aria-valuenow={step + (selected ? 1 : 0)}
       >
-        <div className="h-full rounded-full bg-[#edbf76] transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${progress}%` }} />
+        <div className="h-full rounded-full bg-primary transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${progress}%` }} />
       </div>
 
-      <h2 key={step} className="quiz-question retro-title mt-6 text-2xl leading-snug text-[#fff4df] sm:text-3xl">{question.prompt}</h2>
-      <p className="memory-text mt-2 text-sm text-[#c5bfb3]">{question.hint}</p>
+      <h2 key={step} className="quiz-question retro-title mt-6 text-2xl leading-snug sm:text-3xl">{question.prompt}</h2>
+      <p className="memory-text mt-2 text-sm">{question.hint}</p>
 
       <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
         {question.options.map((option, index) => {
@@ -192,13 +192,13 @@ export default function ChildhoodQuiz() {
               disabled={Boolean(selected)}
               className={[
                 "retro-button min-h-14 justify-between text-left text-sm disabled:cursor-default disabled:opacity-100",
-                isSelected ? "border-[#edbf76] bg-[#edbf76]/[0.08] text-[#fff4df]" : "",
-                showCorrect ? "border-[#edbf76] text-[#fff4df]" : "",
-                showWrong ? "border-[#ff9a85]/70 text-[#ff9a85]" : "",
+                isSelected && !question.graded ? "border-primary bg-card-hover text-primary-light" : "",
+                showCorrect ? "border-success bg-success/10 text-success" : "",
+                showWrong ? "border-danger bg-danger/10 text-danger" : "",
               ].join(" ")}
             >
               <span className="flex items-center gap-3">
-                <span aria-hidden="true" className="font-mono text-xs text-[#edbf76]/75">0{index + 1}</span>
+                <span aria-hidden="true" className="font-mono text-xs text-primary">0{index + 1}</span>
                 {option.label}
               </span>
               {showCorrect ? <CheckCircle2 aria-hidden="true" size={18} /> : showWrong ? <XCircle aria-hidden="true" size={18} /> : null}
@@ -209,22 +209,22 @@ export default function ChildhoodQuiz() {
 
       <div aria-live="polite" className="min-h-6">
         {showAnswerNote ? (
-          <p className="mt-4 text-sm text-[#edbf76]">
+          <p className="mt-4 text-sm text-primary">
             {selected?.correct ? "答对啦！" : "记忆偏差："}
             {question.answerNote}
           </p>
         ) : selected ? (
-          <p className="mt-4 text-sm text-[#edbf76]">已记录这段记忆。</p>
+          <p className="mt-4 text-sm text-primary">已记录这段记忆。</p>
         ) : null}
       </div>
 
-      <div className="mt-6 flex items-center justify-between gap-3 border-t border-[#edbf76]/15 pt-5">
-        <p className="text-xs text-[#c5bfb3]/75">选好答案，再翻到下一页</p>
+      <div className="mt-6 flex items-center justify-between gap-3 border-t border-card-border pt-5">
+        <p className="text-xs text-muted">选好答案，再翻到下一页</p>
         <button
           type="button"
           onClick={handleNext}
           disabled={!selected}
-          className="retro-button retro-button-primary text-sm disabled:cursor-not-allowed disabled:opacity-45"
+          className="retro-button retro-button-primary text-sm disabled:border-card-border disabled:bg-ink/10 disabled:text-muted disabled:opacity-100"
         >
           {isLast ? "查看结果" : "下一题"}
           <ArrowRight aria-hidden="true" size={17} />

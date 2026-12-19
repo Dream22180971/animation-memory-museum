@@ -250,14 +250,14 @@ export default function ContributionPanel() {
         <div className="museum-card relative overflow-hidden rounded-2xl p-5 sm:p-6">
           <div className="relative">
             <p className="archive-kicker">A NOTE TO YOURSELF</p>
-            <h2 id="memory-book-title" className="retro-title mt-2 text-3xl text-[#fff4df] sm:text-4xl">我的回忆册</h2>
-            <p className="memory-text mt-3 max-w-md text-sm leading-6 text-[#c5bfb3]">
+            <h2 id="memory-book-title" className="retro-title mt-2 text-3xl text-foreground sm:text-4xl">我的回忆册</h2>
+            <p className="memory-text mt-3 max-w-md text-sm leading-6 text-muted">
               这里收下你和动画之间的小事。内容只保存在这台设备的浏览器里，不上传、不公开；想分享时，再把它导出成一张卡片。
             </p>
-            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#edbf76]">
+            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-xs text-primary">
               {["写下动画", "存进册子", "导出卡片"].map((label, index) => (
                 <span key={label} className="inline-flex items-center gap-2">
-                  <span className="font-mono text-[10px] text-[#edbf76]/65">0{index + 1}</span>{label}
+                  <span className="font-mono text-[10px]">0{index + 1}</span>{label}
                 </span>
               ))}
             </div>
@@ -265,7 +265,7 @@ export default function ContributionPanel() {
               <Share2 size={16} />
               把记忆馆分享给朋友
             </button>
-            <p aria-live="polite" className="mt-2 min-h-5 text-xs text-[#c5bfb3]">
+            <p aria-live="polite" className="mt-2 min-h-5 text-xs text-muted">
               {shareState === "shared"
                 ? "已打开分享面板。"
                 : shareState === "copied"
@@ -279,19 +279,19 @@ export default function ContributionPanel() {
 
         <form onSubmit={handleSubmit} className="museum-card rounded-2xl p-5 sm:p-6">
           <div className="mb-4 flex items-start gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-[#edbf76]/25 bg-[#edbf76]/[0.06] text-[#edbf76]">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-primary/25 bg-primary/[0.06] text-primary">
               <HeartHandshake aria-hidden="true" size={19} />
             </span>
             <div>
-              <h3 className="text-lg font-semibold text-[#fff4df]">记一段回忆</h3>
-              <p className="mt-1 text-xs leading-5 text-[#c5bfb3]">
+              <h3 className="text-lg font-semibold text-foreground">记一段回忆</h3>
+              <p className="mt-1 text-xs leading-5 text-muted">
                 只写入本机浏览器，最多留 {MAX_ENTRIES} 条，可随时导出或删除。
               </p>
             </div>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2">
-            <label className="block text-sm text-[#fff4df]">
+            <label className="block text-sm text-foreground">
               动画名称
               <input
                 required
@@ -301,7 +301,7 @@ export default function ContributionPanel() {
                 className="retro-field mt-1.5 min-h-11 w-full rounded-lg px-3 py-2.5 text-sm transition"
               />
             </label>
-            <label className="block text-sm text-[#fff4df]">
+            <label className="block text-sm text-foreground">
               昵称
               <input
                 required
@@ -311,7 +311,7 @@ export default function ContributionPanel() {
                 className="retro-field mt-1.5 min-h-11 w-full rounded-lg px-3 py-2.5 text-sm transition"
               />
             </label>
-            <label className="block text-sm text-[#fff4df] sm:col-span-2">
+            <label className="block text-sm text-foreground sm:col-span-2">
               你的回忆
               <textarea
                 required
@@ -324,13 +324,13 @@ export default function ContributionPanel() {
             </label>
           </div>
 
-          <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-[#edbf76]/15 pt-4">
+          <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-primary/15 pt-4">
             <button type="submit" className="retro-button retro-button-primary text-sm">
               <PenLine size={16} />
               存进我的回忆册
             </button>
             {submitState === "saved" ? (
-              <span role="status" className="inline-flex items-center gap-2 text-sm text-[#a8d3a1]">
+              <span role="status" className="inline-flex items-center gap-2 text-sm text-success">
                 <CheckCircle2 size={16} />
                 已写进册子，往下翻就能看到
                 <span aria-hidden="true" className="stamp-seal">
@@ -339,16 +339,16 @@ export default function ContributionPanel() {
                 </span>
               </span>
             ) : submitState === "error" ? (
-              <span role="alert" className="text-sm text-[#ff9a85]">保存失败，请检查浏览器存储权限后重试</span>
+              <span role="alert" className="text-sm text-danger">保存失败，请检查浏览器存储权限后重试</span>
             ) : null}
           </div>
         </form>
       </div>
 
-      <div className="mt-6 border-t border-[#edbf76]/15 pt-5">
+      <div className="mt-6 border-t border-primary/15 pt-5">
         <div className="flex flex-wrap items-center gap-3">
-          <BookMarked aria-hidden="true" className="text-[#edbf76]" size={18} />
-          <h3 className="retro-title text-xl text-[#fff4df]">册子里的回忆</h3>
+          <BookMarked aria-hidden="true" className="text-primary" size={18} />
+          <h3 className="retro-title text-xl text-foreground">册子里的回忆</h3>
           <span className="cassette-label">{entries.length} 条</span>
           <div className="flex flex-wrap items-center gap-2">
             <button
@@ -360,7 +360,7 @@ export default function ContributionPanel() {
               <FileDown size={14} aria-hidden="true" />
               备份回忆册
             </button>
-            <label className="retro-button retro-button-ghost cursor-pointer text-xs focus-within:ring-2 focus-within:ring-[#edbf76]/60">
+            <label className="retro-button retro-button-ghost cursor-pointer text-xs focus-within:ring-2 focus-within:ring-primary/60">
               <FileUp size={14} aria-hidden="true" />
               从备份恢复
               <input type="file" accept="application/json,.json" onChange={handleRestore} className="sr-only" />
@@ -370,7 +370,7 @@ export default function ContributionPanel() {
             href={FEEDBACK_URL}
             target="_blank"
             rel="noreferrer noopener"
-            className="text-xs text-[#c5bfb3] underline decoration-dotted underline-offset-4 transition-colors hover:text-[#edbf76] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#edbf76] sm:ml-auto"
+            className="text-xs text-muted underline decoration-dotted underline-offset-4 transition-colors hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:ml-auto"
           >
             想让某段回忆进入公开馆藏？提 issue
           </a>
@@ -379,14 +379,14 @@ export default function ContributionPanel() {
         {backupNote ? (
           <p
             role={backupNote.tone === "error" ? "alert" : "status"}
-            className={`mt-3 text-xs font-bold ${backupNote.tone === "error" ? "text-[#ff9a85]" : "text-[#9ee6a8]"}`}
+            className={`mt-3 text-xs font-bold ${backupNote.tone === "error" ? "text-danger" : "text-success"}`}
           >
             {backupNote.text}
           </p>
         ) : null}
 
         {entries.length === 0 ? (
-          <p className="memory-text mt-3 text-sm text-[#c5bfb3]">
+          <p className="memory-text mt-3 text-sm text-muted">
             册子还是空的。写下第一部在你记忆里亮着的动画吧。
           </p>
         ) : (
@@ -397,9 +397,9 @@ export default function ContributionPanel() {
               return (
                 <li key={key} className="memory-entry museum-card flex flex-col justify-between gap-3 rounded-xl p-4 sm:flex-row sm:items-center">
                   <div className="min-w-0">
-                    <h4 className="text-base font-semibold text-[#fff4df]">《{entry.animationName}》</h4>
-                    <p className="memory-text mt-1 line-clamp-3 text-sm leading-6 text-[#c5bfb3]">{entry.memory}</p>
-                    <p className="mt-2 font-mono text-[11px] text-[#c5bfb3]/75">
+                    <h4 className="text-base font-semibold text-foreground">《{entry.animationName}》</h4>
+                    <p className="memory-text mt-1 line-clamp-3 text-sm leading-6 text-muted">{entry.memory}</p>
+                    <p className="mt-2 font-mono text-[11px] text-muted">
                       {entry.nickname || "匿名观众"}
                       {formatDate(entry.createdAt) ? ` · ${formatDate(entry.createdAt)}` : ""}
                     </p>
@@ -423,7 +423,7 @@ export default function ContributionPanel() {
                       <Trash2 aria-hidden="true" size={15} />
                     </button>
                     {state === "error" ? (
-                      <p role="alert" className="text-xs text-[#ff9a85]">这台设备的浏览器没能生成图片。</p>
+                      <p role="alert" className="text-xs text-danger">这台设备的浏览器没能生成图片。</p>
                     ) : null}
                   </div>
                 </li>

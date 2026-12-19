@@ -19,6 +19,39 @@ test("首页展示真实馆藏统计，并可使用全局搜索", async ({ page 
   await expect(searchButton).toBeFocused();
 });
 
+test("明暗主题在首页和展厅之间保持一致，刷新后保留选择", async ({ page, isMobile }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/", { waitUntil: "networkidle" });
+  const nav = page.getByRole("navigation", { name: "主导航" });
+  const body = page.locator("body");
+  const dusk = await body.evaluate((el) => getComputedStyle(el).backgroundColor);
+  const archive = async () => {
+    if (isMobile) await nav.getByRole("button", { name: "打开菜单" }).click();
+    await nav.getByRole("link", { name: "动画档案" }).click();
+    await expect(page.getByRole("heading", { name: "完整动画档案" })).toBeVisible();
+  };
+
+  await archive();
+  await expect(body).toHaveCSS("background-color", dusk);
+  const search = page.getByRole("searchbox", { name: "搜索馆藏" });
+  await search.fill("机甲");
+  await nav.getByRole("button", { name: "切换到浅色模式" }).click();
+  await expect(search).toHaveValue("机甲");
+  await expect(body).toHaveCSS("color-scheme", "light");
+  const day = await body.evaluate((el) => getComputedStyle(el).backgroundColor);
+  expect(day).not.toBe(dusk);
+
+  await nav.getByRole("link", { name: /00后动画记忆馆/ }).click();
+  await expect(page.getByRole("heading", { name: /放学后的/ })).toBeVisible();
+  await expect(body).toHaveCSS("background-color", day);
+  await page.reload({ waitUntil: "networkidle" });
+  await expect(body).toHaveCSS("background-color", day);
+  await nav.getByRole("button", { name: "切换到深色模式" }).press("Enter");
+  await expect(body).toHaveCSS("background-color", dusk);
+  await archive();
+  await expect(body).toHaveCSS("background-color", dusk);
+});
+
 test("档案筛选可以找到馆藏并恢复全部结果", async ({ page }) => {
   await page.goto("/archive", { waitUntil: "networkidle" });
 

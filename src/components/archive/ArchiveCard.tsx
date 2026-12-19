@@ -20,7 +20,7 @@ export default function ArchiveCard({ item, heading: Heading = "h3" }: { item: C
           <Heading className="retro-title mt-2 text-xl @min-[380px]:text-2xl @min-[450px]:text-[1.65rem]">{item.name}</Heading>
           <p className="mt-2 mb-1 line-clamp-2 text-[13px] leading-relaxed text-muted @min-[400px]:line-clamp-3 @min-[400px]:text-sm">{item.description}</p>
           <div className="mt-auto flex items-center text-muted">
-            <Link href={`/archive/${item.slug}`} aria-label={`查看${item.name}详情`} className="mr-auto inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary-light after:absolute after:inset-0 after:rounded-xl group-hover:text-[#ffe3a2] focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-primary-light">
+            <Link href={`/archive/${item.slug}`} aria-label={`查看${item.name}详情`} className="mr-auto inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary-light after:absolute after:inset-0 after:rounded-xl group-hover:text-link-hover focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-primary-light">
               查看详情 <ArrowRight size={16} aria-hidden="true" className="transition-transform motion-safe:group-hover:translate-x-1" />
             </Link>
             <a href={item.baikeUrl} target="_blank" rel="noopener noreferrer" aria-label={`${item.name}百度百科`} data-tooltip="百度百科" className="tooltip-end grid size-11 place-items-center rounded-md hover:bg-primary/10 hover:text-primary-light">

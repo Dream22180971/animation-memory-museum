@@ -18,7 +18,7 @@ export default function QuotesPage() {
       <main className="page-main">
         <div className="site-shell">
           <QuoteArchive />
-          <p className="mt-10 border-t border-white/10 pt-5 font-mono text-[11px] tracking-[0.16em] text-[#b7afa2]">
+          <p className="mt-10 border-t border-card-border pt-5 font-mono text-[11px] tracking-[0.16em] text-muted">
             共 {animations.length} 部馆藏 · {quoteCount} 条台词 · 持续整理中
           </p>
         </div>

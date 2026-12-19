@@ -17,7 +17,20 @@
   left: 50%;
   translate: -50% -4%;
   z-index: -2;
+  background: url("/images/memories/tv-room-hero.webp") center / cover;
 }
+
+[data-theme="light"] .scene {
+  background-image: linear-gradient(transparent 68%, var(--color-background)), url("/images/memories/tv-room-day.webp");
+}
+[data-theme="light"] .room { background: var(--color-background); }
+[data-theme="light"] .room::before {
+  background: linear-gradient(0deg, var(--color-background), #faf6eceb 10%, transparent 38%),
+    linear-gradient(90deg, #faf6ecfa, #faf6ecda 23%, transparent 55%);
+}
+[data-theme="light"] .time { color: var(--color-primary); }
+[data-theme="light"] .remote { border-color: var(--color-card-border); }
+[data-theme="light"] .tuner button:not([aria-pressed="true"], :hover)::after { background: var(--color-card-border); }
 
 /* 屏幕坐标相对 1600×900 的客厅原图，而非视口，换台时不会脱离机壳。 */
 .screen {
@@ -31,6 +44,13 @@
   overflow: hidden;
   background: #171916;
   touch-action: pan-y;
+}
+/* 日光画面里机壳左缘略靠外，玻璃也稍宽。 */
+[data-theme="light"] .screen {
+  left: 71.5%;
+  top: 21%;
+  width: 14.4%;
+  height: 21.3%;
 }
 .screen::after {
   content: "";
@@ -84,6 +104,10 @@
 @media (max-width: 960px) {
   .scene { left: auto; right: -8%; translate: 0; }
   .room::before { background: linear-gradient(0deg, #101110, transparent 50%), linear-gradient(90deg, #0d0c0afb, #0d0c0aa6 36%, transparent 66%); }
+  [data-theme="light"] .room::before {
+    background: linear-gradient(0deg, var(--color-background), #faf6eceb 14%, transparent 45%),
+      linear-gradient(90deg, #faf6ecfa, #faf6ecdf 37%, transparent 68%);
+  }
   .remote { gap: 12px; }
   .tuner button { width: 32px; }
 }
@@ -91,6 +115,7 @@
   .room { min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); }
   .scene { right: 0; width: min(170%, 950px); }
   .room::before { background: linear-gradient(0deg, #101110 8%, #101110ed 38%, transparent 72%); }
+  [data-theme="light"] .room::before { background: linear-gradient(0deg, var(--color-background) 15%, #faf6ecf7 46%, transparent 73%); }
   .intro {
     padding-top: clamp(110px, min(53vw, 31vh), 300px);
     padding-top: clamp(110px, min(53vw, 31svh), 300px);

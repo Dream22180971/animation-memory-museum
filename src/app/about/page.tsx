@@ -45,7 +45,7 @@ export default function AboutPage() {
 
           <section className="grid items-center gap-8 lg:grid-cols-[1fr_0.92fr] lg:gap-12">
             <div className="max-w-2xl">
-              <p className="memory-text text-lg leading-8 text-[#fff4df]">
+              <p className="memory-text text-lg leading-8 text-foreground">
                 {SITE_NAME} 想把国产动画黄金时代里那些熟悉、柔软、带着颗粒感的片段，重新整理成一间可以慢慢逛的数字房间。
                 它不追求资料库式的冰冷完整，而是让人一打开页面，就像回到一间被时间封存的客厅。
               </p>
@@ -85,28 +85,28 @@ export default function AboutPage() {
                 <p className="archive-kicker">THE IDEA</p>
                 <h2 className="section-title mt-2">这间展馆记得什么</h2>
               </div>
-              <p className="hidden max-w-xs text-sm leading-6 text-[#c5bfb3] sm:block">片名之外，还有那段时间里的声音与光。</p>
+              <p className="hidden max-w-xs text-sm leading-6 text-muted sm:block">片名之外，还有那段时间里的声音与光。</p>
             </div>
             <div className="grid gap-3 md:grid-cols-3">
               {principles.map((item) => {
                 const Icon = item.icon;
                 return (
-                  <article key={item.title} className="museum-card group rounded-xl p-5 transition-colors duration-300 hover:border-[#edbf76]/35 hover:bg-[#1d1e1b] motion-reduce:transition-none">
-                    <Icon aria-hidden="true" className="text-[#edbf76]" size={22} />
-                    <h3 className="retro-title mt-4 text-2xl text-[#fff4df]">{item.title}</h3>
-                    <p className="memory-text mt-2 text-sm leading-6 text-[#c5bfb3]">{item.text}</p>
+                  <article key={item.title} className="museum-card group rounded-xl p-5 transition-colors duration-300 hover:border-primary/35 hover:bg-card-hover motion-reduce:transition-none">
+                    <Icon aria-hidden="true" className="text-primary" size={22} />
+                    <h3 className="retro-title mt-4 text-2xl">{item.title}</h3>
+                    <p className="memory-text mt-2 text-sm leading-6">{item.text}</p>
                   </article>
                 );
               })}
             </div>
           </section>
 
-          <section className="grid gap-5 border-t border-[#edbf76]/15 py-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-12">
+          <section className="grid gap-5 border-t border-card-border py-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-12">
             <div>
               <p className="archive-kicker">WHY BUILD IT</p>
               <h2 className="section-title mt-2 max-w-sm">把放学后的电视时光，留在一个可以慢慢逛的地方。</h2>
             </div>
-            <div className="memory-text space-y-4 text-base leading-7 text-[#c5bfb3]">
+            <div className="memory-text space-y-4 text-base leading-7">
               <p>
                 很多童年记忆不适合只用片名和年份保存。它们需要光线、声音、场景和一点点等待感。
                 这个项目尝试把“放学回家打开电视”的体验，翻译成一个可以浏览、截图、继续扩展的网页。
@@ -121,15 +121,15 @@ export default function AboutPage() {
             </div>
           </section>
 
-          <section id="copyright" className="grid scroll-mt-24 gap-5 border-t border-[#edbf76]/15 py-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-12">
+          <section id="copyright" className="grid scroll-mt-24 gap-5 border-t border-card-border py-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-12">
             <div>
               <p className="archive-kicker">COPYRIGHT &amp; CREDITS</p>
               <h2 className="section-title mt-2">版权与致谢</h2>
-              <p className="memory-text mt-3 text-sm leading-6 text-[#c5bfb3]">
+              <p className="memory-text mt-3 text-sm leading-6">
                 本站为非商业的个人怀旧项目，不提供任何影片或音频资源的在线播放与下载。
               </p>
             </div>
-            <div className="memory-text space-y-4 text-base leading-7 text-[#c5bfb3]">
+            <div className="memory-text space-y-4 text-base leading-7">
               <p>
                 所有动画名称、海报、角色、台词与歌曲等素材的版权归原作者及出品方所有。
                 海报图片来自 Bangumi、爱奇艺、哔哩哔哩和萌娘百科的公开作品页，仅用于本站非商业的展示与介绍；
@@ -148,9 +148,9 @@ export default function AboutPage() {
 
           <div className="museum-card flex flex-col gap-3 rounded-xl p-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-center gap-3">
-              <Music aria-hidden="true" className="text-[#edbf76]" size={19} />
-              <p className="retro-title text-xl text-[#fff4df]">歌曲还在播放</p>
-              <p className="hidden text-sm text-[#c5bfb3] sm:block">一间持续整理中的数字展馆。</p>
+              <Music aria-hidden="true" className="text-primary" size={19} />
+              <p className="retro-title text-xl">歌曲还在播放</p>
+              <p className="hidden text-sm text-muted sm:block">一间持续整理中的数字展馆。</p>
             </div>
             <span className="cassette-label">Archive Alive</span>
           </div>
